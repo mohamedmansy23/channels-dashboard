@@ -9,6 +9,10 @@ const OWNER_HASH='f9df3ac588b3382963fb8328f73039abeab5af0a04898826ffcdf713c503fe
 const isOwner=()=>localStorage.getItem('owner')==='1';
 async function initOwner(){try{const p=new URLSearchParams(location.search).get('owner');if(p){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(p));const hx=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');if(hx===OWNER_HASH)localStorage.setItem('owner','1');history.replaceState(null,'',location.pathname)}}catch(e){}}
 const fmt=x=>x==null?'—':x;
+const entry=x=>{if(!x.title_ar&&!x.title_en&&!x.title)return `<li>${x[lang]}</li>`;
+ const ti=lang==='ar'?(x.title_ar||x.title_en||x.title):(x.title_en||x.title_ar||x.title);
+ const st=(x.views!=null||x.likes!=null||x.comments!=null)?`<div class="stats"><span>👁 ${fmt(x.views)} ${T[lang].views}</span><span>👍 ${fmt(x.likes)} ${T[lang].likes}</span><span>💬 ${fmt(x.comments)} ${T[lang].comments}</span></div>`:'';
+ return `<li class="ent"><div class="et">${ti}</div><div class="em"><b>${x.platform||''}</b>${x.time?' · '+(typeof x.time==='string'?x.time:(x.time[lang]||'')):''}</div>${st}${x.why?`<p class="why">${x.why[lang]}</p>`:''}</li>`};
 const $=id=>document.getElementById(id);
 const pg=document.body.dataset.page;
 const key='vote';
@@ -42,7 +46,7 @@ function render(){
   $('channels').innerHTML=D.channels.map(c=>`<div class="card ch"><div class="pf">${c.platform}</div><h3><a href="channel-${c.id}.html">${c['name_'+lang]}</a></h3><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a><p><a class="btn" href="${c.url}" target="_blank" rel="noopener">${lang==='ar'?'افتح القناة':'Open channel'} ↗</a></p>
    <div class="n">${c.subs==null?'—':c.subs} <small class="muted">${t.subs}</small></div>
    <div class="muted">${c.views!=null?t.views+': '+c.views+' · ':''}${c.subs==null?t.na:(c.platform==='YouTube'?t.asof+' '+c.asof:t.man+' · '+c.asof)}${c.target?' · '+t.target+': '+c.target:''}</div></div>`).join('');
-  [['hit','hitT','hit'],['missed','missT','miss'],['next','nextT','next']].forEach(([a,b,k])=>{$(b).textContent=t[k];$(a).innerHTML=D[a].map(x=>`<li>${x[lang]}</li>`).join('')});
+  [['hit','hitT','hit'],['missed','missT','miss'],['next','nextT','next']].forEach(([a,b,k])=>{$(b).textContent=t[k];$(a).innerHTML=D[a].map(entry).join('')});
   $('pollQ').textContent='🗳 '+D.poll['question_'+lang];
   const v=localStorage.getItem(key);
   const wo=D.poll.options.find(o=>o.id===D.poll.winner);
