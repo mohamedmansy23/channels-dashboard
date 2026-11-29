@@ -3,6 +3,9 @@ const T={ar:{title:'لوحة القنوات',ch:'القنوات',hit:'اللي �
  pw:'اختيار صاحب القناة',pnone:'لسه ما اتحددش',adv:'التصويت استشاري، وصاحب القناة هو اللي بيختار الفيديو.',pn:'صوتك محفوظ على جهازك بس. غيّر اختيارك في أي وقت.',reset:'امسح التصويت',foot:'الأرقام من صفحات القنوات العامة أو من صاحب القناة. مفيش أرقام مختلقة.',lang:'English',subs:'مشترك',views:'مشاهدات',recent:'آخر الفيديوهات',wk:'اتحسب من أول الأسبوع'},
  en:{title:'Channel Dashboard',ch:'Channels',hit:'What hit',miss:'What didn\'t',next:"What's coming",now:'Now',target:'Target',asof:'as of',na:'no number yet',
  pw:'Owner\'s pick',pnone:'not picked yet',adv:'Voting is advisory. The channel owner picks the video.',pn:'Your vote is saved on this device only. Change it any time.',reset:'Clear vote',foot:'Numbers come from public channel pages or from the channel owner. Nothing is made up.',lang:'العربية',subs:'subscribers',views:'views',recent:'Latest videos',wk:'counted from the start of the week'}};
+Object.assign(T.ar,{likes:'لايكات',comments:'كومنتات',vids:'عدد الفيديوهات',man:'رقم يدوي من صاحب القناة',auto:'تلقائي من YouTube',reach:'وصلنا للهدف',notyet:'لسه ماوصلناش',notarget:'الهدف لسه متحددش',pv:'الفيديوهات',nov:'مفيش بيانات فيديوهات لسه',nonum:'لسه مفيش رقم'});
+Object.assign(T.en,{likes:'likes',comments:'comments',vids:'videos',man:'manual number from the channel owner',auto:'automatic from YouTube',reach:'Target reached',notyet:'Not reached yet',notarget:'No target set yet',pv:'Videos',nov:'No video data yet',nonum:'no number yet'});
+const fmt=x=>x==null?'—':x;
 const $=id=>document.getElementById(id);
 const pg=document.body.dataset.page;
 const key='vote';
@@ -22,8 +25,11 @@ function render(){
    document.querySelectorAll('#pick .opt').forEach(b=>b.onclick=()=>{$('pickOut').textContent='"winner": "'+b.dataset.w+'"'});
    return}
   if(pg==='about'){$('aboutT').textContent=NAV[lang][1];$('aboutB').innerHTML=D.about[lang].map(x=>`<p>${x}</p>`).join('');return}
-  if(pg.startsWith('channel:')){const c=D.channels.find(x=>x.id===pg.slice(8));
-   $('chDetail').innerHTML=`<div class="pf">${c.platform}</div><h2>${c['name_'+lang]}</h2><p>${c.blurb[lang]}</p><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a><p><a class="btn" href="${c.url}" target="_blank" rel="noopener">${lang==='ar'?'افتح القناة':'Open channel'} ↗</a></p><div class="n big">${c.subs==null?'—':c.subs} <small>${t.subs}</small></div><div class="muted">${c.subs==null?t.na:t.asof+' '+c.asof}${c.target?' · '+t.target+': '+c.target:''}</div>`+(c.views!=null?`<p class="muted">${t.views}: ${c.views}</p>`:'')+(c.recent&&c.recent.length?`<h3>${t.recent}</h3><ul>`+c.recent.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">${v.title}</a> <span class="muted">· ${v.views} ${t.views} · ${v.published}</span></li>`).join('')+'</ul>':'')+(c.target&&c.subs!=null?`<div class="bar"><div style="width:${Math.min(100,c.subs/c.target*100)}%"></div></div>`:'');return}
+  if(pg.startsWith('channel:')){const c=D.channels.find(x=>x.id===pg.slice(8)),yt=c.platform==='YouTube';
+   const src=yt?t.auto:t.man+' · '+(c.asof||'');
+   const prog=c.target&&c.subs!=null?`<div class="bar"><div style="width:${Math.min(100,c.subs/c.target*100)}%"></div></div><p>${c.subs} / ${c.target} · <b>${c.subs>=c.target?t.reach:t.notyet}</b></p>`:`<p class="muted">${c.target?t.target+': '+c.target:t.notarget}</p>`;
+   const vl=(c.recent||[]).map(v=>`<li>${v.id?`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">${v.title}</a>`:v.title} <span class="muted">· 👁 ${fmt(v.views)} ${t.views} · 👍 ${fmt(v.likes)} ${t.likes} · 💬 ${fmt(v.comments)} ${t.comments}${v.published?' · '+v.published:''}</span></li>`).join('');
+   $('chDetail').innerHTML=`<div class="pf">${c.platform}</div><h2>${c['name_'+lang]}</h2><p>${c.blurb[lang]}</p><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a><p><a class="btn" href="${c.url}" target="_blank" rel="noopener">${lang==='ar'?'افتح القناة':'Open channel'} ↗</a></p><div class="n big">${fmt(c.subs)} <small>${t.subs}</small></div><p class="muted">${c.subs==null?t.nonum:src}</p>`+prog+`<p>${t.vids}: <b>${fmt(c.videos)}</b>${c.views!=null?' · '+t.views+': <b>'+c.views+'</b>':''}</p><h3>${t.pv}</h3>`+(vl?`<ul>${vl}</ul>`:`<p class="muted">${t.nov}</p>`);return}
   const w=D.week,subs=D.channels.reduce((a,c)=>a+(c.subs||0),0),gained=Math.max(0,subs-w.baseline);
   $('weekTitle').textContent=w['label_'+lang];$('weekNow').textContent=gained;$('weekGoal').textContent=w.goal;
   $('weekUnit').textContent=w['unit_'+lang];$('weekBar').style.width=Math.min(100,gained/w.goal*100)+'%';
@@ -31,7 +37,7 @@ function render(){
   $('chTitle').textContent=t.ch;
   $('channels').innerHTML=D.channels.map(c=>`<div class="card ch"><div class="pf">${c.platform}</div><h3><a href="channel-${c.id}.html">${c['name_'+lang]}</a></h3><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a><p><a class="btn" href="${c.url}" target="_blank" rel="noopener">${lang==='ar'?'افتح القناة':'Open channel'} ↗</a></p>
    <div class="n">${c.subs==null?'—':c.subs} <small class="muted">${t.subs}</small></div>
-   <div class="muted">${c.views!=null?t.views+': '+c.views+' · ':''}${c.subs==null?t.na:t.asof+' '+c.asof}${c.target?' · '+t.target+': '+c.target:''}</div></div>`).join('');
+   <div class="muted">${c.views!=null?t.views+': '+c.views+' · ':''}${c.subs==null?t.na:(c.platform==='YouTube'?t.asof+' '+c.asof:t.man+' · '+c.asof)}${c.target?' · '+t.target+': '+c.target:''}</div></div>`).join('');
   [['hit','hitT','hit'],['missed','missT','miss'],['next','nextT','next']].forEach(([a,b,k])=>{$(b).textContent=t[k];$(a).innerHTML=D[a].map(x=>`<li>${x[lang]}</li>`).join('')});
   $('pollQ').textContent=D.poll['question_'+lang];
   const v=localStorage.getItem(key);
