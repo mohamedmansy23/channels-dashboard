@@ -255,56 +255,48 @@
  ],
  "hit": [
   {
-   "ar": "قناتين يوتيوب بدل ٧: «ليه كده؟» بالعربي وWait, Why? بالإنجليزي",
-   "en": "Two YouTube channels instead of 7: ليه كده؟ in Arabic and Wait, Why? in English"
+   "ar": "سفينة الحديد: أحسن فيديو لحد دلوقتي. ٣٣٥ مشاهدة على تيك توك و٧٩٢ على يوتيوب",
+   "en": "The steel ship video is the best so far: 335 views on TikTok, 792 on YouTube"
   },
   {
-   "ar": "٤ فيديوهات على «ليه كده؟»، آخرها «السحابة اللي فوق راسك وزنها ٥٠٠ طن»",
-   "en": "4 videos on ليه كده؟, latest: the 500-ton cloud above your head"
+   "ar": "حريق الوراق (٢٢١) ولو الشمس اختفت (٢٢٠) على تيك توك، وده أعلى لايكات (٤ لكل واحد)",
+   "en": "Waraq fire (221) and If the sun vanished (220) on TikTok, with the most likes (4 each)"
   },
   {
-   "ar": "٣ فيديوهات على Wait, Why?، آخرها كوبري تاكوما اللي اتلوى ووقع",
-   "en": "3 videos on Wait, Why?, latest: the Tacoma bridge that twisted itself apart"
-  },
-  {
-   "ar": "تيك توك شغال: ١٣ فيديو نزلوا على @lehkedashorts",
-   "en": "TikTok is rolling: 13 videos posted on @lehkedashorts"
-  },
-  {
-   "ar": "أول ريل على إنستجرام: فيديو السحابة",
-   "en": "First Instagram Reel is up: the cloud video"
-  },
-  {
-   "ar": "أرقام يوتيوب هنا بتتحدّث لوحدها كل ساعة",
-   "en": "YouTube numbers here update themselves every hour"
+   "ar": "فيديو السحابة (٥٠٠ طن) نزل على يوتيوب وتيك توك وإنستجرام",
+   "en": "The 500-ton cloud video is out on YouTube, TikTok and Instagram"
   }
  ],
  "missed": [
   {
-   "ar": "خطة ال٧ قنوات اتلغت، والتركيز بقى على القنوات الأربعة دول بس",
-   "en": "The 7-channel plan was dropped; focus is now on these four channels only"
+   "ar": "غابة باندو: ٦٦ مشاهدة على تيك توك (الأضعف)",
+   "en": "Pando forest: 66 views on TikTok (weakest)"
   },
   {
-   "ar": "٤١ فيديو قديم اتحوّلوا لخاص عشان القنوات تبقى نضيفة (مفيش حاجة اتمسحت)",
-   "en": "41 old videos were set to Private to keep the channels tidy (nothing deleted)"
+   "ar": "صوتك في التسجيلات: ٦٧ مشاهدة على تيك توك",
+   "en": "Why your voice sounds odd in recordings: 67 views on TikTok"
+  },
+  {
+   "ar": "القمر بالنهار: ٧٢ مشاهدة على تيك توك",
+   "en": "Seeing the moon in daytime: 72 views on TikTok"
+  },
+  {
+   "ar": "ولا فيديو لحد دلوقتي وصل لألف مشاهدة. ده مقارنة بحد أدنى لقناة جديدة.",
+   "en": "No video has reached 1,000 views yet (a new-channel baseline)."
   }
  ],
  "next": [
   {
-   "ar": "فيديوهات جديدة على القناتين: «ليه كده؟» وWait, Why?",
-   "en": "New videos on both YouTube channels: ليه كده؟ and Wait, Why?"
+   "ar": "تيك توك الجاي: النهارده الساعة ٦:٣٠ مساءً (بتوقيت دبي). العنوان لسه ما اتحددش",
+   "en": "Next TikTok: today 6:30 PM (Dubai time). Title not set yet"
   },
   {
-   "ar": "كل فيديو جديد بينزل تيك توك وإنستجرام كمان",
-   "en": "Every new video also lands on TikTok and Instagram"
+   "ar": "يوتيوب الجاي: لسه ما اتجدولش",
+   "en": "Next YouTube: to be scheduled"
   },
   {
-   "ar": "أرقام تيك توك وإنستجرام هتظهر هنا أول بأول",
-   "en": "TikTok and Instagram numbers will appear here as they come in"
-  },
-  {
-   "ar": "الفيديو الجاي من التصويت اللي تحت، صوّت",
-   "en": "The next video comes from the poll below, so vote"
+   "ar": "إنستجرام الجاي: paper_money، النهارده الساعة ٩:٣٠ مساءً (بتوقيت دبي)",
+   "en": "Next Instagram: paper_money, today 9:30 PM (Dubai time)"
   }
  ],
  "poll": {
