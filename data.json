@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 17:00",
+ "updated": "2026-11-29 17:06",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -232,7 +232,7 @@
    "subs": 1,
    "views": null,
    "target": null,
-   "asof": "2026-11-29",
+   "asof": "2026-11-29 17:05",
    "blurb": {
     "ar": "إنستجرام: ريلز القناة.",
     "en": "Instagram: the channel's Reels."
@@ -241,15 +241,16 @@
    "manual": true,
    "recent": [
     {
-     "title": "Cloud video (Reel)",
-     "views": null,
+     "title": "Cloud 500 tons (Reel)",
+     "published": null,
+     "views": 3,
      "likes": null,
      "comments": null
     }
    ],
    "partial": {
-    "ar": "أرقام يدوية: مشاهدات ولايكات وكومنتات الريل لسه ما اتسجلتش.",
-    "en": "Manual numbers: the Reel's views, likes and comments are not recorded yet."
+    "ar": "أرقام يدوية من صاحب القناة (5:05 م دبي): الريل 3 مشاهدات. الحساب كله عليه لايك واحد، ولايكات وكومنتات كل ريل لسه مش ظاهرة.",
+    "en": "Manual numbers from the channel owner (5:05 PM Dubai): the Reel has 3 views. The whole account has 1 like; per-Reel likes and comments are not visible yet."
    }
   }
  ],
