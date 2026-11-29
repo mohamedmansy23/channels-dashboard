@@ -27,17 +27,20 @@ for ch in data["channels"]:
     ch["videos"] = int(st["videoCount"])
     ch["asof"] = today
     up = item["contentDetails"]["relatedPlaylists"]["uploads"]
-    pl = get("playlistItems", part="contentDetails", playlistId=up, maxResults=5)
+    pl = get("playlistItems", part="contentDetails", playlistId=up, maxResults=50)
     ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
     vids = []
     if ids:
-        vr = get("videos", part="snippet,statistics", id=",".join(ids))
+      for k in range(0, len(ids), 50):
+        vr = get("videos", part="snippet,statistics", id=",".join(ids[k:k+50]))
         for v in vr.get("items", []):
             vids.append({
                 "id": v["id"],
                 "title": v["snippet"]["title"],
                 "published": v["snippet"]["publishedAt"][:10],
                 "views": int(v["statistics"].get("viewCount", 0)),
+                "likes": int(v["statistics"]["likeCount"]) if "likeCount" in v["statistics"] else None,
+                "comments": int(v["statistics"]["commentCount"]) if "commentCount" in v["statistics"] else None,
             })
     ch["recent"] = vids
 
