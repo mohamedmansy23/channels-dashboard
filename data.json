@@ -18,36 +18,40 @@
    "name_en": "Arabic channel",
    "handle": "@LehKedaShorts",
    "url": "https://www.youtube.com/@LehKedaShorts",
-   "subs": 14,
-   "views": null,
+   "subs": 17,
+   "views": 3256,
    "target": 1000,
    "asof": "2026-11-29",
    "blurb": {
     "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
     "en": "Arabic Shorts: why things work the way they do."
-   }
+   },
+   "short": "YT AR",
+   "videos": 4
   },
   {
    "id": "yt-en",
    "platform": "YouTube",
-   "name_ar": "القناة الإنجليزية",
+   "name_ar": "Why It Works (إنجليزي)",
    "name_en": "Why It Works",
    "handle": "@SimplyEngineeredHQ",
    "url": "https://www.youtube.com/@SimplyEngineeredHQ",
-   "subs": 11,
-   "views": null,
+   "subs": 12,
+   "views": 3389,
    "target": 1000,
    "asof": "2026-11-29",
    "blurb": {
     "ar": "شورتس بالإنجليزي، نفس الفكرة.",
     "en": "English Shorts, same idea."
-   }
+   },
+   "short": "YT EN",
+   "videos": 3
   },
   {
    "id": "tt",
    "platform": "TikTok",
-   "name_ar": "تيك توك",
-   "name_en": "TikTok",
+   "name_ar": "تيك توك (عربي)",
+   "name_en": "TikTok (Arabic)",
    "handle": "@lehkedashorts",
    "url": "https://www.tiktok.com/@lehkedashorts",
    "subs": null,
@@ -55,8 +59,26 @@
    "target": null,
    "asof": null,
    "blurb": {
-    "ar": "تيك توك: بييجي بعد YouTube.",
-    "en": "TikTok: comes after YouTube."
+    "ar": "تيك توك العربي: بييجي بعد YouTube.",
+    "en": "Arabic TikTok: comes after YouTube."
+   },
+   "short": "TikTok AR"
+  },
+  {
+   "id": "ig",
+   "platform": "Instagram",
+   "name_ar": "إنستجرام",
+   "name_en": "Instagram",
+   "short": "Instagram",
+   "handle": "@lehkedashorts",
+   "url": "https://www.instagram.com/lehkedashorts/",
+   "subs": null,
+   "views": null,
+   "target": null,
+   "asof": null,
+   "blurb": {
+    "ar": "إنستجرام: نفس المحتوى بعد YouTube.",
+    "en": "Instagram: same content, after YouTube."
    }
   }
  ],
@@ -134,5 +156,8 @@
    "Numbers come only from public channel pages or from the channel owner. Nothing is made up.",
    "Here you'll find the weekly target, what hit, what didn't, what's next, and a poll for upcoming videos."
   ]
+ },
+ "owner": {
+  "repo": "https://github.com/mohamedmansy23/channels-dashboard"
  }
 }
