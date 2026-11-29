@@ -123,8 +123,64 @@
     "en": "Arabic TikTok."
    },
    "short": "TikTok AR",
-   "videos": null,
-   "manual": true
+   "videos": 13,
+   "manual": true,
+   "likes_total": 23,
+   "partial": {
+    "ar": "أرقام جزئية: لسه ٦ بوستات أقدم مش متسجلة. إجمالي المشاهدات = مجموع اللي اتسجل بس.",
+    "en": "Partial: 6 older posts are not recorded yet. Total views = sum of the posts recorded so far."
+   },
+   "recent": [
+    {
+     "title": "سحابة 500 طن",
+     "published": "2026-11-29",
+     "views": 98,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "title": "سفينة حديد تطفو",
+     "published": "2026-11-29",
+     "views": 328,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "title": "حريق الوراق",
+     "published": "2026-11-27",
+     "views": 221,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "title": "لو الشمس اختفت",
+     "published": "2026-11-27",
+     "views": 220,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "title": "كوبري ميلو",
+     "published": "2026-11-26",
+     "views": 120,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "title": "غابة باندو",
+     "published": "2026-11-25",
+     "views": 66,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "title": "ليه بنعطس",
+     "published": "2026-11-24",
+     "views": 121,
+     "likes": 0,
+     "comments": 0
+    }
+   ]
   },
   {
    "id": "ig",
@@ -151,7 +207,11 @@
      "likes": null,
      "comments": null
     }
-   ]
+   ],
+   "partial": {
+    "ar": "أرقام يدوية: مشاهدات ولايكات وكومنتات الريل لسه ما اتسجلتش.",
+    "en": "Manual numbers: the Reel's views, likes and comments are not recorded yet."
+   }
   }
  ],
  "hit": [
