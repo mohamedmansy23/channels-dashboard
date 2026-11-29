@@ -1,20 +1,29 @@
 let D,lang=localStorage.getItem('lang')||'ar';
 const T={ar:{title:'لوحة القنوات',ch:'القنوات',hit:'اللي نجح',miss:'اللي ماحصلش',next:'الجاي',now:'دلوقتي',target:'الهدف',asof:'بتاريخ',na:'لسه مفيش رقم',
- pw:'اختيار صاحب القناة',pnone:'لسه ما اتحددش',adv:'التصويت استشاري، وصاحب القناة هو اللي بيختار الفيديو.',pn:'صوتك محفوظ على جهازك بس. غيّر اختيارك في أي وقت.',reset:'امسح التصويت',foot:'الأرقام من صفحات القنوات العامة أو من صاحب القناة. مفيش أرقام مختلقة.',lang:'English',subs:'مشترك',wk:'اتحسب من أول الأسبوع'},
+ pw:'اختيار صاحب القناة',pnone:'لسه ما اتحددش',adv:'التصويت استشاري، وصاحب القناة هو اللي بيختار الفيديو.',pn:'صوتك محفوظ على جهازك بس. غيّر اختيارك في أي وقت.',reset:'امسح التصويت',foot:'الأرقام من صفحات القنوات العامة أو من صاحب القناة. مفيش أرقام مختلقة.',lang:'English',subs:'مشترك',views:'مشاهدات',recent:'آخر الفيديوهات',wk:'اتحسب من أول الأسبوع'},
  en:{title:'Channel Dashboard',ch:'Channels',hit:'What hit',miss:'What didn\'t',next:"What's coming",now:'Now',target:'Target',asof:'as of',na:'no number yet',
- pw:'Owner\'s pick',pnone:'not picked yet',adv:'Voting is advisory. The channel owner picks the video.',pn:'Your vote is saved on this device only. Change it any time.',reset:'Clear vote',foot:'Numbers come from public channel pages or from the channel owner. Nothing is made up.',lang:'العربية',subs:'subscribers',wk:'counted from the start of the week'}};
+ pw:'Owner\'s pick',pnone:'not picked yet',adv:'Voting is advisory. The channel owner picks the video.',pn:'Your vote is saved on this device only. Change it any time.',reset:'Clear vote',foot:'Numbers come from public channel pages or from the channel owner. Nothing is made up.',lang:'العربية',subs:'subscribers',views:'views',recent:'Latest videos',wk:'counted from the start of the week'}};
 const $=id=>document.getElementById(id);
 const pg=document.body.dataset.page;
 const key='vote';
-const NAV={ar:['الرئيسية','عن القنوات'],en:['Home','About']};
+const NAV={ar:['الرئيسية','عن القنوات','المالك'],en:['Home','About','Owner']};
 function render(){
   const t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $('title').textContent=t.title;$('lang').textContent=t.lang;
-  $('nav').innerHTML=`<a href="index.html">${NAV[lang][0]}</a><a href="about.html">${NAV[lang][1]}</a>`+D.channels.map(c=>`<a href="channel-${c.id}.html">${c.platform==='YouTube'?'YT ':''}${c.id==='yt-ar'?'AR':c.id==='yt-en'?'EN':'TikTok'}</a>`).join('');
+  $('nav').innerHTML=`<a href="index.html">${NAV[lang][0]}</a><a href="about.html">${NAV[lang][1]}</a><a href="owner.html">${NAV[lang][2]}</a>`+D.channels.map(c=>`<a href="channel-${c.id}.html">${c.short}</a>`).join('');
   $('foot').textContent=t.foot+' · '+D.updated;
+  if(pg==='owner'){const R=D.owner.repo,E=f=>R+'/edit/main/'+f;
+   $('ownT').textContent=NAV[lang][2];
+   $('ownB').innerHTML=(lang==='ar'?`<p>الصفحة دي للمالك بس. مفيش تسجيل دخول على الموقع نفسه. الدخول بيتم عن طريق GitHub (حساب المالك)، وGitHub هو اللي بيحمي التعديل. الزوار بيشوفوا الموقع بس.</p>`:`<p>This area is for the owner. The site itself has no login. Signing in happens on GitHub (the owner's account), and GitHub protects editing. Visitors can only view.</p>`)
+    +`<p><a class="btn" href="${E('data.json')}" target="_blank" rel="noopener">${lang==='ar'?'عدّل الأرقام والاختيار (data.json)':'Edit numbers and pick (data.json)'}</a></p>`
+    +`<h3>${lang==='ar'?'اختار الفيديو الجاي':'Pick the next video'}</h3><div id="pick"></div><p class="muted" id="pickOut"></p>`
+    +`<p class="muted">${lang==='ar'?'اضغط على اختيار، انسخ السطر، والصقه في data.json في خانة winner.':'Tap an option, copy the line, paste it into data.json at the winner field.'}</p>`;
+   $('pick').innerHTML=D.poll.options.map(o=>`<button class="opt" data-w="${o.id}"><span>${o[lang]}</span></button>`).join('');
+   document.querySelectorAll('#pick .opt').forEach(b=>b.onclick=()=>{$('pickOut').textContent='"winner": "'+b.dataset.w+'"'});
+   return}
   if(pg==='about'){$('aboutT').textContent=NAV[lang][1];$('aboutB').innerHTML=D.about[lang].map(x=>`<p>${x}</p>`).join('');return}
   if(pg.startsWith('channel:')){const c=D.channels.find(x=>x.id===pg.slice(8));
-   $('chDetail').innerHTML=`<div class="pf">${c.platform}</div><h2>${c['name_'+lang]}</h2><p>${c.blurb[lang]}</p><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a><div class="n big">${c.subs==null?'—':c.subs} <small>${t.subs}</small></div><div class="muted">${c.subs==null?t.na:t.asof+' '+c.asof}${c.target?' · '+t.target+': '+c.target:''}</div>`+(c.target&&c.subs!=null?`<div class="bar"><div style="width:${Math.min(100,c.subs/c.target*100)}%"></div></div>`:'');return}
+   $('chDetail').innerHTML=`<div class="pf">${c.platform}</div><h2>${c['name_'+lang]}</h2><p>${c.blurb[lang]}</p><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a><div class="n big">${c.subs==null?'—':c.subs} <small>${t.subs}</small></div><div class="muted">${c.subs==null?t.na:t.asof+' '+c.asof}${c.target?' · '+t.target+': '+c.target:''}</div>`+(c.views!=null?`<p class="muted">${t.views}: ${c.views}</p>`:'')+(c.recent&&c.recent.length?`<h3>${t.recent}</h3><ul>`+c.recent.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">${v.title}</a> <span class="muted">· ${v.views} ${t.views} · ${v.published}</span></li>`).join('')+'</ul>':'')+(c.target&&c.subs!=null?`<div class="bar"><div style="width:${Math.min(100,c.subs/c.target*100)}%"></div></div>`:'');return}
   const w=D.week,subs=D.channels.reduce((a,c)=>a+(c.subs||0),0),gained=Math.max(0,subs-w.baseline);
   $('weekTitle').textContent=w['label_'+lang];$('weekNow').textContent=gained;$('weekGoal').textContent=w.goal;
   $('weekUnit').textContent=w['unit_'+lang];$('weekBar').style.width=Math.min(100,gained/w.goal*100)+'%';
@@ -22,7 +31,7 @@ function render(){
   $('chTitle').textContent=t.ch;
   $('channels').innerHTML=D.channels.map(c=>`<div class="card ch"><div class="pf">${c.platform}</div><h3><a href="channel-${c.id}.html">${c['name_'+lang]}</a></h3><a href="${c.url}" target="_blank" rel="noopener">${c.handle}</a>
    <div class="n">${c.subs==null?'—':c.subs} <small class="muted">${t.subs}</small></div>
-   <div class="muted">${c.subs==null?t.na:t.asof+' '+c.asof}${c.target?' · '+t.target+': '+c.target:''}</div></div>`).join('');
+   <div class="muted">${c.views!=null?t.views+': '+c.views+' · ':''}${c.subs==null?t.na:t.asof+' '+c.asof}${c.target?' · '+t.target+': '+c.target:''}</div></div>`).join('');
   [['hit','hitT','hit'],['missed','missT','miss'],['next','nextT','next']].forEach(([a,b,k])=>{$(b).textContent=t[k];$(a).innerHTML=D[a].map(x=>`<li>${x[lang]}</li>`).join('')});
   $('pollQ').textContent=D.poll['question_'+lang];
   const v=localStorage.getItem(key);
@@ -31,5 +40,11 @@ function render(){
   const wo=D.poll.options.find(o=>o.id===D.poll.winner);$('pollNote').textContent=t.pw+': '+(wo?wo[lang]:t.pnone)+' · '+t.adv+' '+t.pn;$('reset').textContent=t.reset;
 }
 $('lang').onclick=()=>{lang=lang==='ar'?'en':'ar';localStorage.setItem('lang',lang);render()};
-$('reset').onclick=()=>{localStorage.removeItem(key);render()};
+if($('reset'))$('reset').onclick=()=>{localStorage.removeItem(key);render()};
 fetch('data.json').then(r=>r.json()).then(d=>{D=d;render()});
+
+(function(){const k='theme',r=document.documentElement;
+ function apply(t){r.dataset.theme=t;const b=document.getElementById('theme');if(b)b.textContent=t==='dark'?'☀':'☾'}
+ const saved=localStorage.getItem(k)||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');apply(saved);
+ document.addEventListener('DOMContentLoaded',()=>{apply(r.dataset.theme);document.getElementById('theme').onclick=()=>{const t=r.dataset.theme==='dark'?'light':'dark';localStorage.setItem(k,t);apply(t)}});
+})();
