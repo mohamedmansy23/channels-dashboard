@@ -11,7 +11,7 @@ def get(path, **params):
 with open("data.json", encoding="utf-8") as f:
     data = json.load(f)
 
-today = datetime.date.today().isoformat()
+today = (datetime.datetime.utcnow()+datetime.timedelta(hours=4)).strftime("%Y-%m-%d %H:%M")
 for ch in data["channels"]:
     if ch["platform"] != "YouTube":
         continue
@@ -43,6 +43,7 @@ for ch in data["channels"]:
                 "comments": int(v["statistics"]["commentCount"]) if "commentCount" in v["statistics"] else None,
             })
     ch["recent"] = vids
+    ch["views"] = sum(v["views"] for v in vids)
 
 data["updated"] = today
 with open("data.json", "w", encoding="utf-8") as f:
