@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 22:43",
+ "updated": "2026-11-30 00:35",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -21,7 +21,7 @@
    "subs": 17,
    "views": 3971,
    "target": 1000,
-   "asof": "2026-11-29 22:43",
+   "asof": "2026-11-30 00:35",
    "blurb": {
     "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
     "en": "Arabic Shorts: why things work the way they do."
@@ -71,9 +71,9 @@
    "handle": "@SimplyEngineeredHQ",
    "url": "https://www.youtube.com/@SimplyEngineeredHQ",
    "subs": 13,
-   "views": 977,
+   "views": 980,
    "target": 1000,
-   "asof": "2026-11-29 22:43",
+   "asof": "2026-11-30 00:35",
    "blurb": {
     "ar": "شورتس بالإنجليزي، نفس الفكرة.",
     "en": "English Shorts, same idea."
@@ -101,7 +101,7 @@
      "id": "v50jV2wzSnU",
      "title": "Why can you see the Moon in broad daylight? 🌙",
      "published": "2026-11-24",
-     "views": 948,
+     "views": 951,
      "likes": 30,
      "comments": 0
     }
