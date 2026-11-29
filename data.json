@@ -14,7 +14,7 @@
   {
    "id": "yt-ar",
    "platform": "YouTube",
-   "name_ar": "السر ورا الشيء",
+   "name_ar": "ليه كده؟",
    "name_en": "Arabic channel",
    "handle": "@LehKedaShorts",
    "url": "https://www.youtube.com/@LehKedaShorts",
@@ -66,8 +66,8 @@
   {
    "id": "yt-en",
    "platform": "YouTube",
-   "name_ar": "Why It Works (إنجليزي)",
-   "name_en": "Why It Works",
+   "name_ar": "Wait, Why? (إنجليزي)",
+   "name_en": "Wait, Why?",
    "handle": "@SimplyEngineeredHQ",
    "url": "https://www.youtube.com/@SimplyEngineeredHQ",
    "subs": 13,
@@ -119,8 +119,8 @@
    "target": null,
    "asof": "2026-11-29",
    "blurb": {
-    "ar": "تيك توك العربي: بييجي بعد YouTube.",
-    "en": "Arabic TikTok: comes after YouTube."
+    "ar": "تيك توك العربي.",
+    "en": "Arabic TikTok."
    },
    "short": "TikTok AR",
    "videos": null,
@@ -139,8 +139,8 @@
    "target": null,
    "asof": "2026-11-29",
    "blurb": {
-    "ar": "إنستجرام: نفس المحتوى بعد YouTube.",
-    "en": "Instagram: same content, after YouTube."
+    "ar": "إنستجرام: ريلز القناة.",
+    "en": "Instagram: the channel's Reels."
    },
    "videos": 1,
    "manual": true,
@@ -180,8 +180,8 @@
    "en": "Upload the first video on each channel"
   },
   {
-   "ar": "تغيير اسم القناة العربي لـ \"السر ورا الشيء\"",
-   "en": "Rename the Arabic channel to \"السر ورا الشيء\""
+   "ar": "تغيير اسم القناة العربي لـ \"ليه كده؟\"",
+   "en": "Rename the Arabic channel to \"ليه كده؟\""
   },
   {
    "ar": "تيك توك: بعدين",
@@ -217,13 +217,13 @@
  },
  "about": {
   "ar": [
-   "الموقع ده لوحة متابعة لقنوات \"السر ورا الشيء\" و Why It Works وتيك توك.",
+   "الموقع ده لوحة متابعة لقنوات \"ليه كده؟\" و Wait, Why? وتيك توك.",
    "القنوات بتشرح بسرعة (٢٥ إلى ٣٥ ثانية) ليه الحاجات بتحصل بالشكل ده، والصورة بتوضح كل جملة.",
    "الأرقام هنا من صفحات القنوات العامة أو من صاحب القناة بس. مفيش أرقام مختلقة.",
    "هتلاقي هنا: هدف الأسبوع، اللي نجح واللي لا، الجاي، وتصويت على الفيديوهات الجاية."
   ],
   "en": [
-   "This site tracks the channels: \"السر ورا الشيء\" (Arabic), Why It Works (English) and TikTok.",
+   "This site tracks the channels: \"ليه كده؟\" (Arabic), Wait, Why? (English) and TikTok.",
    "The channels explain in 25 to 35 seconds why things work the way they do, with the picture showing each sentence.",
    "Numbers come only from public channel pages or from the channel owner. Nothing is made up.",
    "Here you'll find the weekly target, what hit, what didn't, what's next, and a poll for upcoming videos."
