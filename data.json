@@ -123,64 +123,8 @@
     "en": "Arabic TikTok."
    },
    "short": "TikTok AR",
-   "videos": 13,
-   "manual": true,
-   "likes_total": 23,
-   "partial": {
-    "ar": "أرقام جزئية: لسه ٦ بوستات أقدم مش متسجلة. إجمالي المشاهدات = مجموع اللي اتسجل بس.",
-    "en": "Partial: 6 older posts are not recorded yet. Total views = sum of the posts recorded so far."
-   },
-   "recent": [
-    {
-     "title": "سحابة 500 طن",
-     "published": "2026-11-29",
-     "views": 98,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "سفينة حديد تطفو",
-     "published": "2026-11-29",
-     "views": 328,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "title": "حريق الوراق",
-     "published": "2026-11-27",
-     "views": 221,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "title": "لو الشمس اختفت",
-     "published": "2026-11-27",
-     "views": 220,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "title": "كوبري ميلو",
-     "published": "2026-11-26",
-     "views": 120,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "غابة باندو",
-     "published": "2026-11-25",
-     "views": 66,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "ليه بنعطس",
-     "published": "2026-11-24",
-     "views": 121,
-     "likes": 0,
-     "comments": 0
-    }
-   ]
+   "videos": null,
+   "manual": true
   },
   {
    "id": "ig",
@@ -207,49 +151,61 @@
      "likes": null,
      "comments": null
     }
-   ],
-   "partial": {
-    "ar": "أرقام يدوية: مشاهدات ولايكات وكومنتات الريل لسه ما اتسجلتش.",
-    "en": "Manual numbers: the Reel's views, likes and comments are not recorded yet."
-   }
+   ]
   }
  ],
  "hit": [
   {
-   "ar": "قناتين بس بدل ٧: واحدة عربي وواحدة إنجليزي",
-   "en": "Focused on 2 channels instead of 7: one Arabic, one English"
+   "ar": "قناتين يوتيوب بدل ٧: «ليه كده؟» بالعربي وWait, Why? بالإنجليزي",
+   "en": "Two YouTube channels instead of 7: ليه كده؟ in Arabic and Wait, Why? in English"
   },
   {
-   "ar": "أول فيديوهين جاهزين: كرة القصدير مقابل المركب، ومحطة الفضاء وهي بتقع",
-   "en": "First 2 videos built: foil ball vs boat, and the falling ISS"
+   "ar": "٤ فيديوهات على «ليه كده؟»، آخرها «السحابة اللي فوق راسك وزنها ٥٠٠ طن»",
+   "en": "4 videos on ليه كده؟, latest: the 500-ton cloud above your head"
   },
   {
-   "ar": "فيديو السحابة (٥٠٠ طن) نزل على القناة العربي",
-   "en": "The cloud video (500 tons) is live on the Arabic channel"
+   "ar": "٣ فيديوهات على Wait, Why?، آخرها كوبري تاكوما اللي اتلوى ووقع",
+   "en": "3 videos on Wait, Why?, latest: the Tacoma bridge that twisted itself apart"
   },
   {
-   "ar": "فيديو جسر تاكوما نزل على القناة الإنجليزي",
-   "en": "The Tacoma bridge video is live on the English channel"
+   "ar": "تيك توك شغال: ١٣ فيديو نزلوا على @lehkedashorts",
+   "en": "TikTok is rolling: 13 videos posted on @lehkedashorts"
+  },
+  {
+   "ar": "أول ريل على إنستجرام: فيديو السحابة",
+   "en": "First Instagram Reel is up: the cloud video"
+  },
+  {
+   "ar": "أرقام يوتيوب هنا بتتحدّث لوحدها كل ساعة",
+   "en": "YouTube numbers here update themselves every hour"
   }
  ],
  "missed": [
   {
-   "ar": "خطة ٧ قنوات اتلغت",
-   "en": "The 7-channel plan was dropped"
+   "ar": "خطة ال٧ قنوات اتلغت، والتركيز بقى على القنوات الأربعة دول بس",
+   "en": "The 7-channel plan was dropped; focus is now on these four channels only"
   },
   {
-   "ar": "الفيديوهات القديمة اتحولت لخاص (مفيش حاجة اتمسحت)",
-   "en": "Old videos set to Private (nothing deleted)"
+   "ar": "٤١ فيديو قديم اتحوّلوا لخاص عشان القنوات تبقى نضيفة (مفيش حاجة اتمسحت)",
+   "en": "41 old videos were set to Private to keep the channels tidy (nothing deleted)"
   }
  ],
  "next": [
   {
-   "ar": "فيديوهات جديدة على القناتين",
-   "en": "New videos on both channels"
+   "ar": "فيديوهات جديدة على القناتين: «ليه كده؟» وWait, Why?",
+   "en": "New videos on both YouTube channels: ليه كده؟ and Wait, Why?"
   },
   {
-   "ar": "تيك توك: بعدين",
-   "en": "TikTok: later"
+   "ar": "كل فيديو جديد بينزل تيك توك وإنستجرام كمان",
+   "en": "Every new video also lands on TikTok and Instagram"
+  },
+  {
+   "ar": "أرقام تيك توك وإنستجرام هتظهر هنا أول بأول",
+   "en": "TikTok and Instagram numbers will appear here as they come in"
+  },
+  {
+   "ar": "الفيديو الجاي من التصويت اللي تحت، صوّت",
+   "en": "The next video comes from the poll below, so vote"
   }
  ],
  "poll": {
