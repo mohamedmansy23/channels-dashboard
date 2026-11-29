@@ -1,0 +1,27 @@
+:root{--bg:#0f1420;--card:#18202f;--fg:#eef2f8;--mut:#93a0b5;--acc:#4cc9a6;--acc2:#f5b942;--bd:#26314a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,sans-serif;line-height:1.6}
+header{flex-wrap:wrap;gap:12px;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(16px,4vw,48px)}
+h1{margin:0;font-size:1.6rem}
+main{max-width:1000px;margin:0 auto;padding:0 16px 40px;display:grid;gap:20px}
+h2{margin:0 0 10px;font-size:1.25rem}h3{margin:0 0 8px;font-size:1.05rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}
+.big{font-size:2.4rem;font-weight:700;color:var(--acc)}.big small{font-size:1rem;color:var(--mut);font-weight:400}
+.bar{height:12px;background:var(--bd);border-radius:99px;overflow:hidden}
+.bar div{height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));width:0;transition:width .6s}
+.muted{color:var(--mut);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.ch a{color:var(--acc);text-decoration:none;direction:ltr;unicode-bidi:plaintext}
+.ch .pf{font-size:.8rem;color:var(--acc2)}
+.ch .n{font-size:1.8rem;font-weight:700}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+ul{margin:0;padding-inline-start:20px}li{margin:6px 0}
+.opt{display:block;width:100%;text-align:start;background:#101826;color:var(--fg);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer;position:relative;overflow:hidden}
+.opt .fill{position:absolute;inset-block:0;inset-inline-start:0;background:rgba(76,201,166,.22);width:0;transition:width .5s}
+.opt span{position:relative}.opt.me{border-color:var(--acc)}
+button{font:inherit;cursor:pointer}
+#lang,.ghost{background:transparent;color:var(--fg);border:1px solid var(--bd);border-radius:99px;padding:6px 16px}
+footer{text-align:center;padding:20px}
+nav{display:flex;gap:14px;flex-wrap:wrap}nav a,.brand{color:var(--fg);text-decoration:none}nav a{color:var(--mut)}nav a:hover{color:var(--acc)}.brand{font-size:1.4rem;font-weight:700}
+.ch h3 a{color:var(--fg)}
+.week .big{unicode-bidi:isolate}.week .big .num{direction:ltr;display:inline-block}
