@@ -162,6 +162,14 @@
   {
    "ar": "أول فيديوهين جاهزين: كرة القصدير مقابل المركب، ومحطة الفضاء وهي بتقع",
    "en": "First 2 videos built: foil ball vs boat, and the falling ISS"
+  },
+  {
+   "ar": "فيديو السحابة (٥٠٠ طن) نزل على القناة العربي",
+   "en": "The cloud video (500 tons) is live on the Arabic channel"
+  },
+  {
+   "ar": "فيديو جسر تاكوما نزل على القناة الإنجليزي",
+   "en": "The Tacoma bridge video is live on the English channel"
   }
  ],
  "missed": [
@@ -176,8 +184,8 @@
  ],
  "next": [
   {
-   "ar": "رفع أول فيديو على كل قناة",
-   "en": "Upload the first video on each channel"
+   "ar": "فيديوهات جديدة على القناتين",
+   "en": "New videos on both channels"
   },
   {
    "ar": "تيك توك: بعدين",
