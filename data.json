@@ -100,15 +100,17 @@
    "name_en": "TikTok (Arabic)",
    "handle": "@lehkedashorts",
    "url": "https://www.tiktok.com/@lehkedashorts",
-   "subs": null,
+   "subs": 4,
    "views": null,
    "target": null,
-   "asof": null,
+   "asof": "2026-11-29",
    "blurb": {
     "ar": "تيك توك العربي: بييجي بعد YouTube.",
     "en": "Arabic TikTok: comes after YouTube."
    },
-   "short": "TikTok AR"
+   "short": "TikTok AR",
+   "videos": null,
+   "manual": true
   },
   {
    "id": "ig",
@@ -118,14 +120,24 @@
    "short": "Instagram",
    "handle": "@lehkedashorts",
    "url": "https://www.instagram.com/lehkedashorts/",
-   "subs": null,
+   "subs": 1,
    "views": null,
    "target": null,
-   "asof": null,
+   "asof": "2026-11-29",
    "blurb": {
     "ar": "إنستجرام: نفس المحتوى بعد YouTube.",
     "en": "Instagram: same content, after YouTube."
-   }
+   },
+   "videos": 1,
+   "manual": true,
+   "recent": [
+    {
+     "title": "Cloud video (Reel)",
+     "views": null,
+     "likes": null,
+     "comments": null
+    }
+   ]
   }
  ],
  "hit": [
@@ -136,14 +148,6 @@
   {
    "ar": "أول فيديوهين جاهزين: كرة القصدير مقابل المركب، ومحطة الفضاء وهي بتقع",
    "en": "First 2 videos built: foil ball vs boat, and the falling ISS"
-  },
-  {
-   "ar": "فيديو السحابة (٥٠٠ طن) نزل على القناة العربي",
-   "en": "The cloud video (500 tons) is live on the Arabic channel"
-  },
-  {
-   "ar": "فيديو جسر تاكوما نزل على القناة الإنجليزي",
-   "en": "The Tacoma bridge video is live on the English channel"
   }
  ],
  "missed": [
@@ -158,8 +162,8 @@
  ],
  "next": [
   {
-   "ar": "فيديوهات جديدة على القناتين",
-   "en": "New videos on both channels"
+   "ar": "رفع أول فيديو على كل قناة",
+   "en": "Upload the first video on each channel"
   },
   {
    "ar": "تغيير اسم القناة العربي لـ \"السر ورا الشيء\"",
