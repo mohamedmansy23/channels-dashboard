@@ -31,3 +31,31 @@ a{color:var(--acc)}.btn{color:#fff!important}
 
 .brand{display:inline-flex;align-items:center;gap:10px}.brand::before{content:"";width:36px;height:36px;border-radius:50%;background:url(assets/logo.png) center/cover;box-shadow:0 0 0 2px var(--acc,#f90);flex:none}
 @media(max-width:600px){header{padding:14px 14px}.brand{font-size:1.15rem}.brand::before{width:30px;height:30px}nav{gap:10px;font-size:.95rem}}
+
+/* home: what hit / what didn't / what's next */
+:root,[data-theme=dark]{--bad:#e5707a}
+[data-theme=light]{--bad:#c2434f}
+.cols .card{border-top:3px solid var(--bd)}
+.cols .card.hit{border-top-color:var(--acc)}
+.cols .card.miss{border-top-color:var(--bad)}
+.cols .card.next{border-top-color:var(--acc2)}
+.cols .card h3{display:flex;align-items:center;gap:8px}
+.cols .card h3::before{display:inline-flex;align-items:center;justify-content:center;width:1.6em;height:1.6em;border-radius:50%;font-size:.8em;flex:none}
+.cols .hit h3::before{content:"✓";background:rgba(76,201,166,.16);color:var(--acc)}
+.cols .miss h3::before{content:"✕";background:rgba(229,112,122,.14);color:var(--bad)}
+.cols .next h3::before{content:"»";background:rgba(245,185,66,.14);color:var(--acc2)}
+.cols ul{list-style:none;padding:0;margin:0}
+.cols li{position:relative;padding-inline-start:1.5em;margin:8px 0}
+.cols li::before{position:absolute;inset-inline-start:0;font-weight:700}
+.cols .hit li::before{content:"✓";color:var(--acc)}
+.cols .miss li::before{content:"✕";color:var(--bad)}
+.cols .next li::before{content:"◂";color:var(--acc2)}
+html[dir=ltr] .cols .next li::before{content:"▸"}
+
+.poll .opt{display:flex;align-items:center;gap:12px;padding:14px;transition:transform .15s,border-color .15s}
+.poll .opt:hover{transform:translateY(-1px);border-color:var(--acc)}
+.poll .no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--bd);display:grid;place-items:center;font-size:.9rem}
+.poll .opt.me{background:rgba(76,201,166,.16);border-width:2px}.poll .opt.me .no{background:var(--acc);color:#fff}
+.poll .tx{flex:1}.poll .tag{font-style:normal;font-size:.75rem;padding:2px 10px;border-radius:99px;background:var(--acc2);color:#17202e;white-space:nowrap}
+.poll .tag.mine{background:var(--acc);color:#fff}.poll .opt.win{border-color:var(--acc2)}
+.poll #pollNote{line-height:1.9}
