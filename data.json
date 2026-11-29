@@ -1,0 +1,138 @@
+{
+ "updated": "2026-11-29",
+ "week": {
+  "label_ar": "هدف الأسبوع",
+  "label_en": "This week's target",
+  "goal": 1000,
+  "unit_ar": "مشترك",
+  "unit_en": "subscribers",
+  "note_ar": "إجمالي المشتركين الجدد على كل القنوات خلال الأسبوع.",
+  "note_en": "New subscribers across all channels this week.",
+  "baseline": 25
+ },
+ "channels": [
+  {
+   "id": "yt-ar",
+   "platform": "YouTube",
+   "name_ar": "السر ورا الشيء",
+   "name_en": "Arabic channel",
+   "handle": "@LehKedaShorts",
+   "url": "https://www.youtube.com/@LehKedaShorts",
+   "subs": 14,
+   "views": null,
+   "target": 1000,
+   "asof": "2026-11-29",
+   "blurb": {
+    "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
+    "en": "Arabic Shorts: why things work the way they do."
+   }
+  },
+  {
+   "id": "yt-en",
+   "platform": "YouTube",
+   "name_ar": "القناة الإنجليزية",
+   "name_en": "Why It Works",
+   "handle": "@SimplyEngineeredHQ",
+   "url": "https://www.youtube.com/@SimplyEngineeredHQ",
+   "subs": 11,
+   "views": null,
+   "target": 1000,
+   "asof": "2026-11-29",
+   "blurb": {
+    "ar": "شورتس بالإنجليزي، نفس الفكرة.",
+    "en": "English Shorts, same idea."
+   }
+  },
+  {
+   "id": "tt",
+   "platform": "TikTok",
+   "name_ar": "تيك توك",
+   "name_en": "TikTok",
+   "handle": "@lehkedashorts",
+   "url": "https://www.tiktok.com/@lehkedashorts",
+   "subs": null,
+   "views": null,
+   "target": null,
+   "asof": null,
+   "blurb": {
+    "ar": "تيك توك: بييجي بعد YouTube.",
+    "en": "TikTok: comes after YouTube."
+   }
+  }
+ ],
+ "hit": [
+  {
+   "ar": "قناتين بس بدل ٧: واحدة عربي وواحدة إنجليزي",
+   "en": "Focused on 2 channels instead of 7: one Arabic, one English"
+  },
+  {
+   "ar": "أول فيديوهين جاهزين: كرة القصدير مقابل المركب، ومحطة الفضاء وهي بتقع",
+   "en": "First 2 videos built: foil ball vs boat, and the falling ISS"
+  }
+ ],
+ "missed": [
+  {
+   "ar": "خطة ٧ قنوات اتلغت",
+   "en": "The 7-channel plan was dropped"
+  },
+  {
+   "ar": "الفيديوهات القديمة اتحولت لخاص (مفيش حاجة اتمسحت)",
+   "en": "Old videos set to Private (nothing deleted)"
+  }
+ ],
+ "next": [
+  {
+   "ar": "رفع أول فيديو على كل قناة",
+   "en": "Upload the first video on each channel"
+  },
+  {
+   "ar": "تغيير اسم القناة العربي لـ \"السر ورا الشيء\"",
+   "en": "Rename the Arabic channel to \"السر ورا الشيء\""
+  },
+  {
+   "ar": "تيك توك: بعدين",
+   "en": "TikTok: later"
+  }
+ ],
+ "poll": {
+  "question_ar": "إيه الفيديو الجاي؟",
+  "question_en": "What should the next video be?",
+  "options": [
+   {
+    "id": "moon",
+    "ar": "ليه القمر مبيقعش على الأرض؟",
+    "en": "Why doesn't the Moon fall onto Earth?"
+   },
+   {
+    "id": "bridge",
+    "ar": "ليه الكباري مبتنهارش لما العربيات تعدي؟",
+    "en": "Why don't bridges collapse under traffic?"
+   },
+   {
+    "id": "plane",
+    "ar": "ليه الطيارة الحديد بتطير؟",
+    "en": "Why does a steel plane fly?"
+   },
+   {
+    "id": "ice",
+    "ar": "ليه الجليد بيطفو على الميه؟",
+    "en": "Why does ice float on water?"
+   }
+  ],
+  "winner": null
+ },
+ "about": {
+  "ar": [
+   "الموقع ده لوحة متابعة لقنوات \"السر ورا الشيء\" و Why It Works وتيك توك.",
+   "القنوات بتشرح بسرعة (٢٥ إلى ٣٥ ثانية) ليه الحاجات بتحصل بالشكل ده، والصورة بتوضح كل جملة.",
+   "الأرقام هنا من صفحات القنوات العامة أو من صاحب القناة بس. مفيش أرقام مختلقة.",
+   "هتلاقي هنا: هدف الأسبوع، اللي نجح واللي لا، الجاي، وتصويت على الفيديوهات الجاية."
+  ],
+  "en": [
+   "This site tracks the channels: \"السر ورا الشيء\" (Arabic), Why It Works (English) and TikTok.",
+   "The channels explain in 25 to 35 seconds why things work the way they do, with the picture showing each sentence.",
+   "Numbers come only from public channel pages or from the channel owner. Nothing is made up.",
+   "Here you'll find the weekly target, what hit, what didn't, what's next, and a poll for upcoming videos."
+  ]
+ }
+}
