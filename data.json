@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:38",
+ "updated": "2026-11-30 18:40",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -138,65 +138,100 @@
    "name_en": "TikTok (Arabic)",
    "handle": "@lehkedashorts",
    "url": "https://www.tiktok.com/@lehkedashorts",
-   "subs": 4,
-   "views": null,
+   "subs": 10,
+   "views": 5651,
    "target": null,
-   "asof": "2026-11-29",
+   "asof": "2026-11-30 18:34",
    "blurb": {
     "ar": "تيك توك العربي.",
     "en": "Arabic TikTok."
    },
    "short": "TikTok AR",
-   "videos": 13,
+   "videos": 18,
    "manual": true,
-   "likes_total": 24,
+   "likes_total": 48,
    "recent": [
+    {
+     "title": "ليه البنزين بيتخزن تحت الأرض؟",
+     "published": "2026-11-30 15:38",
+     "views": 76,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "title": "إزاي غبار الصحراء بيغذي غابات الأمازون؟",
+     "published": "2026-11-30 03:52",
+     "views": 231,
+     "likes": 1,
+     "comments": 1
+    },
+    {
+     "title": "الفايدة المركبة",
+     "published": "2026-11-30 00:38",
+     "views": 130,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "title": "الهرم الأكبر أطول مبنى لنحو 4000 سنة",
+     "published": "2026-11-29 21:43",
+     "views": 280,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "title": "قصة الدينار الروماني",
+     "published": "2026-11-29 18:44",
+     "views": 268,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "title": "سحابة 500 طن",
      "published": "2026-11-29 15:26",
-     "views": 102,
-     "likes": 2,
+     "views": 229,
+     "likes": 3,
      "comments": 0
     },
     {
      "title": "سفينة حديد تطفو",
      "published": "2026-11-29 13:50",
-     "views": 335,
-     "likes": 2,
+     "views": 3125,
+     "likes": 21,
      "comments": 0
     },
     {
      "title": "حريق الوراق",
      "published": "2026-11-27 18:25",
-     "views": 221,
+     "views": 247,
      "likes": 4,
      "comments": 0
     },
     {
      "title": "لو الشمس اختفت",
      "published": "2026-11-27 14:01",
-     "views": 220,
+     "views": 222,
      "likes": 4,
      "comments": 0
     },
     {
      "title": "كوبري ميلو",
      "published": "2026-11-26 11:39",
-     "views": 120,
+     "views": 122,
      "likes": 0,
      "comments": 0
     },
     {
      "title": "غابة باندو",
      "published": "2026-11-25 11:20",
-     "views": 66,
+     "views": 69,
      "likes": 0,
      "comments": 0
     },
     {
      "title": "ليه بنعطس",
      "published": "2026-11-24 02:56",
-     "views": 121,
+     "views": 122,
      "likes": 0,
      "comments": 0
     },
@@ -254,28 +289,82 @@
    "handle": "@lehkedashorts",
    "url": "https://www.instagram.com/lehkedashorts/",
    "subs": 1,
-   "views": null,
+   "views": 2823,
    "target": null,
-   "asof": "2026-11-29 17:05",
+   "asof": "2026-11-30 18:34",
    "blurb": {
     "ar": "إنستجرام: ريلز القناة.",
     "en": "Instagram: the channel's Reels."
    },
-   "videos": 1,
+   "videos": 9,
    "manual": true,
    "recent": [
     {
-     "title": "Cloud 500 tons (Reel)",
-     "published": null,
+     "title": "Left-handed (Reel)",
+     "published": "2026-11-30 18:30",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "title": "Fuel underground (Reel)",
+     "published": "2026-11-30 15:32",
      "views": 3,
-     "likes": null,
-     "comments": null
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "title": "Tank history (Reel)",
+     "published": "2026-11-30 12:33",
+     "views": 2069,
+     "likes": 12,
+     "comments": 0
+    },
+    {
+     "title": "Everest vs Mariana Trench (Reel)",
+     "published": "2026-11-30 09:31",
+     "views": 155,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "title": "Pump auto-shutoff (Reel)",
+     "published": "2026-11-30 06:36",
+     "views": 224,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "title": "Desert dust feeds the Amazon (Reel)",
+     "published": "2026-11-30 03:28",
+     "views": 164,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "title": "First metal coin (Reel)",
+     "published": "2026-11-30 00:29",
+     "views": 5,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "title": "Paper money (Reel)",
+     "published": "2026-11-29 21:31",
+     "views": 195,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "title": "Cloud 500 tons (Reel)",
+     "published": "2026-11-29 15:38",
+     "views": 8,
+     "likes": 1,
+     "comments": 0
     }
    ],
-   "partial": {
-    "ar": "أرقام يدوية من صاحب القناة (5:05 م دبي): الريل 3 مشاهدات. الحساب كله عليه لايك واحد، ولايكات وكومنتات كل ريل لسه مش ظاهرة.",
-    "en": "Manual numbers from the channel owner (5:05 PM Dubai): the Reel has 3 views. The whole account has 1 like; per-Reel likes and comments are not visible yet."
-   }
+   "partial": null,
+   "likes_total": 21
   }
  ],
  "hit": [
@@ -284,12 +373,12 @@
    "title_en": "Steel ship floats, nail sinks",
    "platform": "TikTok",
    "time": "2026-11-29 13:50",
-   "views": 335,
-   "likes": 2,
+   "views": 3125,
+   "likes": 21,
    "comments": 0,
    "why": {
-    "ar": "أحسن أداء على تيك توك لحد دلوقتي، ولسه عمره ٣ ساعات تقريباً. سؤال يومي بسيط وفيه مفاجأة بصرية.",
-    "en": "Best on TikTok so far, and only about 3 hours old. A simple everyday question with a visual surprise."
+    "ar": "أحسن فيديو على تيك توك بفارق كبير (٣١٢٥ مشاهدة و٢١ لايك). سؤال يومي بسيط وفيه مفاجأة بصرية.",
+    "en": "Best on TikTok by a wide margin (3,125 views, 21 likes). A simple everyday question with a visual surprise."
    }
   },
   {
@@ -297,12 +386,12 @@
    "title_en": "Why does an iron ship float?",
    "platform": "YouTube (ليه كده؟)",
    "time": "2026-11-29",
-   "views": 792,
-   "likes": 27,
+   "views": 1186,
+   "likes": 26,
    "comments": 0,
    "why": {
-    "ar": "أحسن فيديو على يوتيوب العربي (٧٩٢ مشاهدة و٢٩ لايك). نفس موضوع السفينة نجح على المنصتين.",
-    "en": "Best on the Arabic YouTube channel (792 views, 29 likes). The same ship topic worked on both platforms."
+    "ar": "تاني أحسن فيديو على يوتيوب العربي (١١٨٦ مشاهدة و٢٦ لايك). نفس موضوع السفينة نجح على المنصتين.",
+    "en": "Second best on the Arabic YouTube channel (1,186 views, 26 likes). The same ship topic worked on both platforms."
    }
   },
   {
@@ -310,12 +399,12 @@
    "title_en": "Waraq ring road fire, tanker",
    "platform": "TikTok",
    "time": "2026-11-27 18:25",
-   "views": 221,
+   "views": 247,
    "likes": 4,
    "comments": 0,
    "why": {
-    "ar": "تالت أحسن فيديو. موضوع من الأخبار قريب من الناس، ومعاه أعلى لايكات (٤).",
-    "en": "Third best. A news topic close to the audience, with the most likes (4)."
+    "ar": "موضوع من الأخبار قريب من الناس، ٢٤٧ مشاهدة و٤ لايكات.",
+    "en": "A news topic close to the audience: 247 views, 4 likes."
    }
   },
   {
@@ -323,12 +412,12 @@
    "title_en": "If the sun vanished",
    "platform": "TikTok",
    "time": "2026-11-27 14:01",
-   "views": 220,
+   "views": 222,
    "likes": 4,
    "comments": 0,
    "why": {
-    "ar": "سؤال «لو» كبير بيشد الفضول، ومعاه أعلى لايكات (٤).",
-    "en": "A big what-if question that draws curiosity, with the most likes (4)."
+    "ar": "سؤال «لو» كبير بيشد الفضول: ٢٢٢ مشاهدة و٤ لايكات.",
+    "en": "A big what-if question that draws curiosity: 222 views, 4 likes."
    }
   }
  ],
@@ -338,7 +427,7 @@
    "title_en": "Pando forest",
    "platform": "TikTok",
    "time": "2026-11-25 11:20",
-   "views": 66,
+   "views": 69,
    "likes": 0,
    "comments": 0,
    "why": {
@@ -373,8 +462,8 @@
    }
   },
   {
-   "ar": "ولا فيديو لحد دلوقتي وصل ألف مشاهدة (حد أدنى لقناة جديدة). المقارنة بين فيديوهات بأعمار مختلفة، فهنقارن بنفس العمر بعدين.",
-   "en": "No video has reached 1,000 views yet (a new-channel baseline). Videos have different ages, so later we compare at the same age."
+   "ar": "٥ فيديوهات بس عدّت ألف مشاهدة لحد دلوقتي (٣ على يوتيوب العربي، وواحد على تيك توك، وواحد على إنستجرام). المقارنة بين فيديوهات بأعمار مختلفة، فهنقارن بنفس العمر بعدين.",
+   "en": "Only 5 videos have passed 1,000 views so far (3 on Arabic YouTube, 1 on TikTok, 1 on Instagram). Videos have different ages, so later we compare at the same age."
   }
  ],
  "next": [
