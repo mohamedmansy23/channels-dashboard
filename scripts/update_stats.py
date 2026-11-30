@@ -1,4 +1,4 @@
-import json, os, urllib.request, urllib.parse, datetime
+import csv, json, os, urllib.request, urllib.parse, datetime
 
 KEY = os.environ["YT_API_KEY"]
 API = "https://www.googleapis.com/youtube/v3/"
@@ -43,6 +43,14 @@ for ch in data["channels"]:
                 "comments": int(v["statistics"]["commentCount"]) if "commentCount" in v["statistics"] else None,
             })
     ch["recent"] = vids
+    nowutc = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%S+00:00")
+    new_file = not os.path.exists("history.csv")
+    with open("history.csv", "a", encoding="utf-8", newline="") as hf:
+        hw = csv.writer(hf)
+        if new_file:
+            hw.writerow(["snapshot_time_utc","channel_id","platform","handle","video_id","title","published","views","likes","comments","source"])
+        for v in vids:
+            hw.writerow([nowutc, ch["id"], "YouTube", ch["handle"], v["id"], v["title"], v["published"], v["views"], v["likes"], v["comments"], "youtube-api"])
     ch["views"] = sum(v["views"] for v in vids)
 
 data["updated"] = today
