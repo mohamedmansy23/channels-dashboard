@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 06:44",
+ "updated": "2026-11-30 11:24",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@LehKedaShorts",
    "url": "https://www.youtube.com/@LehKedaShorts",
    "subs": 17,
-   "views": 4005,
+   "views": 4007,
    "target": 1000,
-   "asof": "2026-11-30 06:44",
+   "asof": "2026-11-30 11:24",
    "blurb": {
     "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
     "en": "Arabic Shorts: why things work the way they do."
@@ -41,7 +41,7 @@
      "id": "J4NohqNVdwE",
      "title": "ليه السفينة الحديد بتطفو؟",
      "published": "2026-11-29",
-     "views": 1153,
+     "views": 1155,
      "likes": 26,
      "comments": 1
     },
@@ -71,21 +71,29 @@
    "handle": "@SimplyEngineeredHQ",
    "url": "https://www.youtube.com/@SimplyEngineeredHQ",
    "subs": 13,
-   "views": 981,
+   "views": 988,
    "target": 1000,
-   "asof": "2026-11-30 06:44",
+   "asof": "2026-11-30 11:24",
    "blurb": {
     "ar": "شورتس بالإنجليزي، نفس الفكرة.",
     "en": "English Shorts, same idea."
    },
    "short": "YT EN",
-   "videos": 3,
+   "videos": 4,
    "recent": [
+    {
+     "id": "28wiSCbgdOM",
+     "title": "Why is all the water on Earth only the size of one small ball? 💧",
+     "published": "2026-11-30",
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "QRibqPM-CHE",
      "title": "Why a brand-new bridge twisted itself apart",
      "published": "2026-11-29",
-     "views": 13,
+     "views": 16,
      "likes": 1,
      "comments": 0
     },
@@ -93,7 +101,7 @@
      "id": "sfvb69XRo0k",
      "title": "The space station is falling right now",
      "published": "2026-11-29",
-     "views": 17,
+     "views": 19,
      "likes": 1,
      "comments": 0
     },
