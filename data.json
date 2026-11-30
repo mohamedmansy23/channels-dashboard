@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 17:47",
+ "updated": "2026-11-30 18:38",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "Arabic channel",
    "handle": "@LehKedaShorts",
    "url": "https://www.youtube.com/@LehKedaShorts",
-   "subs": 18,
-   "views": 4211,
+   "subs": 20,
+   "views": 4328,
    "target": 1000,
-   "asof": "2026-11-30 17:47",
+   "asof": "2026-11-30 18:38",
    "blurb": {
     "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
     "en": "Arabic Shorts: why things work the way they do."
@@ -33,15 +33,15 @@
      "id": "5ZtkGuxP39w",
      "title": "ليه كتب مارك توين \"ماقدرناش نغرق\" في البحر الميت؟",
      "published": "2026-11-30",
-     "views": 3,
-     "likes": 0,
+     "views": 15,
+     "likes": 1,
      "comments": 0
     },
     {
      "id": "Zd3kCG0yTEQ",
      "title": "هل لازم نسيب المدن الساحلية لو الجليد ذاب؟",
      "published": "2026-11-30",
-     "views": 178,
+     "views": 214,
      "likes": 3,
      "comments": 0
     },
@@ -49,15 +49,15 @@
      "id": "oroW4SMV4wU",
      "title": "السحابة اللي فوق راسك وزنها ٥٠٠ طن",
      "published": "2026-11-29",
-     "views": 166,
-     "likes": 5,
+     "views": 220,
+     "likes": 6,
      "comments": 1
     },
     {
      "id": "J4NohqNVdwE",
      "title": "ليه السفينة الحديد بتطفو؟",
      "published": "2026-11-29",
-     "views": 1172,
+     "views": 1186,
      "likes": 26,
      "comments": 1
     },
@@ -73,7 +73,7 @@
      "id": "5RaPvVLLFQ4",
      "title": "٨٢٨ متر في السما.. واقفة إزاي من غير ما تقع؟ 🏙️",
      "published": "2026-11-23",
-     "views": 1435,
+     "views": 1436,
      "likes": 33,
      "comments": 1
     }
@@ -86,10 +86,10 @@
    "name_en": "Wait, Why?",
    "handle": "@SimplyEngineeredHQ",
    "url": "https://www.youtube.com/@SimplyEngineeredHQ",
-   "subs": 13,
+   "subs": 14,
    "views": 1005,
    "target": 1000,
-   "asof": "2026-11-30 17:47",
+   "asof": "2026-11-30 18:38",
    "blurb": {
     "ar": "شورتس بالإنجليزي، نفس الفكرة.",
     "en": "English Shorts, same idea."
