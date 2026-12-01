@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 08:44",
+ "updated": "2026-12-01 22:30",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -14,140 +14,73 @@
   {
    "id": "yt-ar",
    "platform": "YouTube",
-   "name_ar": "ليه كده؟",
+   "name_ar": "حكاية ما اتحكتش",
    "name_en": "Arabic channel",
-   "handle": "@LehKedaShorts",
-   "url": "https://www.youtube.com/@LehKedaShorts",
+   "handle": "@HekayaMaAtHakatsh",
+   "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
    "subs": 20,
-   "views": 4716,
+   "views": 1,
    "target": 1000,
-   "asof": "2026-12-01 08:44",
+   "asof": "2026-12-01 22:30",
    "blurb": {
-    "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
-    "en": "Arabic Shorts: why things work the way they do."
+    "ar": "حكايات وألغاز بالعربي.",
+    "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 6,
+   "videos": 2,
    "recent": [
     {
-     "id": "5ZtkGuxP39w",
-     "title": "ليه كتب مارك توين \"ماقدرناش نغرق\" في البحر الميت؟",
-     "published": "2026-11-30",
-     "views": 86,
-     "likes": 2,
-     "comments": 0
+     "id": "PXUrKa3CZaU",
+     "url": "https://youtu.be/PXUrKa3CZaU",
+     "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
+     "published": "2026-12-01",
+     "views": 1,
+     "likes": 1,
+     "comments": 0,
+     "kind": "فيديو طويل",
+     "kind_en": "Long video"
     },
     {
-     "id": "Zd3kCG0yTEQ",
-     "title": "هل لازم نسيب المدن الساحلية لو الجليد ذاب؟",
-     "published": "2026-11-30",
-     "views": 229,
-     "likes": 3,
-     "comments": 0
-    },
-    {
-     "id": "oroW4SMV4wU",
-     "title": "السحابة اللي فوق راسك وزنها ٥٠٠ طن",
-     "published": "2026-11-29",
-     "views": 450,
-     "likes": 7,
-     "comments": 1
-    },
-    {
-     "id": "J4NohqNVdwE",
-     "title": "ليه السفينة الحديد بتطفو؟",
-     "published": "2026-11-29",
-     "views": 1257,
-     "likes": 26,
-     "comments": 1
-    },
-    {
-     "id": "8VkKEsxfUPw",
-     "title": "ليه الصحراء نار بالنهار وثلج بالليل؟ #shorts",
-     "published": "2026-11-25",
-     "views": 1257,
-     "likes": 36,
-     "comments": 2
-    },
-    {
-     "id": "5RaPvVLLFQ4",
-     "title": "٨٢٨ متر في السما.. واقفة إزاي من غير ما تقع؟ 🏙️",
-     "published": "2026-11-23",
-     "views": 1437,
-     "likes": 33,
-     "comments": 1
+     "id": "ENDaD3GCAME",
+     "url": "https://youtube.com/shorts/ENDaD3GCAME",
+     "title": "اتناشر راجل طلعوا سور مدينة النحاس ومرجعوش",
+     "published": "2026-12-01",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "kind": "شورت",
+     "kind_en": "Short"
     }
    ]
   },
   {
    "id": "yt-en",
    "platform": "YouTube",
-   "name_ar": "Wait, Why? (إنجليزي)",
-   "name_en": "Wait, Why?",
-   "handle": "@SimplyEngineeredHQ",
-   "url": "https://www.youtube.com/@SimplyEngineeredHQ",
+   "name_ar": "Unfinished Stories",
+   "name_en": "Unfinished Stories",
+   "handle": "@UnfinishedStoriesHQ",
+   "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
    "subs": 14,
-   "views": 1056,
+   "views": 0,
    "target": 1000,
-   "asof": "2026-12-01 08:44",
+   "asof": "2026-12-01 22:30",
    "blurb": {
-    "ar": "شورتس بالإنجليزي، نفس الفكرة.",
-    "en": "English Shorts, same idea."
+    "ar": "قصص بالإنجليزي.",
+    "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 5,
-   "recent": [
-    {
-     "id": "9UXPHHK2EdA",
-     "title": "What does a candle flame look like in space? 🔥",
-     "published": "2026-11-30",
-     "views": 4,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "id": "28wiSCbgdOM",
-     "title": "Why is all the water on Earth only the size of one small ball? 💧",
-     "published": "2026-11-30",
-     "views": 13,
-     "likes": 1,
-     "comments": 1
-    },
-    {
-     "id": "QRibqPM-CHE",
-     "title": "Why a brand-new bridge twisted itself apart",
-     "published": "2026-11-29",
-     "views": 59,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "id": "sfvb69XRo0k",
-     "title": "The space station is falling right now",
-     "published": "2026-11-29",
-     "views": 26,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "v50jV2wzSnU",
-     "title": "Why can you see the Moon in broad daylight? 🌙",
-     "published": "2026-11-24",
-     "views": 954,
-     "likes": 30,
-     "comments": 0
-    }
-   ]
+   "videos": 0,
+   "recent": []
   },
   {
    "id": "tt",
    "platform": "TikTok",
-   "name_ar": "تيك توك (عربي)",
-   "name_en": "TikTok (Arabic)",
-   "handle": "@lehkedashorts",
-   "url": "https://www.tiktok.com/@lehkedashorts",
+   "name_ar": "بيتقال كده",
+   "name_en": "Bitetal Keda",
+   "handle": "@bitetal.keda",
+   "url": "https://www.tiktok.com/@bitetal.keda",
    "subs": 10,
-   "views": 5651,
+   "views": null,
    "target": null,
    "asof": "2026-11-30 18:34",
    "blurb": {
@@ -155,417 +88,47 @@
     "en": "Arabic TikTok."
    },
    "short": "TikTok AR",
-   "videos": 18,
+   "videos": 1,
    "manual": true,
-   "likes_total": 48,
    "recent": [
     {
-     "title": "ليه البنزين بيتخزن تحت الأرض؟",
-     "published": "2026-11-30 15:38",
-     "views": 76,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "إزاي غبار الصحراء بيغذي غابات الأمازون؟",
-     "published": "2026-11-30 03:52",
-     "views": 231,
-     "likes": 1,
-     "comments": 1
-    },
-    {
-     "title": "الفايدة المركبة",
-     "published": "2026-11-30 00:38",
-     "views": 130,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "الهرم الأكبر أطول مبنى لنحو 4000 سنة",
-     "published": "2026-11-29 21:43",
-     "views": 280,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "title": "قصة الدينار الروماني",
-     "published": "2026-11-29 18:44",
-     "views": 268,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "سحابة 500 طن",
-     "published": "2026-11-29 15:26",
-     "views": 229,
-     "likes": 3,
-     "comments": 0
-    },
-    {
-     "title": "سفينة حديد تطفو",
-     "published": "2026-11-29 13:50",
-     "views": 3125,
-     "likes": 21,
-     "comments": 0
-    },
-    {
-     "title": "حريق الوراق",
-     "published": "2026-11-27 18:25",
-     "views": 247,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "title": "لو الشمس اختفت",
-     "published": "2026-11-27 14:01",
-     "views": 222,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "title": "كوبري ميلو",
-     "published": "2026-11-26 11:39",
-     "views": 122,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "غابة باندو",
-     "published": "2026-11-25 11:20",
-     "views": 69,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "ليه بنعطس",
-     "published": "2026-11-24 02:56",
-     "views": 122,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "How WiFi works",
-     "published": "2026-11-24 02:42",
-     "views": 81,
-     "likes": 3,
-     "comments": 0
-    },
-    {
-     "title": "Why the sky is blue",
-     "published": "2026-11-24 02:39",
-     "views": 97,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "Why your voice sounds odd in recordings",
-     "published": "2026-11-24 02:38",
-     "views": 67,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "Plane contrail",
-     "published": "2026-11-24 02:37",
-     "views": 128,
-     "likes": 4,
-     "comments": 0
-    },
-    {
-     "title": "Why is the night sky dark",
-     "published": "2026-11-24 02:34",
-     "views": 85,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "title": "Seeing the moon in daytime",
-     "published": "2026-11-24 02:31",
-     "views": 72,
-     "likes": 1,
-     "comments": 0
+     "title": "مدينة النحاس (نسخة A)",
+     "published": "2026-12-01",
+     "views": null,
+     "status": "review",
+     "kind": "بوست",
+     "kind_en": "Post"
     }
-   ],
-   "partial": null
+   ]
   },
   {
    "id": "ig",
    "platform": "Instagram",
-   "name_ar": "إنستجرام",
-   "name_en": "Instagram",
+   "name_ar": "حكاية مستخبية",
+   "name_en": "Hekaya Mestakhabeya",
    "short": "Instagram",
-   "handle": "@lehkedashorts",
-   "url": "https://www.instagram.com/lehkedashorts/",
+   "handle": "@hekaya.mestakhabeya",
+   "url": "https://www.instagram.com/hekaya.mestakhabeya/",
    "subs": 1,
-   "views": 2823,
+   "views": null,
    "target": null,
    "asof": "2026-11-30 18:34",
    "blurb": {
     "ar": "إنستجرام: ريلز القناة.",
     "en": "Instagram: the channel's Reels."
    },
-   "videos": 9,
+   "videos": 1,
    "manual": true,
    "recent": [
     {
-     "title": "Left-handed (Reel)",
-     "published": "2026-11-30 18:30",
-     "views": 0,
-     "likes": 0,
-     "comments": 0
-    },
-    {
-     "title": "Fuel underground (Reel)",
-     "published": "2026-11-30 15:32",
-     "views": 3,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "Tank history (Reel)",
-     "published": "2026-11-30 12:33",
-     "views": 2069,
-     "likes": 12,
-     "comments": 0
-    },
-    {
-     "title": "Everest vs Mariana Trench (Reel)",
-     "published": "2026-11-30 09:31",
-     "views": 155,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "Pump auto-shutoff (Reel)",
-     "published": "2026-11-30 06:36",
-     "views": 224,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "title": "Desert dust feeds the Amazon (Reel)",
-     "published": "2026-11-30 03:28",
-     "views": 164,
-     "likes": 2,
-     "comments": 0
-    },
-    {
-     "title": "First metal coin (Reel)",
-     "published": "2026-11-30 00:29",
-     "views": 5,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "Paper money (Reel)",
-     "published": "2026-11-29 21:31",
-     "views": 195,
-     "likes": 1,
-     "comments": 0
-    },
-    {
-     "title": "Cloud 500 tons (Reel)",
-     "published": "2026-11-29 15:38",
-     "views": 8,
-     "likes": 1,
-     "comments": 0
+     "url": "https://www.instagram.com/hekaya.mestakhabeya/reel/DganYckMzOd/",
+     "title": "مدينة النحاس (ريل)",
+     "published": "2026-12-01",
+     "views": null,
+     "kind": "ريل",
+     "kind_en": "Reel"
     }
-   ],
-   "partial": null,
-   "likes_total": 21
+   ]
   }
- ],
- "hit": [
-  {
-   "title_ar": "سفينة حديد تطفو",
-   "title_en": "Steel ship floats, nail sinks",
-   "platform": "TikTok",
-   "time": "2026-11-29 13:50",
-   "views": 3125,
-   "likes": 21,
-   "comments": 0,
-   "why": {
-    "ar": "أحسن فيديو على تيك توك بفارق كبير (٣١٢٥ مشاهدة و٢١ لايك). سؤال يومي بسيط وفيه مفاجأة بصرية.",
-    "en": "Best on TikTok by a wide margin (3,125 views, 21 likes). A simple everyday question with a visual surprise."
-   }
-  },
-  {
-   "title_ar": "ليه السفينة الحديد بتطفو؟",
-   "title_en": "Why does an iron ship float?",
-   "platform": "YouTube (ليه كده؟)",
-   "time": "2026-11-29",
-   "views": 1186,
-   "likes": 26,
-   "comments": 0,
-   "why": {
-    "ar": "تاني أحسن فيديو على يوتيوب العربي (١١٨٦ مشاهدة و٢٦ لايك). نفس موضوع السفينة نجح على المنصتين.",
-    "en": "Second best on the Arabic YouTube channel (1,186 views, 26 likes). The same ship topic worked on both platforms."
-   }
-  },
-  {
-   "title_ar": "حريق الوراق",
-   "title_en": "Waraq ring road fire, tanker",
-   "platform": "TikTok",
-   "time": "2026-11-27 18:25",
-   "views": 247,
-   "likes": 4,
-   "comments": 0,
-   "why": {
-    "ar": "موضوع من الأخبار قريب من الناس، ٢٤٧ مشاهدة و٤ لايكات.",
-    "en": "A news topic close to the audience: 247 views, 4 likes."
-   }
-  },
-  {
-   "title_ar": "لو الشمس اختفت",
-   "title_en": "If the sun vanished",
-   "platform": "TikTok",
-   "time": "2026-11-27 14:01",
-   "views": 222,
-   "likes": 4,
-   "comments": 0,
-   "why": {
-    "ar": "سؤال «لو» كبير بيشد الفضول: ٢٢٢ مشاهدة و٤ لايكات.",
-    "en": "A big what-if question that draws curiosity: 222 views, 4 likes."
-   }
-  }
- ],
- "missed": [
-  {
-   "title_ar": "غابة باندو",
-   "title_en": "Pando forest",
-   "platform": "TikTok",
-   "time": "2026-11-25 11:20",
-   "views": 69,
-   "likes": 0,
-   "comments": 0,
-   "why": {
-    "ar": "الأضعف. موضوع طبيعة بعيد عن الحياة اليومية، وزي كوبري ميلو بيجيب أقل من الأسئلة اليومية. (قراءة مبدئية، الأعمار مختلفة)",
-    "en": "The weakest. A nature topic far from daily life; like Millau it trails everyday questions. (Early read, videos have different ages.)"
-   }
-  },
-  {
-   "title_ar": "صوتك في التسجيلات",
-   "title_en": "Why your voice sounds odd in recordings",
-   "platform": "TikTok",
-   "time": "2026-11-24 02:38",
-   "views": 67,
-   "likes": 1,
-   "comments": 0,
-   "why": {
-    "ar": "ضعيف لحد دلوقتي. اتنشر ٢:٣٨ الفجر ضمن ٦ فيديوهات في نفس الليلة، فالوصول قليل.",
-    "en": "Weak so far. Posted at 02:38 in a batch of 6 the same night, so reach was thin."
-   }
-  },
-  {
-   "title_ar": "القمر بالنهار",
-   "title_en": "Seeing the moon in daytime",
-   "platform": "TikTok",
-   "time": "2026-11-24 02:31",
-   "views": 72,
-   "likes": 1,
-   "comments": 0,
-   "why": {
-    "ar": "ضعيف لحد دلوقتي. نفس دفعة الفجر.",
-    "en": "Weak so far. Same late-night batch."
-   }
-  },
-  {
-   "ar": "٥ فيديوهات بس عدّت ألف مشاهدة لحد دلوقتي (٣ على يوتيوب العربي، وواحد على تيك توك، وواحد على إنستجرام). المقارنة بين فيديوهات بأعمار مختلفة، فهنقارن بنفس العمر بعدين.",
-   "en": "Only 5 videos have passed 1,000 views so far (3 on Arabic YouTube, 1 on TikTok, 1 on Instagram). Videos have different ages, so later we compare at the same age."
-  }
- ],
- "next": [
-  {
-   "title_ar": "العنوان لسه ما اتحددش",
-   "title_en": "Title not set yet",
-   "platform": "TikTok",
-   "time": {
-    "ar": "النهارده ٦:٣٠ مساءً (بتوقيت دبي)",
-    "en": "today 6:30 PM (Dubai time)"
-   },
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "why": {
-    "ar": "المفروض يبقى سؤال يومي بسيط زي السفينة، لأنه أنجح نوع لحد دلوقتي.",
-    "en": "Should be a simple everyday question like the ship, the best type so far."
-   }
-  },
-  {
-   "title_ar": "لسه ما اتجدولش",
-   "title_en": "Not scheduled yet",
-   "platform": "YouTube",
-   "time": {
-    "ar": "ميعاد لسه ما اتحددش",
-    "en": "time not set yet"
-   },
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "why": {
-    "ar": "موضوع السفينة هو الأعلى على يوتيوب العربي (٧٩٢)، فنفس النوع أنسب.",
-    "en": "The ship topic is highest on Arabic YouTube (792), so the same type fits."
-   }
-  },
-  {
-   "title_ar": "paper_money",
-   "title_en": "paper_money",
-   "platform": "Instagram",
-   "time": {
-    "ar": "النهارده ٩:٣٠ مساءً (بتوقيت دبي)",
-    "en": "today 9:30 PM (Dubai time)"
-   },
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "why": {
-    "ar": "السبب لسه ما اتسجلش. قولي وأضيفه.",
-    "en": "Reason not recorded yet. Tell me and I will add it."
-   }
-  }
- ],
- "poll": {
-  "question_ar": "إيه الفيديو الجاي؟",
-  "question_en": "What should the next video be?",
-  "options": [
-   {
-    "id": "moon",
-    "ar": "ليه القمر مبيقعش على الأرض؟",
-    "en": "Why doesn't the Moon fall onto Earth?"
-   },
-   {
-    "id": "bridge",
-    "ar": "ليه الكباري مبتنهارش لما العربيات تعدي؟",
-    "en": "Why don't bridges collapse under traffic?"
-   },
-   {
-    "id": "plane",
-    "ar": "ليه الطيارة الحديد بتطير؟",
-    "en": "Why does a steel plane fly?"
-   },
-   {
-    "id": "ice",
-    "ar": "ليه الجليد بيطفو على الميه؟",
-    "en": "Why does ice float on water?"
-   }
-  ],
-  "winner": null
- },
- "about": {
-  "ar": [
-   "الموقع ده لوحة متابعة لقنوات \"ليه كده؟\" و Wait, Why? وتيك توك.",
-   "القنوات بتشرح بسرعة (٢٥ إلى ٣٥ ثانية) ليه الحاجات بتحصل بالشكل ده، والصورة بتوضح كل جملة.",
-   "الأرقام هنا من صفحات القنوات العامة أو من صاحب القناة بس. مفيش أرقام مختلقة.",
-   "هتلاقي هنا: هدف الأسبوع، اللي نجح واللي لا، الجاي، وتصويت على الفيديوهات الجاية."
-  ],
-  "en": [
-   "This site tracks the channels: \"ليه كده؟\" (Arabic), Wait, Why? (English) and TikTok.",
-   "The channels explain in 25 to 35 seconds why things work the way they do, with the picture showing each sentence.",
-   "Numbers come only from public channel pages or from the channel owner. Nothing is made up.",
-   "Here you'll find the weekly target, what hit, what didn't, what's next, and a poll for upcoming videos."
-  ]
- },
- "owner": {
-  "repo": "https://github.com/mohamedmansy23/channels-dashboard"
- }
+ ]
 }
