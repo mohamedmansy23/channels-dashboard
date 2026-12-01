@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 01:30",
+ "updated": "2026-12-02 03:55",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
    "subs": 20,
-   "views": 1,
+   "views": 12,
    "target": 1000,
-   "asof": "2026-12-02 01:30",
+   "asof": "2026-12-02 03:55",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
@@ -30,26 +30,20 @@
    "videos": 2,
    "recent": [
     {
-     "id": "PXUrKa3CZaU",
-     "url": "https://youtu.be/PXUrKa3CZaU",
-     "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
+     "id": "xKI2tZI6qw0",
+     "title": "سور مالوش باب.. واتناشر راجل طلعوه",
      "published": "2026-12-01",
-     "views": 1,
-     "likes": 3,
-     "comments": 0,
-     "kind": "فيديو طويل",
-     "kind_en": "Long video"
+     "views": 5,
+     "likes": 2,
+     "comments": 1
     },
     {
-     "id": "ENDaD3GCAME",
-     "url": "https://youtube.com/shorts/ENDaD3GCAME",
-     "title": "اتناشر راجل طلعوا سور مدينة النحاس ومرجعوش",
+     "id": "PXUrKa3CZaU",
+     "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
-     "kind": "شورت",
-     "kind_en": "Short"
+     "views": 7,
+     "likes": 2,
+     "comments": 1
     }
    ]
   },
@@ -61,16 +55,25 @@
    "handle": "@UnfinishedStoriesHQ",
    "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
    "subs": 14,
-   "views": 0,
+   "views": 3,
    "target": 1000,
-   "asof": "2026-12-02 01:30",
+   "asof": "2026-12-02 03:55",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 0,
-   "recent": []
+   "videos": 1,
+   "recent": [
+    {
+     "id": "ueflajeJgvg",
+     "title": "Three Men, One Empty Kitchen: The Lighthouse Mystery With No Answer",
+     "published": "2026-12-01",
+     "views": 3,
+     "likes": 0,
+     "comments": 0
+    }
+   ]
   },
   {
    "id": "tt",
