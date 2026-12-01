@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:40",
+ "updated": "2026-12-01 08:44",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@LehKedaShorts",
    "url": "https://www.youtube.com/@LehKedaShorts",
    "subs": 20,
-   "views": 4328,
+   "views": 4716,
    "target": 1000,
-   "asof": "2026-11-30 18:38",
+   "asof": "2026-12-01 08:44",
    "blurb": {
     "ar": "شورتس بالعربي: ليه الحاجات بتشتغل كده.",
     "en": "Arabic Shorts: why things work the way they do."
@@ -33,15 +33,15 @@
      "id": "5ZtkGuxP39w",
      "title": "ليه كتب مارك توين \"ماقدرناش نغرق\" في البحر الميت؟",
      "published": "2026-11-30",
-     "views": 15,
-     "likes": 1,
+     "views": 86,
+     "likes": 2,
      "comments": 0
     },
     {
      "id": "Zd3kCG0yTEQ",
      "title": "هل لازم نسيب المدن الساحلية لو الجليد ذاب؟",
      "published": "2026-11-30",
-     "views": 214,
+     "views": 229,
      "likes": 3,
      "comments": 0
     },
@@ -49,15 +49,15 @@
      "id": "oroW4SMV4wU",
      "title": "السحابة اللي فوق راسك وزنها ٥٠٠ طن",
      "published": "2026-11-29",
-     "views": 220,
-     "likes": 6,
+     "views": 450,
+     "likes": 7,
      "comments": 1
     },
     {
      "id": "J4NohqNVdwE",
      "title": "ليه السفينة الحديد بتطفو؟",
      "published": "2026-11-29",
-     "views": 1186,
+     "views": 1257,
      "likes": 26,
      "comments": 1
     },
@@ -73,7 +73,7 @@
      "id": "5RaPvVLLFQ4",
      "title": "٨٢٨ متر في السما.. واقفة إزاي من غير ما تقع؟ 🏙️",
      "published": "2026-11-23",
-     "views": 1436,
+     "views": 1437,
      "likes": 33,
      "comments": 1
     }
@@ -87,21 +87,29 @@
    "handle": "@SimplyEngineeredHQ",
    "url": "https://www.youtube.com/@SimplyEngineeredHQ",
    "subs": 14,
-   "views": 1005,
+   "views": 1056,
    "target": 1000,
-   "asof": "2026-11-30 18:38",
+   "asof": "2026-12-01 08:44",
    "blurb": {
     "ar": "شورتس بالإنجليزي، نفس الفكرة.",
     "en": "English Shorts, same idea."
    },
    "short": "YT EN",
-   "videos": 4,
+   "videos": 5,
    "recent": [
+    {
+     "id": "9UXPHHK2EdA",
+     "title": "What does a candle flame look like in space? 🔥",
+     "published": "2026-11-30",
+     "views": 4,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "28wiSCbgdOM",
      "title": "Why is all the water on Earth only the size of one small ball? 💧",
      "published": "2026-11-30",
-     "views": 4,
+     "views": 13,
      "likes": 1,
      "comments": 1
     },
@@ -109,7 +117,7 @@
      "id": "QRibqPM-CHE",
      "title": "Why a brand-new bridge twisted itself apart",
      "published": "2026-11-29",
-     "views": 25,
+     "views": 59,
      "likes": 2,
      "comments": 0
     },
@@ -117,7 +125,7 @@
      "id": "sfvb69XRo0k",
      "title": "The space station is falling right now",
      "published": "2026-11-29",
-     "views": 23,
+     "views": 26,
      "likes": 1,
      "comments": 0
     },
@@ -125,7 +133,7 @@
      "id": "v50jV2wzSnU",
      "title": "Why can you see the Moon in broad daylight? 🌙",
      "published": "2026-11-24",
-     "views": 953,
+     "views": 954,
      "likes": 30,
      "comments": 0
     }
