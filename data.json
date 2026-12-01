@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 22:30",
+ "updated": "2026-12-02 01:30",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -21,7 +21,7 @@
    "subs": 20,
    "views": 1,
    "target": 1000,
-   "asof": "2026-12-01 22:30",
+   "asof": "2026-12-02 01:30",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
@@ -35,7 +35,7 @@
      "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
      "views": 1,
-     "likes": 1,
+     "likes": 3,
      "comments": 0,
      "kind": "فيديو طويل",
      "kind_en": "Long video"
@@ -63,7 +63,7 @@
    "subs": 14,
    "views": 0,
    "target": 1000,
-   "asof": "2026-12-01 22:30",
+   "asof": "2026-12-02 01:30",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
