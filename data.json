@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:40",
+ "updated": "2026-12-02 11:45",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -27,8 +27,17 @@
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 2,
+   "videos": 3,
    "recent": [
+    {
+     "id": "JFEpvbA2H4c",
+     "url": "https://youtu.be/JFEpvbA2H4c",
+     "title": "التفاحات التلاتة: المشنقة اللي اتنصبت قدام الباب",
+     "published": "2026-12-02",
+     "views": 0,
+     "likes": null,
+     "comments": null
+    },
     {
      "id": "xKI2tZI6qw0",
      "title": "سور مالوش باب.. واتناشر راجل طلعوه",
