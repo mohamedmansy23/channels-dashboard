@@ -1,189 +1,198 @@
 {
- "updated": "2026-12-02 13:00",
- "week": {
-  "label_ar": "هدف الأسبوع",
-  "label_en": "This week's target",
-  "goal": 1000,
-  "unit_ar": "مشترك",
-  "unit_en": "subscribers",
-  "note_ar": "إجمالي المشتركين الجدد على كل القنوات خلال الأسبوع.",
-  "note_en": "New subscribers across all channels this week.",
-  "baseline": 25
- },
- "channels": [
-  {
-   "id": "yt-ar",
-   "platform": "YouTube",
-   "name_ar": "حكاية ما اتحكتش",
-   "name_en": "Arabic channel",
-   "handle": "@HekayaMaAtHakatsh",
-   "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
-   "subs": 20,
-   "views": 12,
-   "target": 1000,
-   "asof": "2026-12-02 03:55",
-   "blurb": {
-    "ar": "حكايات وألغاز بالعربي.",
-    "en": "Arabic stories and mysteries."
-   },
-   "short": "YT AR",
-   "videos": 4,
-   "recent": [
+  "updated": "2026-12-02 16:15",
+  "week": {
+    "label_ar": "هدف الأسبوع",
+    "label_en": "This week's target",
+    "goal": 1000,
+    "unit_ar": "مشترك",
+    "unit_en": "subscribers",
+    "note_ar": "إجمالي المشتركين الجدد على كل القنوات خلال الأسبوع.",
+    "note_en": "New subscribers across all channels this week.",
+    "baseline": 25
+  },
+  "channels": [
     {
-     "id": "RD2CX05vckA",
-     "url": "https://youtube.com/shorts/RD2CX05vckA",
-     "title": "وادي الجن: مين اللي بيشد العربية؟",
-     "published": "2026-12-02",
-     "views": 0,
-     "likes": null,
-     "comments": null
+      "id": "yt-ar",
+      "platform": "YouTube",
+      "name_ar": "حكاية ما اتحكتش",
+      "name_en": "Arabic channel",
+      "handle": "@HekayaMaAtHakatsh",
+      "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
+      "subs": 20,
+      "views": 12,
+      "target": 1000,
+      "asof": "2026-12-02 03:55",
+      "blurb": {
+        "ar": "حكايات وألغاز بالعربي.",
+        "en": "Arabic stories and mysteries."
+      },
+      "short": "YT AR",
+      "videos": 5,
+      "recent": [
+        {
+          "id": "yIU__mfARsU",
+          "url": "https://youtube.com/shorts/yIU__mfARsU",
+          "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
+          "published": "2026-12-02",
+          "views": 0,
+          "likes": null,
+          "comments": null
+        },
+        {
+          "id": "RD2CX05vckA",
+          "url": "https://youtube.com/shorts/RD2CX05vckA",
+          "title": "وادي الجن: مين اللي بيشد العربية؟",
+          "published": "2026-12-02",
+          "views": 0,
+          "likes": null,
+          "comments": null
+        },
+        {
+          "id": "JFEpvbA2H4c",
+          "url": "https://youtu.be/JFEpvbA2H4c",
+          "title": "التفاحات التلاتة: المشنقة اللي اتنصبت قدام الباب",
+          "published": "2026-12-02",
+          "views": 0,
+          "likes": null,
+          "comments": null
+        },
+        {
+          "id": "xKI2tZI6qw0",
+          "title": "سور مالوش باب.. واتناشر راجل طلعوه",
+          "published": "2026-12-01",
+          "views": 5,
+          "likes": 2,
+          "comments": 1,
+          "url": "https://youtube.com/shorts/xKI2tZI6qw0"
+        },
+        {
+          "id": "PXUrKa3CZaU",
+          "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
+          "published": "2026-12-01",
+          "views": 7,
+          "likes": 2,
+          "comments": 1,
+          "url": "https://youtu.be/PXUrKa3CZaU"
+        }
+      ]
     },
     {
-     "id": "JFEpvbA2H4c",
-     "url": "https://youtu.be/JFEpvbA2H4c",
-     "title": "التفاحات التلاتة: المشنقة اللي اتنصبت قدام الباب",
-     "published": "2026-12-02",
-     "views": 0,
-     "likes": null,
-     "comments": null
+      "id": "yt-en",
+      "platform": "YouTube",
+      "name_ar": "Unfinished Stories",
+      "name_en": "Unfinished Stories",
+      "handle": "@UnfinishedStoriesHQ",
+      "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
+      "subs": 14,
+      "views": 3,
+      "target": 1000,
+      "asof": "2026-12-02 03:55",
+      "blurb": {
+        "ar": "قصص بالإنجليزي.",
+        "en": "English stories."
+      },
+      "short": "YT EN",
+      "videos": 1,
+      "recent": [
+        {
+          "id": "ueflajeJgvg",
+          "title": "Three Men, One Empty Kitchen: The Lighthouse Mystery With No Answer",
+          "published": "2026-12-01",
+          "views": 3,
+          "likes": 0,
+          "comments": 0,
+          "url": "https://youtu.be/ueflajeJgvg"
+        }
+      ]
     },
     {
-     "id": "xKI2tZI6qw0",
-     "title": "سور مالوش باب.. واتناشر راجل طلعوه",
-     "published": "2026-12-01",
-     "views": 5,
-     "likes": 2,
-     "comments": 1,
-     "url": "https://youtube.com/shorts/xKI2tZI6qw0"
+      "id": "yt-hl",
+      "platform": "YouTube",
+      "name_ar": "HiwarLens",
+      "name_en": "HiwarLens",
+      "handle": "@HiwarLens",
+      "url": "https://www.youtube.com/@HiwarLens",
+      "subs": null,
+      "views": 0,
+      "target": 1000,
+      "asof": "2026-12-02 11:40",
+      "blurb": {
+        "ar": "شورتس ذكاء اصطناعي بالعربي.",
+        "en": "Arabic AI Shorts."
+      },
+      "short": "YT HL",
+      "videos": 1,
+      "manual": true,
+      "recent": [
+        {
+          "id": "vYZpRQ4LsvY",
+          "url": "https://youtube.com/shorts/vYZpRQ4LsvY",
+          "title": "اتسحب بعد الإطلاق بوقت قصير",
+          "published": "2026-12-02",
+          "views": 0,
+          "likes": null,
+          "comments": null
+        }
+      ]
     },
     {
-     "id": "PXUrKa3CZaU",
-     "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
-     "published": "2026-12-01",
-     "views": 7,
-     "likes": 2,
-     "comments": 1,
-     "url": "https://youtu.be/PXUrKa3CZaU"
-    }
-   ]
-  },
-  {
-   "id": "yt-en",
-   "platform": "YouTube",
-   "name_ar": "Unfinished Stories",
-   "name_en": "Unfinished Stories",
-   "handle": "@UnfinishedStoriesHQ",
-   "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
-   "subs": 14,
-   "views": 3,
-   "target": 1000,
-   "asof": "2026-12-02 03:55",
-   "blurb": {
-    "ar": "قصص بالإنجليزي.",
-    "en": "English stories."
-   },
-   "short": "YT EN",
-   "videos": 1,
-   "recent": [
+      "id": "tt",
+      "platform": "TikTok",
+      "name_ar": "بيتقال كده",
+      "name_en": "Bitetal Keda",
+      "handle": "@bitetal.keda",
+      "url": "https://www.tiktok.com/@bitetal.keda",
+      "subs": 10,
+      "views": null,
+      "target": null,
+      "asof": "2026-11-30 18:34",
+      "blurb": {
+        "ar": "تيك توك العربي.",
+        "en": "Arabic TikTok."
+      },
+      "short": "TikTok AR",
+      "videos": 1,
+      "manual": true,
+      "recent": [
+        {
+          "title": "مدينة النحاس (نسخة A)",
+          "published": "2026-12-01",
+          "views": null,
+          "status": "review",
+          "kind": "بوست",
+          "kind_en": "Post",
+          "url": "https://www.tiktok.com/@bitetal.keda/video/7714448125661809934"
+        }
+      ]
+    },
     {
-     "id": "ueflajeJgvg",
-     "title": "Three Men, One Empty Kitchen: The Lighthouse Mystery With No Answer",
-     "published": "2026-12-01",
-     "views": 3,
-     "likes": 0,
-     "comments": 0,
-     "url": "https://youtu.be/ueflajeJgvg"
+      "id": "ig",
+      "platform": "Instagram",
+      "name_ar": "حكاية مستخبية",
+      "name_en": "Hekaya Mestakhabeya",
+      "short": "Instagram",
+      "handle": "@hekaya.mestakhabeya",
+      "url": "https://www.instagram.com/hekaya.mestakhabeya/",
+      "subs": 1,
+      "views": null,
+      "target": null,
+      "asof": "2026-11-30 18:34",
+      "blurb": {
+        "ar": "إنستجرام: ريلز القناة.",
+        "en": "Instagram: the channel's Reels."
+      },
+      "videos": 1,
+      "manual": true,
+      "recent": [
+        {
+          "url": "https://www.instagram.com/hekaya.mestakhabeya/reel/DganYckMzOd/",
+          "title": "مدينة النحاس (ريل)",
+          "published": "2026-12-01",
+          "views": null,
+          "kind": "ريل",
+          "kind_en": "Reel"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "yt-hl",
-   "platform": "YouTube",
-   "name_ar": "HiwarLens",
-   "name_en": "HiwarLens",
-   "handle": "@HiwarLens",
-   "url": "https://www.youtube.com/@HiwarLens",
-   "subs": null,
-   "views": 0,
-   "target": 1000,
-   "asof": "2026-12-02 11:40",
-   "blurb": {
-    "ar": "شورتس ذكاء اصطناعي بالعربي.",
-    "en": "Arabic AI Shorts."
-   },
-   "short": "YT HL",
-   "videos": 1,
-   "manual": true,
-   "recent": [
-    {
-     "id": "vYZpRQ4LsvY",
-     "url": "https://youtube.com/shorts/vYZpRQ4LsvY",
-     "title": "اتسحب بعد الإطلاق بوقت قصير",
-     "published": "2026-12-02",
-     "views": 0,
-     "likes": null,
-     "comments": null
-    }
-   ]
-  },
-  {
-   "id": "tt",
-   "platform": "TikTok",
-   "name_ar": "بيتقال كده",
-   "name_en": "Bitetal Keda",
-   "handle": "@bitetal.keda",
-   "url": "https://www.tiktok.com/@bitetal.keda",
-   "subs": 10,
-   "views": null,
-   "target": null,
-   "asof": "2026-11-30 18:34",
-   "blurb": {
-    "ar": "تيك توك العربي.",
-    "en": "Arabic TikTok."
-   },
-   "short": "TikTok AR",
-   "videos": 1,
-   "manual": true,
-   "recent": [
-    {
-     "title": "مدينة النحاس (نسخة A)",
-     "published": "2026-12-01",
-     "views": null,
-     "status": "review",
-     "kind": "بوست",
-     "kind_en": "Post",
-     "url": "https://www.tiktok.com/@bitetal.keda/video/7714448125661809934"
-    }
-   ]
-  },
-  {
-   "id": "ig",
-   "platform": "Instagram",
-   "name_ar": "حكاية مستخبية",
-   "name_en": "Hekaya Mestakhabeya",
-   "short": "Instagram",
-   "handle": "@hekaya.mestakhabeya",
-   "url": "https://www.instagram.com/hekaya.mestakhabeya/",
-   "subs": 1,
-   "views": null,
-   "target": null,
-   "asof": "2026-11-30 18:34",
-   "blurb": {
-    "ar": "إنستجرام: ريلز القناة.",
-    "en": "Instagram: the channel's Reels."
-   },
-   "videos": 1,
-   "manual": true,
-   "recent": [
-    {
-     "url": "https://www.instagram.com/hekaya.mestakhabeya/reel/DganYckMzOd/",
-     "title": "مدينة النحاس (ريل)",
-     "published": "2026-12-01",
-     "views": null,
-     "kind": "ريل",
-     "kind_en": "Reel"
-    }
-   ]
-  }
- ]
+  ]
 }
