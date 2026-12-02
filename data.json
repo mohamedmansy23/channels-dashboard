@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 10:40",
+ "updated": "2026-12-02 11:40",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -75,6 +75,36 @@
      "likes": 0,
      "comments": 0,
      "url": "https://youtu.be/ueflajeJgvg"
+    }
+   ]
+  },
+  {
+   "id": "yt-hl",
+   "platform": "YouTube",
+   "name_ar": "HiwarLens",
+   "name_en": "HiwarLens",
+   "handle": "@HiwarLens",
+   "url": "https://www.youtube.com/@HiwarLens",
+   "subs": null,
+   "views": 0,
+   "target": 1000,
+   "asof": "2026-12-02 11:40",
+   "blurb": {
+    "ar": "شورتس ذكاء اصطناعي بالعربي.",
+    "en": "Arabic AI Shorts."
+   },
+   "short": "YT HL",
+   "videos": 1,
+   "manual": true,
+   "recent": [
+    {
+     "id": "vYZpRQ4LsvY",
+     "url": "https://youtube.com/shorts/vYZpRQ4LsvY",
+     "title": "اتسحب بعد الإطلاق بوقت قصير",
+     "published": "2026-12-02",
+     "views": 0,
+     "likes": null,
+     "comments": null
     }
    ]
   },
