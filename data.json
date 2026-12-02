@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 16:15",
+  "updated": "2026-12-02 16:20",
   "week": {
     "label_ar": "هدف الأسبوع",
     "label_en": "This week's target",
@@ -14,7 +14,7 @@
     {
       "id": "yt-ar",
       "platform": "YouTube",
-      "name_ar": "حكاية ما اتحكتش",
+      "name_ar": "ليه كده؟",
       "name_en": "Arabic channel",
       "handle": "@HekayaMaAtHakatsh",
       "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
