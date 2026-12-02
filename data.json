@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:45",
+ "updated": "2026-12-02 13:00",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -27,8 +27,17 @@
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 3,
+   "videos": 4,
    "recent": [
+    {
+     "id": "RD2CX05vckA",
+     "url": "https://youtube.com/shorts/RD2CX05vckA",
+     "title": "وادي الجن: مين اللي بيشد العربية؟",
+     "published": "2026-12-02",
+     "views": 0,
+     "likes": null,
+     "comments": null
+    },
     {
      "id": "JFEpvbA2H4c",
      "url": "https://youtu.be/JFEpvbA2H4c",
