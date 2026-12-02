@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 16:20",
+  "updated": "2026-12-02 16:30",
   "week": {
     "label_ar": "هدف الأسبوع",
     "label_en": "This week's target",
@@ -18,10 +18,10 @@
       "name_en": "Arabic channel",
       "handle": "@HekayaMaAtHakatsh",
       "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
-      "subs": 20,
+      "subs": 21,
       "views": 12,
       "target": 1000,
-      "asof": "2026-12-02 03:55",
+      "asof": "2026-12-02 16:30",
       "blurb": {
         "ar": "حكايات وألغاز بالعربي.",
         "en": "Arabic stories and mysteries."
