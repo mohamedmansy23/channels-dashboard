@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 03:55",
+ "updated": "2026-12-02 10:40",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -35,7 +35,8 @@
      "published": "2026-12-01",
      "views": 5,
      "likes": 2,
-     "comments": 1
+     "comments": 1,
+     "url": "https://youtube.com/shorts/xKI2tZI6qw0"
     },
     {
      "id": "PXUrKa3CZaU",
@@ -43,7 +44,8 @@
      "published": "2026-12-01",
      "views": 7,
      "likes": 2,
-     "comments": 1
+     "comments": 1,
+     "url": "https://youtu.be/PXUrKa3CZaU"
     }
    ]
   },
@@ -71,7 +73,8 @@
      "published": "2026-12-01",
      "views": 3,
      "likes": 0,
-     "comments": 0
+     "comments": 0,
+     "url": "https://youtu.be/ueflajeJgvg"
     }
    ]
   },
@@ -100,7 +103,8 @@
      "views": null,
      "status": "review",
      "kind": "بوست",
-     "kind_en": "Post"
+     "kind_en": "Post",
+     "url": "https://www.tiktok.com/@bitetal.keda/video/7714448125661809934"
     }
    ]
   },
