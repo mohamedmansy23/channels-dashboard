@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 01:38",
+ "updated": "2026-12-04 01:35",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,22 +18,38 @@
    "name_en": "Arabic channel",
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
-   "subs": 23,
-   "views": 1579,
+   "subs": 26,
+   "views": 2024,
    "target": 1000,
-   "asof": "2026-12-03 01:38",
+   "asof": "2026-12-04 01:35",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 5,
+   "videos": 7,
    "recent": [
+    {
+     "id": "cvL056UA0y8",
+     "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
+     "published": "2026-12-03",
+     "views": 83,
+     "likes": 6,
+     "comments": 0
+    },
+    {
+     "id": "QGtEJ-WkCHk",
+     "title": "ليه الهوا فوق 8000 متر مش بيكفي؟",
+     "published": "2026-12-03",
+     "views": 218,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1093,
+     "views": 1184,
      "likes": 16,
      "comments": 0
     },
@@ -41,8 +57,8 @@
      "id": "RD2CX05vckA",
      "title": "وادي الجن: مين اللي بيشد العربية؟",
      "published": "2026-12-02",
-     "views": 454,
-     "likes": 5,
+     "views": 502,
+     "likes": 7,
      "comments": 0
     },
     {
@@ -57,7 +73,7 @@
      "id": "xKI2tZI6qw0",
      "title": "سور مالوش باب.. واتناشر راجل طلعوه",
      "published": "2026-12-01",
-     "views": 8,
+     "views": 9,
      "likes": 2,
      "comments": 1
     },
@@ -65,7 +81,7 @@
      "id": "PXUrKa3CZaU",
      "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
-     "views": 17,
+     "views": 21,
      "likes": 2,
      "comments": 1
     }
@@ -79,9 +95,9 @@
    "handle": "@UnfinishedStoriesHQ",
    "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
    "subs": 14,
-   "views": 5,
+   "views": 7,
    "target": 1000,
-   "asof": "2026-12-03 01:38",
+   "asof": "2026-12-04 01:35",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -93,7 +109,7 @@
      "id": "ueflajeJgvg",
      "title": "Three Men, One Empty Kitchen: The Lighthouse Mystery With No Answer",
      "published": "2026-12-01",
-     "views": 5,
+     "views": 7,
      "likes": 1,
      "comments": 1
     }
@@ -106,31 +122,47 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 1,
-   "views": 876,
+   "subs": 3,
+   "views": 2843,
    "target": 1000,
-   "asof": "2026-12-03 01:38",
+   "asof": "2026-12-04 01:35",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 2,
+   "videos": 4,
    "manual": true,
    "recent": [
+    {
+     "id": "EReorGb0Ugk",
+     "title": "GPT-3 فيه 175 مليار رقم",
+     "published": "2026-12-03",
+     "views": 3,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "dFHXZFepF_o",
+     "title": "ليه الـ AI بيألف إجابات؟",
+     "published": "2026-12-03",
+     "views": 1233,
+     "likes": 22,
+     "comments": 2
+    },
     {
      "id": "8F9BMcg-dvQ",
      "title": "سؤال ChatGPT بيستهلك كهربا قد لمبة؟",
      "published": "2026-12-02",
-     "views": 412,
-     "likes": 10,
+     "views": 1107,
+     "likes": 22,
      "comments": 0
     },
     {
      "id": "vYZpRQ4LsvY",
      "title": "اتسحب بعد الإطلاق بوقت قصير",
      "published": "2026-12-02",
-     "views": 464,
+     "views": 500,
      "likes": 15,
      "comments": 0
     }
