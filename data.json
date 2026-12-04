@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 22:04",
+ "updated": "2026-12-04 23:44",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,37 +19,53 @@
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
    "subs": 31,
-   "views": 2568,
+   "views": 4421,
    "target": 1000,
-   "asof": "2026-12-04 22:04",
+   "asof": "2026-12-04 23:44",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 7,
+   "videos": 9,
    "recent": [
+    {
+     "id": "TZ-shKG8AJA",
+     "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
+     "published": "2026-12-04",
+     "views": 30,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "KU8HOpK7l4c",
+     "title": "ليه فيه بحر ملوش شواطئ؟",
+     "published": "2026-12-04",
+     "views": 861,
+     "likes": 14,
+     "comments": 0
+    },
     {
      "id": "cvL056UA0y8",
      "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
      "published": "2026-12-03",
-     "views": 446,
-     "likes": 9,
+     "views": 1137,
+     "likes": 13,
      "comments": 0
     },
     {
      "id": "QGtEJ-WkCHk",
      "title": "ليه الهوا فوق 8000 متر مش بيكفي؟",
      "published": "2026-12-03",
-     "views": 322,
-     "likes": 4,
+     "views": 586,
+     "likes": 11,
      "comments": 0
     },
     {
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1240,
+     "views": 1246,
      "likes": 20,
      "comments": 0
     },
@@ -57,7 +73,7 @@
      "id": "RD2CX05vckA",
      "title": "وادي الجن: مين اللي بيشد العربية؟",
      "published": "2026-12-02",
-     "views": 517,
+     "views": 515,
      "likes": 7,
      "comments": 0
     },
@@ -81,7 +97,7 @@
      "id": "PXUrKa3CZaU",
      "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
-     "views": 27,
+     "views": 30,
      "likes": 2,
      "comments": 1
     }
@@ -97,7 +113,7 @@
    "subs": 14,
    "views": 7,
    "target": 1000,
-   "asof": "2026-12-04 22:04",
+   "asof": "2026-12-04 23:44",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -122,31 +138,47 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 3,
-   "views": 2934,
+   "subs": 4,
+   "views": 3937,
    "target": 1000,
-   "asof": "2026-12-04 22:04",
+   "asof": "2026-12-04 23:44",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 5,
+   "videos": 7,
    "manual": true,
    "recent": [
     {
-     "id": "MqWxcbRd3Dc",
-     "title": "الـ AI مبيقراش كلمات",
+     "id": "pLC7QVIivvo",
+     "title": "إزاي نعرف إن الآلة بتفكّر؟",
      "published": "2026-12-04",
      "views": 0,
      "likes": 0,
      "comments": 0
     },
     {
+     "id": "jhuUpgksbFU",
+     "title": "من أوائل برامج الشات بوت: ELIZA",
+     "published": "2026-12-04",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "MqWxcbRd3Dc",
+     "title": "الـ AI مبيقراش كلمات",
+     "published": "2026-12-04",
+     "views": 1090,
+     "likes": 9,
+     "comments": 0
+    },
+    {
      "id": "EReorGb0Ugk",
      "title": "GPT-3 فيه 175 مليار رقم",
      "published": "2026-12-03",
-     "views": 4,
+     "views": 5,
      "likes": 1,
      "comments": 0
     },
@@ -154,7 +186,7 @@
      "id": "dFHXZFepF_o",
      "title": "ليه الـ AI بيألف إجابات؟",
      "published": "2026-12-03",
-     "views": 1240,
+     "views": 1160,
      "likes": 9,
      "comments": 2
     },
@@ -162,7 +194,7 @@
      "id": "8F9BMcg-dvQ",
      "title": "سؤال ChatGPT بيستهلك كهربا قد لمبة؟",
      "published": "2026-12-02",
-     "views": 1177,
+     "views": 1169,
      "likes": 22,
      "comments": 0
     },
