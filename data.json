@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 06:28",
+ "updated": "2026-12-05 10:08",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -21,7 +21,7 @@
    "subs": 31,
    "views": 6371,
    "target": 1000,
-   "asof": "2026-12-05 06:28",
+   "asof": "2026-12-05 10:08",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
@@ -110,10 +110,10 @@
    "name_en": "Unfinished Stories",
    "handle": "@UnfinishedStoriesHQ",
    "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
-   "subs": 14,
+   "subs": 15,
    "views": 192,
    "target": 1000,
-   "asof": "2026-12-05 06:28",
+   "asof": "2026-12-05 10:08",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -149,7 +149,7 @@
    "subs": 4,
    "views": 3949,
    "target": 1000,
-   "asof": "2026-12-05 06:28",
+   "asof": "2026-12-05 10:08",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
