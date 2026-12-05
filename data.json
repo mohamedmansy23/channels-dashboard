@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 20:58",
+ "updated": "2026-12-05 22:40",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,30 +18,30 @@
    "name_en": "Arabic channel",
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
-   "subs": 33,
-   "views": 8132,
+   "subs": 32,
+   "views": 11912,
    "target": 1000,
-   "asof": "2026-12-05 20:58",
+   "asof": "2026-12-05 22:40",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 10,
+   "videos": 15,
    "recent": [
     {
      "id": "OE26u4mUB3s",
      "title": "ليه البحر ده اسمه الميّت؟",
      "published": "2026-12-05",
-     "views": 1254,
-     "likes": 10,
+     "views": 1270,
+     "likes": 9,
      "comments": 0
     },
     {
      "id": "TZ-shKG8AJA",
      "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
      "published": "2026-12-04",
-     "views": 1227,
+     "views": 1276,
      "likes": 11,
      "comments": 0
     },
@@ -49,7 +49,7 @@
      "id": "KU8HOpK7l4c",
      "title": "ليه فيه بحر ملوش شواطئ؟",
      "published": "2026-12-04",
-     "views": 1454,
+     "views": 1513,
      "likes": 14,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "QGtEJ-WkCHk",
      "title": "ليه الهوا فوق 8000 متر مش بيكفي؟",
      "published": "2026-12-03",
-     "views": 1165,
+     "views": 1183,
      "likes": 18,
      "comments": 0
     },
@@ -108,9 +108,49 @@
      "views": 40,
      "likes": 2,
      "comments": 1
+    },
+    {
+     "id": "Zd3kCG0yTEQ",
+     "title": "هل لازم نسيب المدن الساحلية لو الجليد ذاب؟",
+     "published": "2026-11-30",
+     "views": 232,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "id": "oroW4SMV4wU",
+     "title": "السحابة اللي فوق راسك وزنها ٥٠٠ طن",
+     "published": "2026-11-29",
+     "views": 489,
+     "likes": 7,
+     "comments": 0
+    },
+    {
+     "id": "J4NohqNVdwE",
+     "title": "ليه السفينة الحديد بتطفو؟",
+     "published": "2026-11-29",
+     "views": 1275,
+     "likes": 26,
+     "comments": 0
+    },
+    {
+     "id": "pPm13LLY_PI",
+     "title": "لو الأرض وقفت عن الدوران فجأة، هل هنحس بحاجة؟ 🌍 #shorts",
+     "published": "2026-11-27",
+     "views": 385,
+     "likes": 7,
+     "comments": 0
+    },
+    {
+     "id": "8VkKEsxfUPw",
+     "title": "ليه الصحراء نار بالنهار وثلج بالليل؟ #shorts",
+     "published": "2026-11-25",
+     "views": 1257,
+     "likes": 36,
+     "comments": 0
     }
    ],
-   "likes_total": 99
+   "likes_total": 177
   },
   {
    "id": "yt-en",
@@ -120,16 +160,24 @@
    "handle": "@UnfinishedStoriesHQ",
    "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
    "subs": 15,
-   "views": 1374,
+   "views": 3302,
    "target": 1000,
-   "asof": "2026-12-05 20:58",
+   "asof": "2026-12-05 22:40",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 3,
+   "videos": 11,
    "recent": [
+    {
+     "id": "VDiabNpQ3jQ",
+     "title": "What exploded over Siberia in 1908?",
+     "published": "2026-12-05",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "w2-PZemmVg4",
      "title": "Why is there a sea with no land borders?",
@@ -153,9 +201,65 @@
      "views": 8,
      "likes": 1,
      "comments": 1
+    },
+    {
+     "id": "RxIO9BHk5Qk",
+     "title": "Why are there giant round stones on a New Zealand beach? #shorts",
+     "published": "2026-11-25",
+     "views": 261,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "id": "R-ciembSCF4",
+     "title": "Why does snow squeak when you walk on it? #shorts",
+     "published": "2026-11-25",
+     "views": 108,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "nioV0lG_TL0",
+     "title": "Why does Taipei 101 have a giant steel ball inside? #shorts",
+     "published": "2026-11-25",
+     "views": 151,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "fRoUklmLqik",
+     "title": "The Great Pyramid wasn't built how you think 😳 It was white and smooth #shorts",
+     "published": "2026-11-24",
+     "views": 182,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "ZV2fPQyaMNY",
+     "title": "100 billion stars above us, so why is the night sky dark? 🌌",
+     "published": "2026-11-24",
+     "views": 137,
+     "likes": 5,
+     "comments": 0
+    },
+    {
+     "id": "v50jV2wzSnU",
+     "title": "Why can you see the Moon in broad daylight? 🌙",
+     "published": "2026-11-24",
+     "views": 954,
+     "likes": 30,
+     "comments": 0
+    },
+    {
+     "id": "mQiXBwuFwEU",
+     "title": "828 meters up. Why doesn't the Burj Khalifa fall? 🏙️",
+     "published": "2026-11-23",
+     "views": 134,
+     "likes": 7,
+     "comments": 0
     }
    ],
-   "likes_total": 12
+   "likes_total": 61
   },
   {
    "id": "yt-hl",
@@ -165,9 +269,9 @@
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
    "subs": 9,
-   "views": 7513,
+   "views": 7537,
    "target": 1000,
-   "asof": "2026-12-05 20:58",
+   "asof": "2026-12-05 22:40",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
@@ -180,7 +284,7 @@
      "id": "h-VTmK943sY",
      "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
      "published": "2026-12-05",
-     "views": 1174,
+     "views": 1178,
      "likes": 5,
      "comments": 0
     },
@@ -188,7 +292,7 @@
      "id": "pLC7QVIivvo",
      "title": "إزاي نعرف إن الآلة بتفكّر؟",
      "published": "2026-12-04",
-     "views": 1165,
+     "views": 1173,
      "likes": 17,
      "comments": 0
     },
@@ -196,7 +300,7 @@
      "id": "jhuUpgksbFU",
      "title": "من أوائل برامج الشات بوت: ELIZA",
      "published": "2026-12-04",
-     "views": 1024,
+     "views": 1039,
      "likes": 11,
      "comments": 0
     },
@@ -204,7 +308,7 @@
      "id": "MqWxcbRd3Dc",
      "title": "الـ AI مبيقراش كلمات",
      "published": "2026-12-04",
-     "views": 1092,
+     "views": 1089,
      "likes": 9,
      "comments": 0
     },
@@ -326,5 +430,92 @@
    "manual": true,
    "recent": []
   }
- ]
+ ],
+ "report": {
+  "date": "2026-12-05",
+  "sections": [
+   {
+    "ar": "اتنشر النهاردة (من تقارير الفريق)",
+    "en": "Posted today (reported by the team)",
+    "lines": [
+     {
+      "ar": "يوتيوب إنجليزي: Sargasso الساعة 18:00 https://youtube.com/shorts/w2-PZemmVg4",
+      "en": "YouTube English: Sargasso at 18:00 https://youtube.com/shorts/w2-PZemmVg4"
+     },
+     {
+      "ar": "يوتيوب إنجليزي: Tunguska الساعة 21:00 https://www.youtube.com/shorts/VDiabNpQ3jQ (ظاهر في الفيد، 1 مشاهدة الساعة 22:40)",
+      "en": "YouTube English: Tunguska at 21:00 https://www.youtube.com/shorts/VDiabNpQ3jQ (visible in the feed, 1 view at 22:40)"
+     },
+     {
+      "ar": "تيك توك: Bermuda 15:00، Antikythera v3 18:00، AlphaGo 20:00",
+      "en": "TikTok: Bermuda 15:00, Antikythera v3 18:00, AlphaGo 20:00"
+     }
+    ]
+   },
+   {
+    "ar": "الفيديوهات المرجّعة",
+    "en": "Restored videos",
+    "lines": [
+     {
+      "ar": "رجعت للعامة بين 21:12 و21:22: 7 إنجليزي و6 عربي (من تقرير الفريق). بتظهر تحت بأرقامها الحقيقية.",
+      "en": "Made public again between 21:12 and 21:22: 7 English and 6 Arabic (team report). They show below with their real numbers."
+     },
+     {
+      "ar": "اتشالت أسماء المصادر من الوصف بس.",
+      "en": "Only source names were removed from descriptions."
+     }
+    ]
+   },
+   {
+    "ar": "التدريب (من تقارير الفريق)",
+    "en": "Training (team reports)",
+    "lines": [
+     {
+      "ar": "البلوك 1: خلص، وفيه باج واحد مفتوح.",
+      "en": "Block 1: done, one bug still open."
+     },
+     {
+      "ar": "البلوك 2: عدّى مراجعة الجودة.",
+      "en": "Block 2: passed QA."
+     },
+     {
+      "ar": "البلوك 3: خلص. ترتيب المراحل اتثبت: الترجمة بعد التلوين.",
+      "en": "Block 3: done. Stage order proven: captions after the grade."
+     }
+    ]
+   },
+   {
+    "ar": "جاهز بكرة (من تقارير الفريق)",
+    "en": "Armed for tomorrow (team reports)",
+    "lines": [
+     {
+      "ar": "تيك توك: Baghdad v2 الساعة 15:00 وNabta v2 الساعة 21:30",
+      "en": "TikTok: Baghdad v2 at 15:00 and Nabta v2 at 21:30"
+     },
+     {
+      "ar": "يوتيوب إنجليزي: Somerton الساعة 18:00",
+      "en": "YouTube English: Somerton at 18:00"
+     },
+     {
+      "ar": "القناة العربية وقناة Lens حسب الخطة.",
+      "en": "The Arabic and Lens channels per plan."
+     }
+    ]
+   },
+   {
+    "ar": "مش متحسب",
+    "en": "Not counted",
+    "lines": [
+     {
+      "ar": "إنستجرام: الحساب معطّل من المنصة من 1 ديسمبر. مفيش فيديوهات ظاهرة.",
+      "en": "Instagram: account disabled by the platform on Dec 1. No videos live."
+     },
+     {
+      "ar": "أرقام تيك توك من قراءة 20:55، ومفيش بيانات لايكات للفيديو الواحد.",
+      "en": "TikTok numbers are from the 20:55 read, with no per-video likes."
+     }
+    ]
+   }
+  ]
+ }
 }
