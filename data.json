@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 16:01",
+ "updated": "2026-12-05 20:58",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
    "subs": 33,
-   "views": 7599,
+   "views": 8132,
    "target": 1000,
-   "asof": "2026-12-05 16:01",
+   "asof": "2026-12-05 20:58",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
@@ -33,7 +33,7 @@
      "id": "OE26u4mUB3s",
      "title": "ليه البحر ده اسمه الميّت؟",
      "published": "2026-12-05",
-     "views": 958,
+     "views": 1254,
      "likes": 10,
      "comments": 0
     },
@@ -41,7 +41,7 @@
      "id": "TZ-shKG8AJA",
      "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
      "published": "2026-12-04",
-     "views": 1177,
+     "views": 1227,
      "likes": 11,
      "comments": 0
     },
@@ -49,7 +49,7 @@
      "id": "KU8HOpK7l4c",
      "title": "ليه فيه بحر ملوش شواطئ؟",
      "published": "2026-12-04",
-     "views": 1315,
+     "views": 1454,
      "likes": 14,
      "comments": 0
     },
@@ -57,7 +57,7 @@
      "id": "cvL056UA0y8",
      "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
      "published": "2026-12-03",
-     "views": 1185,
+     "views": 1196,
      "likes": 13,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "QGtEJ-WkCHk",
      "title": "ليه الهوا فوق 8000 متر مش بيكفي؟",
      "published": "2026-12-03",
-     "views": 1139,
+     "views": 1165,
      "likes": 18,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1251,
+     "views": 1262,
      "likes": 20,
      "comments": 0
     },
@@ -109,7 +109,8 @@
      "likes": 2,
      "comments": 1
     }
-   ]
+   ],
+   "likes_total": 99
   },
   {
    "id": "yt-en",
@@ -119,22 +120,30 @@
    "handle": "@UnfinishedStoriesHQ",
    "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
    "subs": 15,
-   "views": 1211,
+   "views": 1374,
    "target": 1000,
-   "asof": "2026-12-05 16:01",
+   "asof": "2026-12-05 20:58",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 2,
+   "videos": 3,
    "recent": [
+    {
+     "id": "w2-PZemmVg4",
+     "title": "Why is there a sea with no land borders?",
+     "published": "2026-12-05",
+     "views": 3,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1203,
-     "likes": 9,
+     "views": 1363,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -145,19 +154,20 @@
      "likes": 1,
      "comments": 1
     }
-   ]
+   ],
+   "likes_total": 12
   },
   {
    "id": "yt-hl",
    "platform": "YouTube",
-   "name_ar": "HiwarLens",
+   "name_ar": "عدسة فضول",
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 8,
-   "views": 6576,
+   "subs": 9,
+   "views": 7513,
    "target": 1000,
-   "asof": "2026-12-05 16:01",
+   "asof": "2026-12-05 20:58",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
@@ -170,15 +180,15 @@
      "id": "h-VTmK943sY",
      "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
      "published": "2026-12-05",
-     "views": 834,
-     "likes": 4,
+     "views": 1174,
+     "likes": 5,
      "comments": 0
     },
     {
      "id": "pLC7QVIivvo",
      "title": "إزاي نعرف إن الآلة بتفكّر؟",
      "published": "2026-12-04",
-     "views": 905,
+     "views": 1165,
      "likes": 17,
      "comments": 0
     },
@@ -186,8 +196,8 @@
      "id": "jhuUpgksbFU",
      "title": "من أوائل برامج الشات بوت: ELIZA",
      "published": "2026-12-04",
-     "views": 690,
-     "likes": 10,
+     "views": 1024,
+     "likes": 11,
      "comments": 0
     },
     {
@@ -218,8 +228,8 @@
      "id": "8F9BMcg-dvQ",
      "title": "سؤال ChatGPT بيستهلك كهربا قد لمبة؟",
      "published": "2026-12-02",
-     "views": 1176,
-     "likes": 22,
+     "views": 1179,
+     "likes": 23,
      "comments": 0
     },
     {
@@ -230,7 +240,8 @@
      "likes": 15,
      "comments": 0
     }
-   ]
+   ],
+   "likes_total": 93
   },
   {
    "id": "tt",
@@ -239,28 +250,61 @@
    "name_en": "Bitetal Keda",
    "handle": "@bitetal.keda",
    "url": "https://www.tiktok.com/@bitetal.keda",
-   "subs": 10,
-   "views": null,
+   "subs": 11,
+   "views": 574,
    "target": null,
-   "asof": "2026-11-30 18:34",
+   "asof": "2026-12-05 20:58",
    "blurb": {
-    "ar": "تيك توك العربي.",
-    "en": "Arabic TikTok."
+    "ar": "تيك توك العربي. 5 فيديوهات منشورة.",
+    "en": "Arabic TikTok. 5 published videos."
    },
    "short": "TikTok AR",
-   "videos": 1,
+   "videos": 5,
    "manual": true,
    "recent": [
     {
-     "title": "مدينة النحاس (نسخة A)",
-     "published": "2026-12-01",
-     "views": null,
-     "status": "review",
-     "kind": "بوست",
-     "kind_en": "Post",
-     "url": "https://www.tiktok.com/@bitetal.keda/video/7714448125661809934"
+     "title": "AlphaGo",
+     "url": "https://www.tiktok.com/@bitetal.keda/video/7715850313424473357",
+     "views": 93,
+     "kind": "فيديو",
+     "kind_en": "Video",
+     "thumb": "data:image/jpeg;base64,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"
+    },
+    {
+     "title": "Antikythera mechanism",
+     "url": "https://www.tiktok.com/@bitetal.keda/video/7715819219522293005",
+     "views": 102,
+     "kind": "فيديو",
+     "kind_en": "Video",
+     "thumb": "data:image/jpeg;base64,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"
+    },
+    {
+     "title": "Bermuda Triangle",
+     "url": "https://www.tiktok.com/@bitetal.keda/video/7715772598436613390",
+     "views": 108,
+     "kind": "فيديو",
+     "kind_en": "Video",
+     "thumb": "data:image/jpeg;base64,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"
+    },
+    {
+     "title": "ELIZA",
+     "url": "https://www.tiktok.com/@bitetal.keda/video/7715420244432456973",
+     "views": 109,
+     "kind": "فيديو",
+     "kind_en": "Video",
+     "thumb": "data:image/jpeg;base64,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"
+    },
+    {
+     "title": "سور مالوش باب",
+     "url": "https://www.tiktok.com/@bitetal.keda/video/7714448125661809934",
+     "views": 162,
+     "kind": "فيديو",
+     "kind_en": "Video",
+     "thumb": "data:image/jpeg;base64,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",
+     "published": "2026-12-01"
     }
-   ]
+   ],
+   "likes_total": 5
   },
   {
    "id": "ig",
@@ -273,23 +317,14 @@
    "subs": 1,
    "views": null,
    "target": null,
-   "asof": "2026-11-30 18:34",
+   "asof": "2026-12-05 20:58",
    "blurb": {
-    "ar": "إنستجرام: ريلز القناة.",
-    "en": "Instagram: the channel's Reels."
+    "ar": "الحساب معطّل من المنصة من 1 ديسمبر 2026. مفيش فيديوهات ظاهرة دلوقتي.",
+    "en": "Account disabled by the platform on Dec 1, 2026. No videos are live right now."
    },
-   "videos": 1,
+   "videos": 0,
    "manual": true,
-   "recent": [
-    {
-     "url": "https://www.instagram.com/hekaya.mestakhabeya/reel/DganYckMzOd/",
-     "title": "مدينة النحاس (ريل)",
-     "published": "2026-12-01",
-     "views": null,
-     "kind": "ريل",
-     "kind_en": "Reel"
-    }
-   ]
+   "recent": []
   }
  ]
 }
