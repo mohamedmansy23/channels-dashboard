@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 13:10",
+ "updated": "2026-12-05 15:12",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "Arabic channel",
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
-   "subs": 32,
+   "subs": 33,
    "views": 6371,
    "target": 1000,
-   "asof": "2026-12-05 13:10",
+   "asof": "2026-12-05 15:12",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
@@ -113,7 +113,7 @@
    "subs": 15,
    "views": 192,
    "target": 1000,
-   "asof": "2026-12-05 13:10",
+   "asof": "2026-12-05 15:12",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -149,7 +149,7 @@
    "subs": 4,
    "views": 3949,
    "target": 1000,
-   "asof": "2026-12-05 13:10",
+   "asof": "2026-12-05 15:12",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
