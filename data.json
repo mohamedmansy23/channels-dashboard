@@ -27,7 +27,7 @@
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 15,
+   "videos": 16,
    "recent": [
     {
      "id": "OE26u4mUB3s",
@@ -147,6 +147,14 @@
      "published": "2026-11-25",
      "views": 1257,
      "likes": 36,
+     "comments": 0
+    },
+    {
+     "id": "5RaPvVLLFQ4",
+     "title": "٨٢٨ متر في السما.. واقفة إزاي من غير ما تقع؟ 🏙️",
+     "published": "2026-11-23",
+     "views": null,
+     "likes": null,
      "comments": 0
     }
    ],
@@ -435,6 +443,24 @@
   "date": "2026-12-05",
   "sections": [
    {
+    "ar": "الأعداد (3 عدّادات منفصلة)",
+    "en": "Counts (three separate counters)",
+    "lines": [
+     {
+      "ar": "منشور جديد النهاردة: 7 (يوتيوب: عربي 1، إنجليزي 2، عدسة فضول 1 من الفيد، وتيك توك 3 من تقرير الفريق)",
+      "en": "New posts today: 7 (YouTube from the feeds: Arabic 1, English 2, Lens 1; TikTok 3 per team report)"
+     },
+     {
+      "ar": "رجع عام تاني (مش منشور جديد): 13، 7 إنجليزي و6 عربي. فيديو برج خليفة العربي متأكد منه من صفحته العامة (حوالي 1.4 ألف مشاهدة)، بس مش ظاهر في الفيد لأن الفيد بيعرض أحدث 15 بس.",
+      "en": "Back public (not new posts): 13, 7 English and 6 Arabic. The Arabic Burj Khalifa video is confirmed on its public page (about 1.4K views) but is not in the feed, which only lists the newest 15."
+     },
+     {
+      "ar": "لسه ناقص: 13 فيديو تيك توك قديم اتمسحوا من الحساب القديم، ومفيش ملفات. آخر أرقامهم متسجلة في سجل الأرقام بس.",
+      "en": "Still missing: 13 old TikTok videos deleted from the old account, no files. Only their last numbers are in the history log."
+     }
+    ]
+   },
+   {
     "ar": "اتنشر النهاردة (من تقارير الفريق)",
     "en": "Posted today (reported by the team)",
     "lines": [
@@ -457,8 +483,8 @@
     "en": "Restored videos",
     "lines": [
      {
-      "ar": "رجعت للعامة بين 21:12 و21:22: 7 إنجليزي و6 عربي (من تقرير الفريق). بتظهر تحت بأرقامها الحقيقية.",
-      "en": "Made public again between 21:12 and 21:22: 7 English and 6 Arabic (team report). They show below with their real numbers."
+      "ar": "رجعت للعامة 21:12 إلى 21:22 حسب تقرير الفريق. بتظهر تحت بأرقامها الحقيقية وغير محسوبة كمنشور جديد.",
+      "en": "Made public again 21:12 to 21:22 per the team report. They show below with real numbers and are not counted as new posts."
      },
      {
       "ar": "اتشالت أسماء المصادر من الوصف بس.",
