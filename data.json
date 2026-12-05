@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 15:12",
+ "updated": "2026-12-05 16:01",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,29 +19,37 @@
    "handle": "@HekayaMaAtHakatsh",
    "url": "https://www.youtube.com/@HekayaMaAtHakatsh",
    "subs": 33,
-   "views": 6371,
+   "views": 7599,
    "target": 1000,
-   "asof": "2026-12-05 15:12",
+   "asof": "2026-12-05 16:01",
    "blurb": {
     "ar": "حكايات وألغاز بالعربي.",
     "en": "Arabic stories and mysteries."
    },
    "short": "YT AR",
-   "videos": 9,
+   "videos": 10,
    "recent": [
+    {
+     "id": "OE26u4mUB3s",
+     "title": "ليه البحر ده اسمه الميّت؟",
+     "published": "2026-12-05",
+     "views": 958,
+     "likes": 10,
+     "comments": 0
+    },
     {
      "id": "TZ-shKG8AJA",
      "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
      "published": "2026-12-04",
-     "views": 1135,
-     "likes": 9,
+     "views": 1177,
+     "likes": 11,
      "comments": 0
     },
     {
      "id": "KU8HOpK7l4c",
      "title": "ليه فيه بحر ملوش شواطئ؟",
      "published": "2026-12-04",
-     "views": 1209,
+     "views": 1315,
      "likes": 14,
      "comments": 0
     },
@@ -49,7 +57,7 @@
      "id": "cvL056UA0y8",
      "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
      "published": "2026-12-03",
-     "views": 1144,
+     "views": 1185,
      "likes": 13,
      "comments": 0
     },
@@ -57,15 +65,15 @@
      "id": "QGtEJ-WkCHk",
      "title": "ليه الهوا فوق 8000 متر مش بيكفي؟",
      "published": "2026-12-03",
-     "views": 1061,
-     "likes": 16,
+     "views": 1139,
+     "likes": 18,
      "comments": 0
     },
     {
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1249,
+     "views": 1251,
      "likes": 20,
      "comments": 0
     },
@@ -97,7 +105,7 @@
      "id": "PXUrKa3CZaU",
      "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
-     "views": 39,
+     "views": 40,
      "likes": 2,
      "comments": 1
     }
@@ -111,9 +119,9 @@
    "handle": "@UnfinishedStoriesHQ",
    "url": "https://www.youtube.com/@UnfinishedStoriesHQ",
    "subs": 15,
-   "views": 192,
+   "views": 1211,
    "target": 1000,
-   "asof": "2026-12-05 15:12",
+   "asof": "2026-12-05 16:01",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -125,8 +133,8 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 184,
-     "likes": 3,
+     "views": 1203,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -146,39 +154,47 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 4,
-   "views": 3949,
+   "subs": 8,
+   "views": 6576,
    "target": 1000,
-   "asof": "2026-12-05 15:12",
+   "asof": "2026-12-05 16:01",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 7,
+   "videos": 8,
    "manual": true,
    "recent": [
+    {
+     "id": "h-VTmK943sY",
+     "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
+     "published": "2026-12-05",
+     "views": 834,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "pLC7QVIivvo",
      "title": "إزاي نعرف إن الآلة بتفكّر؟",
      "published": "2026-12-04",
-     "views": 0,
-     "likes": 0,
+     "views": 905,
+     "likes": 17,
      "comments": 0
     },
     {
      "id": "jhuUpgksbFU",
      "title": "من أوائل برامج الشات بوت: ELIZA",
      "published": "2026-12-04",
-     "views": 0,
-     "likes": 0,
+     "views": 690,
+     "likes": 10,
      "comments": 0
     },
     {
      "id": "MqWxcbRd3Dc",
      "title": "الـ AI مبيقراش كلمات",
      "published": "2026-12-04",
-     "views": 1091,
+     "views": 1092,
      "likes": 9,
      "comments": 0
     },
@@ -186,7 +202,7 @@
      "id": "EReorGb0Ugk",
      "title": "GPT-3 فيه 175 مليار رقم",
      "published": "2026-12-03",
-     "views": 6,
+     "views": 7,
      "likes": 1,
      "comments": 0
     },
@@ -194,15 +210,15 @@
      "id": "dFHXZFepF_o",
      "title": "ليه الـ AI بيألف إجابات؟",
      "published": "2026-12-03",
-     "views": 1165,
-     "likes": 9,
+     "views": 1359,
+     "likes": 12,
      "comments": 2
     },
     {
      "id": "8F9BMcg-dvQ",
      "title": "سؤال ChatGPT بيستهلك كهربا قد لمبة؟",
      "published": "2026-12-02",
-     "views": 1174,
+     "views": 1176,
      "likes": 22,
      "comments": 0
     },
