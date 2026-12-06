@@ -15,7 +15,7 @@ const entry=x=>{if(!x.title_ar&&!x.title_en&&!x.title)return `<li>${x[lang]}</li
  return `<li class="ent"><div class="et">${ti}</div><div class="em"><b class="pl">${badge(x.platform)}${x.platform||''}</b>${x.time?' · '+(typeof x.time==='string'?x.time:(x.time[lang]||'')):''}</div>${st}${x.why?`<details class="why"><summary>${lang==='ar'?'ليه؟':'Why?'}</summary><p>${x.why[lang]}</p></details>`:''}</li>`};
 
 const nf=x=>x==null?'—':(x>=10000?(x/1000).toFixed(x>=100000?0:1).replace(/\.0$/,'')+'K':x.toLocaleString(lang==='ar'?'ar-EG':'en-US'));
-const PF={YouTube:{c:'#ff4d4d',i:'▶'},TikTok:{c:'#25d1d9',i:'♪'},Instagram:{c:'#e1639a',i:'◎'}};
+const PF={YouTube:{c:'#ff4d4d',i:'▶'},TikTok:{c:'#25d1d9',i:'♪'},Instagram:{c:'#e1639a',i:'◎'},Facebook:{c:'#4a7bd6',i:'f'}};
 const pk=p=>Object.keys(PF).find(k=>String(p||'').startsWith(k));const badge=p=>{const f=PF[pk(p)]||{};return `<span class="pfb" style="--pc:${f.c||'#888'}">${f.i||'•'}</span>`};
 let H=null;
 function parseCSV(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!=='\r')f+=c}if(f||r.length){r.push(f);rows.push(r)}return rows}
