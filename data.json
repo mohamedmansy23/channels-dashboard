@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 05:14",
+ "updated": "2026-12-07 13:55",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,29 +19,37 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 34,
-   "views": 16165,
+   "views": 16462,
    "target": 1000,
-   "asof": "2026-12-07 05:14",
+   "asof": "2026-12-07 13:55",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 18,
+   "videos": 19,
    "recent": [
+    {
+     "id": "44WZ-1Tdhkg",
+     "title": "إيه اللي مكتوب على القرص الغريب اللي لسه محدّش قدر يقراه؟",
+     "published": "2026-12-07",
+     "views": 277,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "QZCg7FIzqvE",
      "title": "فين قبر الإسكندر الأكبر؟",
      "published": "2026-12-06",
-     "views": 1134,
+     "views": 1139,
      "likes": 12,
-     "comments": 1
+     "comments": 2
     },
     {
      "id": "hGjLEpZCPEo",
      "title": "50 ألف جندي دخلوا الصحرا... وفين راحوا؟",
      "published": "2026-12-06",
-     "views": 1219,
+     "views": 1232,
      "likes": 12,
      "comments": 0
     },
@@ -89,7 +97,7 @@
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1291,
+     "views": 1293,
      "likes": 20,
      "comments": 0
     },
@@ -186,9 +194,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 15,
-   "views": 4415,
+   "views": 4486,
    "target": 1000,
-   "asof": "2026-12-07 05:14",
+   "asof": "2026-12-07 13:55",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -200,15 +208,15 @@
      "id": "DZc3cxQYRQU",
      "title": "The man with no name on the beach",
      "published": "2026-12-06",
-     "views": 1038,
-     "likes": 8,
+     "views": 1094,
+     "likes": 7,
      "comments": 0
     },
     {
      "id": "VDiabNpQ3jQ",
      "title": "What exploded over Siberia in 1908?",
      "published": "2026-12-05",
-     "views": 3,
+     "views": 5,
      "likes": 0,
      "comments": 0
     },
@@ -216,7 +224,7 @@
      "id": "w2-PZemmVg4",
      "title": "Why is there a sea with no land borders?",
      "published": "2026-12-05",
-     "views": 6,
+     "views": 16,
      "likes": 1,
      "comments": 0
     },
@@ -224,7 +232,7 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1431,
+     "views": 1434,
      "likes": 11,
      "comments": 0
     },
@@ -304,22 +312,30 @@
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
    "subs": 11,
-   "views": 8951,
+   "views": 9128,
    "target": 1000,
-   "asof": "2026-12-07 05:14",
+   "asof": "2026-12-07 13:55",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 10,
+   "videos": 11,
    "manual": true,
    "recent": [
+    {
+     "id": "jQNJjsYGZyk",
+     "title": "مين أول واحد كتب عبارة «ذكاء اصطناعي»؟",
+     "published": "2026-12-07",
+     "views": 119,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "af2TqYctoOE",
      "title": "عدسة فضول #10: ليه الشات بوت بيغلط بثقة؟",
      "published": "2026-12-06",
-     "views": 44,
+     "views": 48,
      "likes": 3,
      "comments": 0
     },
@@ -327,16 +343,16 @@
      "id": "cgd7tZSlLAA",
      "title": "إزاي آلة شطرنج خدعت أوروبا وأمريكا عشرات السنين؟",
      "published": "2026-12-06",
-     "views": 1245,
-     "likes": 14,
+     "views": 1251,
+     "likes": 13,
      "comments": 0
     },
     {
      "id": "h-VTmK943sY",
      "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
      "published": "2026-12-05",
-     "views": 1178,
-     "likes": 5,
+     "views": 1224,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -375,7 +391,7 @@
      "id": "dFHXZFepF_o",
      "title": "ليه الـ AI بيألف إجابات؟",
      "published": "2026-12-03",
-     "views": 1359,
+     "views": 1361,
      "likes": 12,
      "comments": 2
     },
