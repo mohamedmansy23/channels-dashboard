@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 03:50",
+ "updated": "2026-12-08 14:58",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,22 +18,30 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 33,
-   "views": 17331,
+   "subs": 34,
+   "views": 17550,
    "target": 1000,
-   "asof": "2026-12-08 03:50",
+   "asof": "2026-12-08 14:58",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 19,
+   "videos": 20,
    "recent": [
+    {
+     "id": "Kf56nqWU78w",
+     "title": "سؤال مفتوح #٧: صوت غامض بيملى المحيط الهادي من ١٩٩١، وبيبدأ يختفي قبل ما حد يحله؟",
+     "published": "2026-12-08",
+     "views": 116,
+     "likes": 3,
+     "comments": 0
+    },
     {
      "id": "44WZ-1Tdhkg",
      "title": "إيه اللي مكتوب على القرص الغريب اللي لسه محدّش قدر يقراه؟",
      "published": "2026-12-07",
-     "views": 1134,
+     "views": 1150,
      "likes": 5,
      "comments": 0
     },
@@ -41,15 +49,15 @@
      "id": "QZCg7FIzqvE",
      "title": "فين قبر الإسكندر الأكبر؟",
      "published": "2026-12-06",
-     "views": 1140,
-     "likes": 12,
+     "views": 1222,
+     "likes": 14,
      "comments": 2
     },
     {
      "id": "hGjLEpZCPEo",
      "title": "50 ألف جندي دخلوا الصحرا... وفين راحوا؟",
      "published": "2026-12-06",
-     "views": 1233,
+     "views": 1234,
      "likes": 12,
      "comments": 0
     },
@@ -57,7 +65,7 @@
      "id": "OE26u4mUB3s",
      "title": "ليه البحر ده اسمه الميّت؟",
      "published": "2026-12-05",
-     "views": 1255,
+     "views": 1256,
      "likes": 9,
      "comments": 0
     },
@@ -65,7 +73,7 @@
      "id": "TZ-shKG8AJA",
      "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
      "published": "2026-12-04",
-     "views": 1417,
+     "views": 1416,
      "likes": 11,
      "comments": 0
     },
@@ -73,7 +81,7 @@
      "id": "KU8HOpK7l4c",
      "title": "ليه فيه بحر ملوش شواطئ؟",
      "published": "2026-12-04",
-     "views": 1729,
+     "views": 1731,
      "likes": 16,
      "comments": 3
     },
@@ -81,7 +89,7 @@
      "id": "cvL056UA0y8",
      "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
      "published": "2026-12-03",
-     "views": 1245,
+     "views": 1246,
      "likes": 14,
      "comments": 0
     },
@@ -97,7 +105,7 @@
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1294,
+     "views": 1295,
      "likes": 20,
      "comments": 0
     },
@@ -194,9 +202,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 15,
-   "views": 4918,
+   "views": 4965,
    "target": 1000,
-   "asof": "2026-12-08 03:50",
+   "asof": "2026-12-08 14:58",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -208,8 +216,8 @@
      "id": "COf2TrFSlLI",
      "title": "Two Green Children Appeared in a Medieval English Village. Where Did They Come From?",
      "published": "2026-12-07",
-     "views": 217,
-     "likes": 3,
+     "views": 261,
+     "likes": 4,
      "comments": 0
     },
     {
@@ -232,7 +240,7 @@
      "id": "w2-PZemmVg4",
      "title": "Why is there a sea with no land borders?",
      "published": "2026-12-05",
-     "views": 174,
+     "views": 177,
      "likes": 1,
      "comments": 0
     },
@@ -320,22 +328,30 @@
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
    "subs": 13,
-   "views": 10457,
+   "views": 10617,
    "target": 1000,
-   "asof": "2026-12-08 03:50",
+   "asof": "2026-12-08 14:58",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 11,
+   "videos": 12,
    "manual": true,
    "recent": [
+    {
+     "id": "bDkEZwjcZS4",
+     "title": "عدسة فضول #11: إيه الأضواء الغريبة اللي بتطلع فوق العواصف الرعدية؟",
+     "published": "2026-12-08",
+     "views": 141,
+     "likes": 3,
+     "comments": 0
+    },
     {
      "id": "jQNJjsYGZyk",
      "title": "مين أول واحد كتب عبارة «ذكاء اصطناعي»؟",
      "published": "2026-12-07",
-     "views": 1379,
+     "views": 1398,
      "likes": 18,
      "comments": 0
     },
@@ -343,7 +359,7 @@
      "id": "af2TqYctoOE",
      "title": "عدسة فضول #10: ليه الشات بوت بيغلط بثقة؟",
      "published": "2026-12-06",
-     "views": 54,
+     "views": 55,
      "likes": 3,
      "comments": 0
     },
@@ -383,7 +399,7 @@
      "id": "MqWxcbRd3Dc",
      "title": "الـ AI مبيقراش كلمات",
      "published": "2026-12-04",
-     "views": 1218,
+     "views": 1217,
      "likes": 12,
      "comments": 0
     },
