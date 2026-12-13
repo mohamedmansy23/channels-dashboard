@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 10:53",
+ "updated": "2026-12-14 02:53",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,29 +19,45 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 58,
-   "views": 24864,
+   "views": 26002,
    "target": 1000,
-   "asof": "2026-12-13 10:53",
+   "asof": "2026-12-14 02:53",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 28,
+   "videos": 31,
    "recent": [
+    {
+     "id": "axd0pw_FoCA",
+     "title": "مين بيبعت من المحطة اللي بتزمّر 24 ساعة؟",
+     "published": "2026-12-12",
+     "views": 54,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "7KUXA4-WCo4",
+     "title": "شمس في نص النهار ومن غير ضل، إيه اللي حصل؟",
+     "published": "2026-12-12",
+     "views": 967,
+     "likes": 23,
+     "comments": 0
+    },
     {
      "id": "uwuv4TXYdoY",
      "title": "ليه مدير حوّل 22 ألف يورو بعد مكالمة؟",
      "published": "2026-12-12",
-     "views": 253,
-     "likes": 5,
+     "views": 350,
+     "likes": 7,
      "comments": 0
     },
     {
      "id": "Wew4f6XNSbU",
      "title": "ليه كاميرا في سوبر ماركت وقفت راجل، ومحدش قال إن الكاميرا غلطانة؟",
      "published": "2026-12-12",
-     "views": 1147,
+     "views": 1156,
      "likes": 20,
      "comments": 0
     },
@@ -62,6 +78,14 @@
      "comments": 0
     },
     {
+     "id": "jIkVwHvYopU",
+     "title": "بذرة عمرها حوالي 2000 سنة طلعت نخلة.. ومبتطلعش بلح ليه؟",
+     "published": "2026-12-10",
+     "views": 7,
+     "likes": 0,
+     "comments": 0
+    },
+    {
      "id": "LZDwZ6qLvdM",
      "title": "فار صغير بيفتكر طريق المتاهة... وجواه مغناطيس بس",
      "published": "2026-12-10",
@@ -73,7 +97,7 @@
      "id": "VYDHitMOhrk",
      "title": "مادة بتنزل من السما من ٧٠٠ سنة، والعلم لسه مش قادر يسميها؟",
      "published": "2026-12-09",
-     "views": 1011,
+     "views": 1012,
      "likes": 21,
      "comments": 0
     },
@@ -137,7 +161,7 @@
      "id": "TZ-shKG8AJA",
      "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
      "published": "2026-12-04",
-     "views": 1427,
+     "views": 1429,
      "likes": 11,
      "comments": 0
     },
@@ -169,7 +193,7 @@
      "id": "yIU__mfARsU",
      "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
      "published": "2026-12-02",
-     "views": 1306,
+     "views": 1307,
      "likes": 20,
      "comments": 0
     },
@@ -268,7 +292,7 @@
    "subs": 16,
    "views": 5986,
    "target": 1000,
-   "asof": "2026-12-13 10:53",
+   "asof": "2026-12-14 02:53",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -399,31 +423,47 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 20,
-   "views": 14093,
+   "subs": 23,
+   "views": 14596,
    "target": 1000,
-   "asof": "2026-12-13 10:53",
+   "asof": "2026-12-14 02:53",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 17,
+   "videos": 19,
    "manual": true,
    "recent": [
+    {
+     "id": "mgzvFj-VAGM",
+     "title": "ليه برنامج غلب ست دكاترة في قراءة الأشعة؟",
+     "published": "2026-12-13",
+     "views": 91,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "id": "OaDL6rUJuUE",
+     "title": "ليه برنامج عمل توقعات طقس لعشرة أيام في أقل من دقيقة؟",
+     "published": "2026-12-13",
+     "views": 338,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "sHWoTc8SP7k",
      "title": "ليه العلماء قعدوا 50 سنة مش عارفين شكل البروتين؟",
      "published": "2026-12-12",
-     "views": 235,
-     "likes": 7,
+     "views": 302,
+     "likes": 8,
      "comments": 0
     },
     {
      "id": "m_ZTeV39KBU",
      "title": "ترجمة آلية سنة 1954: أكتر من 60 جملة، والجرايد ذكرت 12 بس",
      "published": "2026-12-10",
-     "views": 611,
+     "views": 612,
      "likes": 11,
      "comments": 0
     },
@@ -439,7 +479,7 @@
      "id": "OpIuDh9xGXI",
      "title": "عربية بتسوق نفسها سنة 1986، وأقصى سرعتها ميلين في الساعة",
      "published": "2026-12-09",
-     "views": 1598,
+     "views": 1602,
      "likes": 19,
      "comments": 0
     },
@@ -503,7 +543,7 @@
      "id": "jhuUpgksbFU",
      "title": "من أوائل برامج الشات بوت: ELIZA",
      "published": "2026-12-04",
-     "views": 1012,
+     "views": 1014,
      "likes": 11,
      "comments": 0
     },
