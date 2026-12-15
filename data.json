@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 14:47",
+ "updated": "2026-12-15 12:42",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,17 +18,33 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 58,
-   "views": 26027,
+   "subs": 59,
+   "views": 26394,
    "target": 1000,
-   "asof": "2026-12-14 14:47",
+   "asof": "2026-12-15 12:42",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 32,
+   "videos": 34,
    "recent": [
+    {
+     "id": "bxeMSQ2GF_o",
+     "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
+     "published": "2026-12-15",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "sFdb9hOpsVs",
+     "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
+     "published": "2026-12-14",
+     "views": 355,
+     "likes": 13,
+     "comments": 0
+    },
     {
      "id": "axd0pw_FoCA",
      "title": "مين بيبعت من المحطة اللي بتزمّر 24 ساعة؟",
@@ -41,7 +57,7 @@
      "id": "7KUXA4-WCo4",
      "title": "شمس في نص النهار ومن غير ضل، إيه اللي حصل؟",
      "published": "2026-12-12",
-     "views": 969,
+     "views": 968,
      "likes": 23,
      "comments": 0
     },
@@ -49,7 +65,7 @@
      "id": "uwuv4TXYdoY",
      "title": "ليه مدير حوّل 22 ألف يورو بعد مكالمة؟",
      "published": "2026-12-12",
-     "views": 360,
+     "views": 361,
      "likes": 7,
      "comments": 0
     },
@@ -57,7 +73,7 @@
      "id": "Wew4f6XNSbU",
      "title": "ليه كاميرا في سوبر ماركت وقفت راجل، ومحدش قال إن الكاميرا غلطانة؟",
      "published": "2026-12-12",
-     "views": 1156,
+     "views": 1164,
      "likes": 20,
      "comments": 0
     },
@@ -73,7 +89,7 @@
      "id": "y2f3V3LZk_Y",
      "title": "بحر بينور في الضلمة زي اللبن، إيه اللي بيولّعه؟",
      "published": "2026-12-10",
-     "views": 1212,
+     "views": 1213,
      "likes": 22,
      "comments": 0
     },
@@ -82,14 +98,14 @@
      "title": "بذرة عمرها حوالي 2000 سنة طلعت نخلة.. ومبتطلعش بلح ليه؟",
      "published": "2026-12-10",
      "views": 7,
-     "likes": 0,
+     "likes": 1,
      "comments": 0
     },
     {
      "id": "Lw-NaNqC4k8",
      "title": "إيه اللي هيحصل للأجهزة الساعة 3 و14 دقيقة يوم 19 يناير 2038؟",
      "published": "2026-12-10",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0
     },
@@ -185,7 +201,7 @@
      "id": "cvL056UA0y8",
      "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
      "published": "2026-12-03",
-     "views": 1247,
+     "views": 1248,
      "likes": 14,
      "comments": 0
     },
@@ -233,7 +249,7 @@
      "id": "PXUrKa3CZaU",
      "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
-     "views": 44,
+     "views": 45,
      "likes": 2,
      "comments": 1
     },
@@ -300,14 +316,22 @@
    "subs": 16,
    "views": 5987,
    "target": 1000,
-   "asof": "2026-12-14 14:47",
+   "asof": "2026-12-15 12:42",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 14,
+   "videos": 15,
    "recent": [
+    {
+     "id": "zBzuPNRtyvw",
+     "title": "Why did ten people leave a ship that wasn't sinking?",
+     "published": "2026-12-15",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "coq-4PzLFgE",
      "title": "What Did \"CROATOAN\" Mean? 100+ Colonists Vanished From Roanoke Island",
@@ -431,39 +455,55 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 24,
-   "views": 14816,
+   "subs": 25,
+   "views": 15491,
    "target": 1000,
-   "asof": "2026-12-14 14:47",
+   "asof": "2026-12-15 12:42",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 20,
+   "videos": 22,
    "manual": true,
    "recent": [
+    {
+     "id": "eOsqT39k4eU",
+     "title": "ليه بيلف في دايرة؟",
+     "published": "2026-12-15",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "pczCYNmO9q8",
+     "title": "ليه شات بوت بقى بيقول كلام وحش في أقل من يوم؟",
+     "published": "2026-12-14",
+     "views": 348,
+     "likes": 11,
+     "comments": 0
+    },
     {
      "id": "u8SUO9In7m0",
      "title": "ليه في 2012 برنامج عرف الصور أحسن من كل اللي قبله بفرق كبير؟",
      "published": "2026-12-14",
-     "views": 110,
-     "likes": 2,
+     "views": 305,
+     "likes": 4,
      "comments": 0
     },
     {
      "id": "mgzvFj-VAGM",
      "title": "ليه برنامج غلب ست دكاترة في قراءة الأشعة؟",
      "published": "2026-12-13",
-     "views": 150,
-     "likes": 5,
+     "views": 251,
+     "likes": 8,
      "comments": 0
     },
     {
      "id": "OaDL6rUJuUE",
      "title": "ليه برنامج عمل توقعات طقس لعشرة أيام في أقل من دقيقة؟",
      "published": "2026-12-13",
-     "views": 364,
+     "views": 389,
      "likes": 4,
      "comments": 0
     },
@@ -471,7 +511,7 @@
      "id": "sHWoTc8SP7k",
      "title": "ليه العلماء قعدوا 50 سنة مش عارفين شكل البروتين؟",
      "published": "2026-12-12",
-     "views": 327,
+     "views": 331,
      "likes": 8,
      "comments": 0
     },
@@ -511,7 +551,7 @@
      "id": "bDkEZwjcZS4",
      "title": "إيه الأضواء الغريبة اللي بتطلع فوق العواصف الرعدية؟",
      "published": "2026-12-08",
-     "views": 430,
+     "views": 431,
      "likes": 14,
      "comments": 0
     },
@@ -519,7 +559,7 @@
      "id": "jQNJjsYGZyk",
      "title": "مين أول واحد كتب عبارة «ذكاء اصطناعي»؟",
      "published": "2026-12-07",
-     "views": 1600,
+     "views": 1601,
      "likes": 19,
      "comments": 0
     },
