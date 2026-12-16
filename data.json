@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:00",
+ "updated": "2026-12-17 03:05",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,30 +18,38 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 69,
-   "views": 29655,
+   "subs": 75,
+   "views": 31206,
    "target": 1000,
-   "asof": "2026-12-16 20:00",
+   "asof": "2026-12-17 03:05",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 37,
+   "videos": 38,
    "recent": [
+    {
+     "id": "GYYAJmhHjzc",
+     "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
+     "published": "2026-12-16",
+     "views": 777,
+     "likes": 7,
+     "comments": 1
+    },
     {
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 398,
-     "likes": 22,
+     "views": 1066,
+     "likes": 30,
      "comments": 0
     },
     {
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 988,
+     "views": 1040,
      "likes": 14,
      "comments": 0
     },
@@ -49,7 +57,7 @@
      "id": "hWmWms7d620",
      "title": "يومها أطول من سنتها، والشمس بتطلع فيها من الغرب",
      "published": "2026-12-15",
-     "views": 293,
+     "views": 302,
      "likes": 3,
      "comments": 0
     },
@@ -57,7 +65,7 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1363,
+     "views": 1362,
      "likes": 29,
      "comments": 1
     },
@@ -65,7 +73,7 @@
      "id": "sFdb9hOpsVs",
      "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
      "published": "2026-12-14",
-     "views": 539,
+     "views": 571,
      "likes": 18,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "7KUXA4-WCo4",
      "title": "شمس في نص النهار ومن غير ضل، إيه اللي حصل؟",
      "published": "2026-12-12",
-     "views": 984,
+     "views": 986,
      "likes": 23,
      "comments": 0
     },
@@ -97,7 +105,7 @@
      "id": "Wew4f6XNSbU",
      "title": "ليه كاميرا في سوبر ماركت وقفت راجل، ومحدش قال إن الكاميرا غلطانة؟",
      "published": "2026-12-12",
-     "views": 1170,
+     "views": 1172,
      "likes": 20,
      "comments": 0
     },
@@ -121,7 +129,7 @@
      "id": "jIkVwHvYopU",
      "title": "بذرة عمرها حوالي 2000 سنة طلعت نخلة.. ومبتطلعش بلح ليه؟",
      "published": "2026-12-10",
-     "views": 10,
+     "views": 13,
      "likes": 1,
      "comments": 0
     },
@@ -145,8 +153,8 @@
      "id": "VYDHitMOhrk",
      "title": "مادة بتنزل من السما من ٧٠٠ سنة، والعلم لسه مش قادر يسميها؟",
      "published": "2026-12-09",
-     "views": 1012,
-     "likes": 21,
+     "views": 1016,
+     "likes": 22,
      "comments": 0
     },
     {
@@ -161,7 +169,7 @@
      "id": "SN7f3TmocKw",
      "title": "جبل من الصخور وزنه حوالي مليون طن اتكون في الغابة من حوالي ٣٠٠ سنة بس، إزاي؟",
      "published": "2026-12-08",
-     "views": 115,
+     "views": 118,
      "likes": 2,
      "comments": 0
     },
@@ -338,9 +346,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6085,
+   "views": 6089,
    "target": 1000,
-   "asof": "2026-12-16 20:00",
+   "asof": "2026-12-17 03:05",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -352,7 +360,7 @@
      "id": "rEf-MbJx5j0",
      "title": "Why did a whole world collapse?",
      "published": "2026-12-16",
-     "views": 1,
+     "views": 5,
      "likes": 0,
      "comments": 0
     },
@@ -503,10 +511,10 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 31,
-   "views": 16602,
+   "subs": 32,
+   "views": 17280,
    "target": 1000,
-   "asof": "2026-12-16 20:00",
+   "asof": "2026-12-17 03:05",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
@@ -519,15 +527,15 @@
      "id": "WhtElgHS_Sw",
      "title": "ليه شركة دفعت مليون دولار ومش استخدمت الفكرة. اللي كسبت؟",
      "published": "2026-12-16",
-     "views": 495,
-     "likes": 13,
+     "views": 951,
+     "likes": 23,
      "comments": 0
     },
     {
      "id": "m60qQ0mG330",
      "title": "ليه بطّلوا يدوروا؟",
      "published": "2026-12-15",
-     "views": 288,
+     "views": 308,
      "likes": 8,
      "comments": 0
     },
@@ -535,15 +543,15 @@
      "id": "eOsqT39k4eU",
      "title": "ليه بيلف في دايرة؟",
      "published": "2026-12-15",
-     "views": 118,
-     "likes": 3,
+     "views": 308,
+     "likes": 5,
      "comments": 0
     },
     {
      "id": "pczCYNmO9q8",
      "title": "ليه شات بوت بقى بيقول كلام وحش في أقل من يوم؟",
      "published": "2026-12-14",
-     "views": 487,
+     "views": 497,
      "likes": 14,
      "comments": 0
     },
@@ -559,7 +567,7 @@
      "id": "mgzvFj-VAGM",
      "title": "ليه برنامج غلب ست دكاترة في قراءة الأشعة؟",
      "published": "2026-12-13",
-     "views": 276,
+     "views": 278,
      "likes": 8,
      "comments": 0
     },
@@ -567,7 +575,7 @@
      "id": "OaDL6rUJuUE",
      "title": "ليه برنامج عمل توقعات طقس لعشرة أيام في أقل من دقيقة؟",
      "published": "2026-12-13",
-     "views": 395,
+     "views": 394,
      "likes": 4,
      "comments": 0
     },
@@ -615,7 +623,7 @@
      "id": "bDkEZwjcZS4",
      "title": "إيه الأضواء الغريبة اللي بتطلع فوق العواصف الرعدية؟",
      "published": "2026-12-08",
-     "views": 431,
+     "views": 432,
      "likes": 14,
      "comments": 0
     },
