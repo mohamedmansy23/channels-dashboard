@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 08:22",
+ "updated": "2026-12-16 20:00",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,22 +18,38 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 64,
-   "views": 28201,
+   "subs": 69,
+   "views": 29655,
    "target": 1000,
-   "asof": "2026-12-16 08:22",
+   "asof": "2026-12-16 20:00",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 35,
+   "videos": 37,
    "recent": [
+    {
+     "id": "7YYqIq0vT3Y",
+     "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
+     "published": "2026-12-16",
+     "views": 398,
+     "likes": 22,
+     "comments": 0
+    },
+    {
+     "id": "3sm2cBWDJMo",
+     "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
+     "published": "2026-12-16",
+     "views": 988,
+     "likes": 14,
+     "comments": 0
+    },
     {
      "id": "hWmWms7d620",
      "title": "يومها أطول من سنتها، والشمس بتطلع فيها من الغرب",
      "published": "2026-12-15",
-     "views": 291,
+     "views": 293,
      "likes": 3,
      "comments": 0
     },
@@ -41,7 +57,7 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1361,
+     "views": 1363,
      "likes": 29,
      "comments": 1
     },
@@ -49,8 +65,8 @@
      "id": "sFdb9hOpsVs",
      "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
      "published": "2026-12-14",
-     "views": 478,
-     "likes": 17,
+     "views": 539,
+     "likes": 18,
      "comments": 0
     },
     {
@@ -105,7 +121,7 @@
      "id": "jIkVwHvYopU",
      "title": "بذرة عمرها حوالي 2000 سنة طلعت نخلة.. ومبتطلعش بلح ليه؟",
      "published": "2026-12-10",
-     "views": 9,
+     "views": 10,
      "likes": 1,
      "comments": 0
     },
@@ -241,7 +257,7 @@
      "id": "JFEpvbA2H4c",
      "title": "التفاحات التلاتة: المشنقة اللي اتنصبت قدام الباب",
      "published": "2026-12-02",
-     "views": 8,
+     "views": 9,
      "likes": 1,
      "comments": 0
     },
@@ -257,7 +273,7 @@
      "id": "PXUrKa3CZaU",
      "title": "مدينة كاملة ومفيهاش حد عايش.. ليه؟ حكاية مدينة النحاس",
      "published": "2026-12-01",
-     "views": 45,
+     "views": 46,
      "likes": 2,
      "comments": 1
     },
@@ -322,21 +338,37 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6078,
+   "views": 6085,
    "target": 1000,
-   "asof": "2026-12-16 08:22",
+   "asof": "2026-12-16 20:00",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 16,
+   "videos": 18,
    "recent": [
+    {
+     "id": "rEf-MbJx5j0",
+     "title": "Why did a whole world collapse?",
+     "published": "2026-12-16",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "M4dzSc6JIgI",
+     "title": "Why has a fire been burning under a Pennsylvania town since 1962?",
+     "published": "2026-12-16",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "q0402SEnhCI",
      "title": "Why do lights appear over one valley and almost nowhere else?",
      "published": "2026-12-15",
-     "views": 84,
+     "views": 86,
      "likes": 2,
      "comments": 0
     },
@@ -344,7 +376,7 @@
      "id": "zBzuPNRtyvw",
      "title": "Why did ten people leave a ship that wasn't sinking?",
      "published": "2026-12-15",
-     "views": 6,
+     "views": 9,
      "likes": 1,
      "comments": 0
     },
@@ -471,39 +503,47 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 26,
-   "views": 15986,
+   "subs": 31,
+   "views": 16602,
    "target": 1000,
-   "asof": "2026-12-16 08:22",
+   "asof": "2026-12-16 20:00",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 23,
+   "videos": 24,
    "manual": true,
    "recent": [
+    {
+     "id": "WhtElgHS_Sw",
+     "title": "ليه شركة دفعت مليون دولار ومش استخدمت الفكرة. اللي كسبت؟",
+     "published": "2026-12-16",
+     "views": 495,
+     "likes": 13,
+     "comments": 0
+    },
     {
      "id": "m60qQ0mG330",
      "title": "ليه بطّلوا يدوروا؟",
      "published": "2026-12-15",
-     "views": 272,
-     "likes": 6,
+     "views": 288,
+     "likes": 8,
      "comments": 0
     },
     {
      "id": "eOsqT39k4eU",
      "title": "ليه بيلف في دايرة؟",
      "published": "2026-12-15",
-     "views": 61,
-     "likes": 1,
+     "views": 118,
+     "likes": 3,
      "comments": 0
     },
     {
      "id": "pczCYNmO9q8",
      "title": "ليه شات بوت بقى بيقول كلام وحش في أقل من يوم؟",
      "published": "2026-12-14",
-     "views": 446,
+     "views": 487,
      "likes": 14,
      "comments": 0
     },
@@ -511,7 +551,7 @@
      "id": "u8SUO9In7m0",
      "title": "ليه في 2012 برنامج عرف الصور أحسن من كل اللي قبله بفرق كبير؟",
      "published": "2026-12-14",
-     "views": 337,
+     "views": 341,
      "likes": 4,
      "comments": 0
     },
@@ -543,7 +583,7 @@
      "id": "m_ZTeV39KBU",
      "title": "ترجمة آلية سنة 1954: أكتر من 60 جملة، والجرايد ذكرت 12 بس",
      "published": "2026-12-10",
-     "views": 612,
+     "views": 613,
      "likes": 11,
      "comments": 0
     },
@@ -607,7 +647,7 @@
      "id": "h-VTmK943sY",
      "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
      "published": "2026-12-05",
-     "views": 1287,
+     "views": 1289,
      "likes": 6,
      "comments": 0
     },
