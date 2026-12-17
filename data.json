@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 03:05",
+ "updated": "2026-12-17 07:17",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 75,
-   "views": 31206,
+   "views": 31234,
    "target": 1000,
-   "asof": "2026-12-17 03:05",
+   "asof": "2026-12-17 07:17",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,7 +33,7 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 777,
+     "views": 794,
      "likes": 7,
      "comments": 1
     },
@@ -49,7 +49,7 @@
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 1040,
+     "views": 1051,
      "likes": 14,
      "comments": 0
     },
@@ -346,9 +346,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6089,
+   "views": 6095,
    "target": 1000,
-   "asof": "2026-12-17 03:05",
+   "asof": "2026-12-17 07:17",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -360,7 +360,7 @@
      "id": "rEf-MbJx5j0",
      "title": "Why did a whole world collapse?",
      "published": "2026-12-16",
-     "views": 5,
+     "views": 8,
      "likes": 0,
      "comments": 0
     },
@@ -376,7 +376,7 @@
      "id": "q0402SEnhCI",
      "title": "Why do lights appear over one valley and almost nowhere else?",
      "published": "2026-12-15",
-     "views": 86,
+     "views": 89,
      "likes": 2,
      "comments": 0
     },
@@ -512,9 +512,9 @@
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
    "subs": 32,
-   "views": 17280,
+   "views": 17434,
    "target": 1000,
-   "asof": "2026-12-17 03:05",
+   "asof": "2026-12-17 07:17",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
@@ -527,15 +527,15 @@
      "id": "WhtElgHS_Sw",
      "title": "ليه شركة دفعت مليون دولار ومش استخدمت الفكرة. اللي كسبت؟",
      "published": "2026-12-16",
-     "views": 951,
-     "likes": 23,
+     "views": 1064,
+     "likes": 26,
      "comments": 0
     },
     {
      "id": "m60qQ0mG330",
      "title": "ليه بطّلوا يدوروا؟",
      "published": "2026-12-15",
-     "views": 308,
+     "views": 321,
      "likes": 8,
      "comments": 0
     },
@@ -543,7 +543,7 @@
      "id": "eOsqT39k4eU",
      "title": "ليه بيلف في دايرة؟",
      "published": "2026-12-15",
-     "views": 308,
+     "views": 336,
      "likes": 5,
      "comments": 0
     },
