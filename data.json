@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 07:17",
+ "updated": "2026-12-17 14:59",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 75,
-   "views": 31234,
+   "views": 31260,
    "target": 1000,
-   "asof": "2026-12-17 07:17",
+   "asof": "2026-12-17 14:59",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,7 +33,7 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 794,
+     "views": 804,
      "likes": 7,
      "comments": 1
     },
@@ -49,7 +49,7 @@
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 1051,
+     "views": 1059,
      "likes": 14,
      "comments": 0
     },
@@ -57,7 +57,7 @@
      "id": "hWmWms7d620",
      "title": "يومها أطول من سنتها، والشمس بتطلع فيها من الغرب",
      "published": "2026-12-15",
-     "views": 302,
+     "views": 305,
      "likes": 3,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1362,
+     "views": 1364,
      "likes": 29,
      "comments": 1
     },
@@ -73,7 +73,7 @@
      "id": "sFdb9hOpsVs",
      "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
      "published": "2026-12-14",
-     "views": 571,
+     "views": 574,
      "likes": 18,
      "comments": 0
     },
@@ -346,30 +346,22 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6095,
+   "views": 6088,
    "target": 1000,
-   "asof": "2026-12-17 07:17",
+   "asof": "2026-12-17 14:59",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 18,
+   "videos": 17,
    "recent": [
-    {
-     "id": "rEf-MbJx5j0",
-     "title": "Why did a whole world collapse?",
-     "published": "2026-12-16",
-     "views": 8,
-     "likes": 0,
-     "comments": 0
-    },
     {
      "id": "M4dzSc6JIgI",
      "title": "Why has a fire been burning under a Pennsylvania town since 1962?",
      "published": "2026-12-16",
      "views": 1,
-     "likes": 0,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -392,7 +384,7 @@
      "id": "coq-4PzLFgE",
      "title": "What Did \"CROATOAN\" Mean? 100+ Colonists Vanished From Roanoke Island",
      "published": "2026-12-08",
-     "views": 373,
+     "views": 374,
      "likes": 5,
      "comments": 0
     },
@@ -512,38 +504,46 @@
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
    "subs": 32,
-   "views": 17434,
+   "views": 17648,
    "target": 1000,
-   "asof": "2026-12-17 07:17",
+   "asof": "2026-12-17 14:59",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 24,
+   "videos": 25,
    "manual": true,
    "recent": [
+    {
+     "id": "HN46Kf0dUvQ",
+     "title": "ليه برنامج لعب حركة محدش فهمها، وهي اللي كسبت؟",
+     "published": "2026-12-17",
+     "views": 106,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "WhtElgHS_Sw",
      "title": "ليه شركة دفعت مليون دولار ومش استخدمت الفكرة. اللي كسبت؟",
      "published": "2026-12-16",
-     "views": 1064,
-     "likes": 26,
+     "views": 1135,
+     "likes": 28,
      "comments": 0
     },
     {
      "id": "m60qQ0mG330",
      "title": "ليه بطّلوا يدوروا؟",
      "published": "2026-12-15",
-     "views": 321,
-     "likes": 8,
+     "views": 327,
+     "likes": 9,
      "comments": 0
     },
     {
      "id": "eOsqT39k4eU",
      "title": "ليه بيلف في دايرة؟",
      "published": "2026-12-15",
-     "views": 336,
+     "views": 365,
      "likes": 5,
      "comments": 0
     },
@@ -655,7 +655,7 @@
      "id": "h-VTmK943sY",
      "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
      "published": "2026-12-05",
-     "views": 1289,
+     "views": 1290,
      "likes": 6,
      "comments": 0
     },
@@ -703,7 +703,7 @@
      "id": "8F9BMcg-dvQ",
      "title": "سؤال ChatGPT بيستهلك كهربا قد لمبة؟",
      "published": "2026-12-02",
-     "views": 1185,
+     "views": 1186,
      "likes": 23,
      "comments": 0
     },
