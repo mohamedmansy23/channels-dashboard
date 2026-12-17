@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 21:14",
+ "updated": "2026-12-18 01:18",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,22 +18,30 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 75,
-   "views": 31338,
+   "subs": 76,
+   "views": 31857,
    "target": 1000,
-   "asof": "2026-12-17 21:14",
+   "asof": "2026-12-18 01:18",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 39,
+   "videos": 40,
    "recent": [
+    {
+     "id": "OoalMoql7qQ",
+     "title": "إزاي بيعيشوا تحت الصخر؟",
+     "published": "2026-12-17",
+     "views": 484,
+     "likes": 18,
+     "comments": 0
+    },
     {
      "id": "kJ4rEH5VZ9o",
      "title": "ليه المولاس مشي في الشارع؟",
      "published": "2026-12-17",
-     "views": 60,
+     "views": 79,
      "likes": 2,
      "comments": 0
     },
@@ -41,7 +49,7 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 825,
+     "views": 831,
      "likes": 8,
      "comments": 1
     },
@@ -49,7 +57,7 @@
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 1064,
+     "views": 1065,
      "likes": 30,
      "comments": 0
     },
@@ -57,7 +65,7 @@
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 1050,
+     "views": 1057,
      "likes": 14,
      "comments": 0
     },
@@ -73,7 +81,7 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1366,
+     "views": 1367,
      "likes": 29,
      "comments": 1
     },
@@ -177,7 +185,7 @@
      "id": "SN7f3TmocKw",
      "title": "جبل من الصخور وزنه حوالي مليون طن اتكون في الغابة من حوالي ٣٠٠ سنة بس، إزاي؟",
      "published": "2026-12-08",
-     "views": 118,
+     "views": 119,
      "likes": 2,
      "comments": 0
     },
@@ -354,9 +362,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6105,
+   "views": 6111,
    "target": 1000,
-   "asof": "2026-12-17 21:14",
+   "asof": "2026-12-18 01:18",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -424,7 +432,7 @@
      "id": "w2-PZemmVg4",
      "title": "Why is there a sea with no land borders?",
      "published": "2026-12-05",
-     "views": 178,
+     "views": 180,
      "likes": 1,
      "comments": 0
     },
@@ -448,7 +456,7 @@
      "id": "RxIO9BHk5Qk",
      "title": "Why are there giant round stones on a New Zealand beach? #shorts",
      "published": "2026-11-25",
-     "views": 262,
+     "views": 263,
      "likes": 4,
      "comments": 0
     },
@@ -480,7 +488,7 @@
      "id": "ZV2fPQyaMNY",
      "title": "100 billion stars above us, so why is the night sky dark? 🌌",
      "published": "2026-11-24",
-     "views": 138,
+     "views": 140,
      "likes": 5,
      "comments": 0
     },
@@ -496,7 +504,7 @@
      "id": "mQiXBwuFwEU",
      "title": "828 meters up. Why doesn't the Burj Khalifa fall? 🏙️",
      "published": "2026-11-23",
-     "views": 135,
+     "views": 136,
      "likes": 7,
      "comments": 0
     }
@@ -512,30 +520,38 @@
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
    "subs": 32,
-   "views": 18119,
+   "views": 18564,
    "target": 1000,
-   "asof": "2026-12-17 21:14",
+   "asof": "2026-12-18 01:18",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 25,
+   "videos": 27,
    "manual": true,
    "recent": [
+    {
+     "id": "oVZXHxElGHY",
+     "title": "أول رسالة في تاريخ الإنترنت كانت حرفين",
+     "published": "2026-12-17",
+     "views": 83,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "JYVRgF3wMYM",
      "title": "ليه الصندوق اللي بيثبت إنك إنسان بيخليك تشتغل؟",
      "published": "2026-12-17",
-     "views": 232,
-     "likes": 8,
+     "views": 533,
+     "likes": 12,
      "comments": 0
     },
     {
      "id": "HN46Kf0dUvQ",
      "title": "ليه برنامج لعب حركة محدش فهمها، وهي اللي كسبت؟",
      "published": "2026-12-17",
-     "views": 320,
+     "views": 377,
      "likes": 7,
      "comments": 0
     },
@@ -543,7 +559,7 @@
      "id": "WhtElgHS_Sw",
      "title": "ليه شركة دفعت مليون دولار ومش استخدمت الفكرة. اللي كسبت؟",
      "published": "2026-12-16",
-     "views": 1143,
+     "views": 1147,
      "likes": 28,
      "comments": 0
     },
