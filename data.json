@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 12:21",
+ "updated": "2026-12-18 19:48",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,37 +19,45 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 77,
-   "views": 32329,
+   "views": 32822,
    "target": 1000,
-   "asof": "2026-12-18 12:21",
+   "asof": "2026-12-18 19:48",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 41,
+   "videos": 42,
    "recent": [
+    {
+     "id": "zXR3zcHqj7Y",
+     "title": "إزاي بلورة جبس توصل 11 متر؟",
+     "published": "2026-12-18",
+     "views": 212,
+     "likes": 4,
+     "comments": 0
+    },
     {
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 4,
-     "likes": 0,
+     "views": 251,
+     "likes": 9,
      "comments": 0
     },
     {
      "id": "OoalMoql7qQ",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-17",
-     "views": 926,
-     "likes": 21,
-     "comments": 0
+     "views": 934,
+     "likes": 23,
+     "comments": 2
     },
     {
      "id": "kJ4rEH5VZ9o",
      "title": "ليه المولاس مشي في الشارع؟",
      "published": "2026-12-17",
-     "views": 87,
+     "views": 95,
      "likes": 2,
      "comments": 0
     },
@@ -57,8 +65,8 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 843,
-     "likes": 8,
+     "views": 857,
+     "likes": 9,
      "comments": 1
     },
     {
@@ -66,15 +74,15 @@
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
      "views": 1065,
-     "likes": 30,
+     "likes": 31,
      "comments": 0
     },
     {
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 1061,
-     "likes": 14,
+     "views": 1062,
+     "likes": 15,
      "comments": 0
     },
     {
@@ -89,9 +97,9 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1369,
+     "views": 1371,
      "likes": 29,
-     "comments": 1
+     "comments": 2
     },
     {
      "id": "sFdb9hOpsVs",
@@ -217,7 +225,7 @@
      "id": "QZCg7FIzqvE",
      "title": "فين قبر الإسكندر الأكبر؟",
      "published": "2026-12-06",
-     "views": 1222,
+     "views": 1223,
      "likes": 14,
      "comments": 2
     },
@@ -372,7 +380,7 @@
    "subs": 16,
    "views": 6111,
    "target": 1000,
-   "asof": "2026-12-18 12:21",
+   "asof": "2026-12-18 19:48",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -527,24 +535,40 @@
    "name_en": "HiwarLens",
    "handle": "@HiwarLens",
    "url": "https://www.youtube.com/@HiwarLens",
-   "subs": 33,
-   "views": 19087,
+   "subs": 36,
+   "views": 19466,
    "target": 1000,
-   "asof": "2026-12-18 12:21",
+   "asof": "2026-12-18 19:48",
    "blurb": {
     "ar": "شورتس ذكاء اصطناعي بالعربي.",
     "en": "Arabic AI Shorts."
    },
    "short": "YT HL",
-   "videos": 27,
+   "videos": 29,
    "manual": true,
    "recent": [
+    {
+     "id": "niVmFYr6JuQ",
+     "title": "ليه الخريطة بتعرف إن في زحمة قبل ما حد يقول؟",
+     "published": "2026-12-18",
+     "views": 57,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "8dISCLA6pEc",
+     "title": "ليه معمل بنى برنامج بيكتب، وبعدين رفض ينشره؟",
+     "published": "2026-12-18",
+     "views": 169,
+     "likes": 12,
+     "comments": 0
+    },
     {
      "id": "oVZXHxElGHY",
      "title": "أول رسالة في تاريخ الإنترنت كانت حرفين",
      "published": "2026-12-17",
-     "views": 185,
-     "likes": 3,
+     "views": 262,
+     "likes": 5,
      "comments": 0
     },
     {
@@ -552,15 +576,15 @@
      "title": "ليه الصندوق اللي بيثبت إنك إنسان بيخليك تشتغل؟",
      "published": "2026-12-17",
      "views": 894,
-     "likes": 16,
+     "likes": 17,
      "comments": 0
     },
     {
      "id": "HN46Kf0dUvQ",
      "title": "ليه برنامج لعب حركة محدش فهمها، وهي اللي كسبت؟",
      "published": "2026-12-17",
-     "views": 434,
-     "likes": 7,
+     "views": 509,
+     "likes": 9,
      "comments": 0
     },
     {
@@ -695,7 +719,7 @@
      "id": "h-VTmK943sY",
      "title": "إزاي كمبيوتر هزم بطل العالم في الشطرنج؟",
      "published": "2026-12-05",
-     "views": 1290,
+     "views": 1291,
      "likes": 6,
      "comments": 0
     },
