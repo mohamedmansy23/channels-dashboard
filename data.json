@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 19:48",
+ "updated": "2026-12-19 00:33",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,38 +18,46 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 77,
-   "views": 32822,
+   "subs": 78,
+   "views": 33642,
    "target": 1000,
-   "asof": "2026-12-18 19:48",
+   "asof": "2026-12-19 00:33",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 42,
+   "videos": 43,
    "recent": [
+    {
+     "id": "4P-kyJqkxLI",
+     "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
+     "published": "2026-12-18",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
-     "views": 212,
-     "likes": 4,
+     "views": 926,
+     "likes": 16,
      "comments": 0
     },
     {
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 251,
-     "likes": 9,
+     "views": 320,
+     "likes": 10,
      "comments": 0
     },
     {
      "id": "OoalMoql7qQ",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-17",
-     "views": 934,
+     "views": 942,
      "likes": 23,
      "comments": 2
     },
@@ -57,23 +65,23 @@
      "id": "kJ4rEH5VZ9o",
      "title": "ليه المولاس مشي في الشارع؟",
      "published": "2026-12-17",
-     "views": 95,
-     "likes": 2,
+     "views": 104,
+     "likes": 3,
      "comments": 0
     },
     {
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 857,
+     "views": 868,
      "likes": 9,
-     "comments": 1
+     "comments": 2
     },
     {
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 1065,
+     "views": 1066,
      "likes": 31,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 1062,
+     "views": 1065,
      "likes": 15,
      "comments": 0
     },
@@ -89,7 +97,7 @@
      "id": "hWmWms7d620",
      "title": "يومها أطول من سنتها، والشمس بتطلع فيها من الغرب",
      "published": "2026-12-15",
-     "views": 305,
+     "views": 306,
      "likes": 3,
      "comments": 0
     },
@@ -97,7 +105,7 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1371,
+     "views": 1374,
      "likes": 29,
      "comments": 2
     },
@@ -380,7 +388,7 @@
    "subs": 16,
    "views": 6111,
    "target": 1000,
-   "asof": "2026-12-18 19:48",
+   "asof": "2026-12-19 00:33",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
