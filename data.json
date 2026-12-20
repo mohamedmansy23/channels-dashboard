@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 05:02",
+ "updated": "2026-12-20 10:26",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,15 +19,15 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 78,
-   "views": 33986,
+   "views": 33011,
    "target": 1000,
-   "asof": "2026-12-20 05:02",
+   "asof": "2026-12-20 10:26",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 45,
+   "videos": 43,
    "recent": [
     {
      "id": "PObtJ3AHsQw",
@@ -46,14 +46,6 @@
      "comments": 0
     },
     {
-     "id": "4P-kyJqkxLI",
-     "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
-     "published": "2026-12-18",
-     "views": 45,
-     "likes": 0,
-     "comments": 0
-    },
-    {
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
@@ -65,16 +57,8 @@
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 546,
+     "views": 555,
      "likes": 21,
-     "comments": 2
-    },
-    {
-     "id": "OoalMoql7qQ",
-     "title": "إزاي بيعيشوا تحت الصخر؟",
-     "published": "2026-12-17",
-     "views": 944,
-     "likes": 23,
      "comments": 2
     },
     {
@@ -97,7 +81,7 @@
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 1067,
+     "views": 1069,
      "likes": 31,
      "comments": 0
     },
@@ -129,7 +113,7 @@
      "id": "sFdb9hOpsVs",
      "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
      "published": "2026-12-14",
-     "views": 584,
+     "views": 585,
      "likes": 18,
      "comments": 0
     },
@@ -225,7 +209,7 @@
      "id": "SN7f3TmocKw",
      "title": "جبل من الصخور وزنه حوالي مليون طن اتكون في الغابة من حوالي ٣٠٠ سنة بس، إزاي؟",
      "published": "2026-12-08",
-     "views": 119,
+     "views": 121,
      "likes": 2,
      "comments": 0
     },
@@ -402,9 +386,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6114,
+   "views": 6115,
    "target": 1000,
-   "asof": "2026-12-20 05:02",
+   "asof": "2026-12-20 10:26",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -424,7 +408,7 @@
      "id": "q0402SEnhCI",
      "title": "Why do lights appear over one valley and almost nowhere else?",
      "published": "2026-12-15",
-     "views": 94,
+     "views": 95,
      "likes": 2,
      "comments": 0
     },
