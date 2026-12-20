@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 17:24",
+ "updated": "2026-12-20 22:28",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,21 +19,29 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 78,
-   "views": 33021,
+   "views": 33041,
    "target": 1000,
-   "asof": "2026-12-20 17:24",
+   "asof": "2026-12-20 22:28",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 44,
+   "videos": 45,
    "recent": [
+    {
+     "id": "Dui5C5waD08",
+     "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
+     "published": "2026-12-20",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0
     },
@@ -57,7 +65,7 @@
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
-     "views": 975,
+     "views": 992,
      "likes": 16,
      "comments": 0
     },
@@ -65,7 +73,7 @@
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 557,
+     "views": 558,
      "likes": 21,
      "comments": 2
     },
@@ -89,7 +97,7 @@
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 1069,
+     "views": 1068,
      "likes": 31,
      "comments": 0
     },
@@ -225,7 +233,7 @@
      "id": "Kf56nqWU78w",
      "title": "صوت غامض بيملى المحيط الهادي من ١٩٩١، وبيبدأ يختفي قبل ما حد يحله؟",
      "published": "2026-12-08",
-     "views": 1471,
+     "views": 1472,
      "likes": 28,
      "comments": 0
     },
@@ -396,7 +404,7 @@
    "subs": 16,
    "views": 6118,
    "target": 1000,
-   "asof": "2026-12-20 17:24",
+   "asof": "2026-12-20 22:28",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
