@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 22:28",
+ "updated": "2026-12-21 02:27",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 78,
-   "views": 33041,
+   "views": 33043,
    "target": 1000,
-   "asof": "2026-12-20 22:28",
+   "asof": "2026-12-21 02:27",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -41,7 +41,7 @@
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
-     "views": 992,
+     "views": 993,
      "likes": 16,
      "comments": 0
     },
@@ -404,7 +404,7 @@
    "subs": 16,
    "views": 6118,
    "target": 1000,
-   "asof": "2026-12-20 22:28",
+   "asof": "2026-12-21 02:27",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
