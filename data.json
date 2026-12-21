@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 12:59",
+ "updated": "2026-12-21 23:02",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,62 +18,70 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 78,
-   "views": 33047,
+   "subs": 85,
+   "views": 34945,
    "target": 1000,
-   "asof": "2026-12-21 12:59",
+   "asof": "2026-12-21 23:02",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 46,
+   "videos": 47,
    "recent": [
+    {
+     "id": "gRR_22tfbjw",
+     "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
+     "published": "2026-12-21",
+     "views": 559,
+     "likes": 21,
+     "comments": 0
+    },
     {
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2,
-     "likes": 0,
-     "comments": 0
+     "views": 1332,
+     "likes": 49,
+     "comments": 1
     },
     {
      "id": "Dui5C5waD08",
      "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
      "published": "2026-12-20",
-     "views": 1,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0
     },
     {
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 4,
-     "likes": 0,
+     "views": 5,
+     "likes": 1,
      "comments": 0
     },
     {
      "id": "PObtJ3AHsQw",
      "title": "ليه 400 شجرة في الغابة دي مايلة كلها ناحية الشمال؟",
      "published": "2026-12-19",
-     "views": 0,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0
     },
     {
      "id": "3H14y5IU0Os",
      "title": "إيه اللي مشي في التلج؟",
      "published": "2026-12-19",
-     "views": 1,
-     "likes": 0,
+     "views": 2,
+     "likes": 1,
      "comments": 0
     },
     {
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
-     "views": 993,
+     "views": 995,
      "likes": 16,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 559,
+     "views": 560,
      "likes": 21,
      "comments": 2
     },
@@ -241,7 +249,7 @@
      "id": "Kf56nqWU78w",
      "title": "صوت غامض بيملى المحيط الهادي من ١٩٩١، وبيبدأ يختفي قبل ما حد يحله؟",
      "published": "2026-12-08",
-     "views": 1472,
+     "views": 1473,
      "likes": 28,
      "comments": 0
     },
@@ -410,9 +418,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6118,
+   "views": 6121,
    "target": 1000,
-   "asof": "2026-12-21 12:59",
+   "asof": "2026-12-21 23:02",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -424,7 +432,7 @@
      "id": "M4dzSc6JIgI",
      "title": "Why has a fire been burning under a Pennsylvania town since 1962?",
      "published": "2026-12-16",
-     "views": 6,
+     "views": 7,
      "likes": 1,
      "comments": 0
     },
@@ -464,7 +472,7 @@
      "id": "DZc3cxQYRQU",
      "title": "The man with no name on the beach",
      "published": "2026-12-06",
-     "views": 1124,
+     "views": 1126,
      "likes": 7,
      "comments": 0
     },
