@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 06:12",
+ "updated": "2026-12-21 12:59",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,16 +19,24 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 78,
-   "views": 33045,
+   "views": 33047,
    "target": 1000,
-   "asof": "2026-12-21 06:12",
+   "asof": "2026-12-21 12:59",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 45,
+   "videos": 46,
    "recent": [
+    {
+     "id": "5Lmpvtc0stY",
+     "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
+     "published": "2026-12-21",
+     "views": 2,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "Dui5C5waD08",
      "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
@@ -404,7 +412,7 @@
    "subs": 16,
    "views": 6118,
    "target": 1000,
-   "asof": "2026-12-21 06:12",
+   "asof": "2026-12-21 12:59",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
