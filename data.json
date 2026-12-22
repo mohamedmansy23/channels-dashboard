@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 12:59",
+ "updated": "2026-12-22 20:51",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,30 +18,38 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 85,
-   "views": 36041,
+   "subs": 89,
+   "views": 37299,
    "target": 1000,
-   "asof": "2026-12-22 12:59",
+   "asof": "2026-12-22 20:51",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 48,
+   "videos": 49,
    "recent": [
+    {
+     "id": "QkkuXhqNrRY",
+     "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
+     "published": "2026-12-22",
+     "views": 832,
+     "likes": 18,
+     "comments": 0
+    },
     {
      "id": "y7org-dhhJs",
      "title": "سمكة عايشة من 400 سنة، ومش بتبقى بالغة غير عند 150",
      "published": "2026-12-22",
-     "views": 4,
-     "likes": 0,
+     "views": 152,
+     "likes": 2,
      "comments": 0
     },
     {
      "id": "gRR_22tfbjw",
      "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
      "published": "2026-12-21",
-     "views": 868,
+     "views": 870,
      "likes": 21,
      "comments": 0
     },
@@ -49,15 +57,15 @@
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2112,
-     "likes": 54,
+     "views": 2379,
+     "likes": 53,
      "comments": 1
     },
     {
      "id": "Dui5C5waD08",
      "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
      "published": "2026-12-20",
-     "views": 2,
+     "views": 3,
      "likes": 1,
      "comments": 0
     },
@@ -65,7 +73,7 @@
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 5,
+     "views": 6,
      "likes": 1,
      "comments": 0
     },
@@ -73,7 +81,7 @@
      "id": "PObtJ3AHsQw",
      "title": "ليه 400 شجرة في الغابة دي مايلة كلها ناحية الشمال؟",
      "published": "2026-12-19",
-     "views": 2,
+     "views": 3,
      "likes": 1,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "3H14y5IU0Os",
      "title": "إيه اللي مشي في التلج؟",
      "published": "2026-12-19",
-     "views": 2,
+     "views": 3,
      "likes": 1,
      "comments": 0
     },
@@ -137,7 +145,7 @@
      "id": "hWmWms7d620",
      "title": "يومها أطول من سنتها، والشمس بتطلع فيها من الغرب",
      "published": "2026-12-15",
-     "views": 306,
+     "views": 307,
      "likes": 3,
      "comments": 0
     },
@@ -385,7 +393,7 @@
      "id": "J4NohqNVdwE",
      "title": "ليه السفينة الحديد بتطفو؟",
      "published": "2026-11-29",
-     "views": 1276,
+     "views": 1277,
      "likes": 26,
      "comments": 2
     },
@@ -393,7 +401,7 @@
      "id": "pPm13LLY_PI",
      "title": "لو الأرض وقفت عن الدوران فجأة، هل هنحس بحاجة؟ 🌍 #shorts",
      "published": "2026-11-27",
-     "views": 385,
+     "views": 386,
      "likes": 7,
      "comments": 0
     },
@@ -401,7 +409,7 @@
      "id": "8VkKEsxfUPw",
      "title": "ليه الصحراء نار بالنهار وثلج بالليل؟ #shorts",
      "published": "2026-11-25",
-     "views": 1259,
+     "views": 1260,
      "likes": 36,
      "comments": 4
     },
@@ -409,7 +417,7 @@
      "id": "5RaPvVLLFQ4",
      "title": "٨٢٨ متر في السما.. واقفة إزاي من غير ما تقع؟ 🏙️",
      "published": "2026-11-23",
-     "views": 1440,
+     "views": 1441,
      "likes": 33,
      "comments": 2
     }
@@ -426,9 +434,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6128,
+   "views": 6131,
    "target": 1000,
-   "asof": "2026-12-22 12:59",
+   "asof": "2026-12-22 20:51",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -504,7 +512,7 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1440,
+     "views": 1443,
      "likes": 11,
      "comments": 0
     },
