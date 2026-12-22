@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 23:02",
+ "updated": "2026-12-22 05:29",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 85,
-   "views": 34945,
+   "subs": 86,
+   "views": 35777,
    "target": 1000,
-   "asof": "2026-12-21 23:02",
+   "asof": "2026-12-22 05:29",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,16 +33,16 @@
      "id": "gRR_22tfbjw",
      "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
      "published": "2026-12-21",
-     "views": 559,
-     "likes": 21,
+     "views": 862,
+     "likes": 22,
      "comments": 0
     },
     {
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 1332,
-     "likes": 49,
+     "views": 1858,
+     "likes": 52,
      "comments": 1
     },
     {
@@ -89,7 +89,7 @@
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 560,
+     "views": 561,
      "likes": 21,
      "comments": 2
     },
@@ -105,7 +105,7 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 872,
+     "views": 874,
      "likes": 9,
      "comments": 2
     },
@@ -418,9 +418,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 16,
-   "views": 6121,
+   "views": 6128,
    "target": 1000,
-   "asof": "2026-12-21 23:02",
+   "asof": "2026-12-22 05:29",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -432,7 +432,7 @@
      "id": "M4dzSc6JIgI",
      "title": "Why has a fire been burning under a Pennsylvania town since 1962?",
      "published": "2026-12-16",
-     "views": 7,
+     "views": 8,
      "likes": 1,
      "comments": 0
     },
@@ -440,7 +440,7 @@
      "id": "q0402SEnhCI",
      "title": "Why do lights appear over one valley and almost nowhere else?",
      "published": "2026-12-15",
-     "views": 96,
+     "views": 98,
      "likes": 2,
      "comments": 0
     },
@@ -448,7 +448,7 @@
      "id": "zBzuPNRtyvw",
      "title": "Why did ten people leave a ship that wasn't sinking?",
      "published": "2026-12-15",
-     "views": 13,
+     "views": 15,
      "likes": 1,
      "comments": 0
     },
@@ -496,7 +496,7 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1438,
+     "views": 1440,
      "likes": 11,
      "comments": 0
     },
