@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 14:11",
+ "updated": "2026-12-23 21:23",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,30 +18,46 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 91,
-   "views": 38670,
+   "subs": 93,
+   "views": 37616,
    "target": 1000,
-   "asof": "2026-12-23 14:11",
+   "asof": "2026-12-23 21:23",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 50,
+   "videos": 52,
    "recent": [
+    {
+     "id": "062tBQF92NY",
+     "title": "مدينة كاملة تحت الأرض… سكانها 20 ألف!",
+     "published": "2026-12-23",
+     "views": 458,
+     "likes": 7,
+     "comments": 0
+    },
+    {
+     "id": "JTklIpQ3_aQ",
+     "title": "جسر لندن اللي بقى في الصحرا.. وليه حفروا تحته قناة؟",
+     "published": "2026-12-23",
+     "views": 244,
+     "likes": 9,
+     "comments": 0
+    },
     {
      "id": "iePU9h6t3H4",
      "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
      "published": "2026-12-23",
-     "views": 160,
-     "likes": 2,
+     "views": 917,
+     "likes": 8,
      "comments": 0
     },
     {
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1536,
+     "views": 1544,
      "likes": 21,
      "comments": 0
     },
@@ -49,15 +65,15 @@
      "id": "y7org-dhhJs",
      "title": "سمكة عايشة من 400 سنة، ومش بتبقى بالغة غير عند 150",
      "published": "2026-12-22",
-     "views": 287,
-     "likes": 5,
+     "views": 357,
+     "likes": 7,
      "comments": 0
     },
     {
      "id": "gRR_22tfbjw",
      "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
      "published": "2026-12-21",
-     "views": 897,
+     "views": 991,
      "likes": 23,
      "comments": 0
     },
@@ -65,7 +81,7 @@
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2720,
+     "views": 2731,
      "likes": 55,
      "comments": 1
     },
@@ -73,7 +89,7 @@
      "id": "Dui5C5waD08",
      "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
      "published": "2026-12-20",
-     "views": 3,
+     "views": 4,
      "likes": 1,
      "comments": 0
     },
@@ -81,7 +97,7 @@
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 7,
+     "views": 8,
      "likes": 1,
      "comments": 0
     },
@@ -89,7 +105,7 @@
      "id": "PObtJ3AHsQw",
      "title": "ليه 400 شجرة في الغابة دي مايلة كلها ناحية الشمال؟",
      "published": "2026-12-19",
-     "views": 3,
+     "views": 4,
      "likes": 1,
      "comments": 0
     },
@@ -97,7 +113,7 @@
      "id": "3H14y5IU0Os",
      "title": "إيه اللي مشي في التلج؟",
      "published": "2026-12-19",
-     "views": 3,
+     "views": 4,
      "likes": 1,
      "comments": 0
     },
@@ -105,7 +121,7 @@
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
-     "views": 995,
+     "views": 996,
      "likes": 16,
      "comments": 0
     },
@@ -412,22 +428,6 @@
      "views": 386,
      "likes": 7,
      "comments": 0
-    },
-    {
-     "id": "8VkKEsxfUPw",
-     "title": "ليه الصحراء نار بالنهار وثلج بالليل؟ #shorts",
-     "published": "2026-11-25",
-     "views": 1260,
-     "likes": 36,
-     "comments": 4
-    },
-    {
-     "id": "5RaPvVLLFQ4",
-     "title": "٨٢٨ متر في السما.. واقفة إزاي من غير ما تقع؟ 🏙️",
-     "published": "2026-11-23",
-     "views": 1441,
-     "likes": 33,
-     "comments": 2
     }
    ],
    "likes_total": 177,
@@ -441,17 +441,25 @@
    "name_en": "Wait, Why?",
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
-   "subs": 16,
-   "views": 6131,
+   "subs": 17,
+   "views": 6176,
    "target": 1000,
-   "asof": "2026-12-23 14:11",
+   "asof": "2026-12-23 21:23",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 17,
+   "videos": 18,
    "recent": [
+    {
+     "id": "aReT2rPNAhs",
+     "title": "A City Under Your Feet: Derinkuyu",
+     "published": "2026-12-23",
+     "views": 45,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "M4dzSc6JIgI",
      "title": "Why has a fire been burning under a Pennsylvania town since 1962?",
