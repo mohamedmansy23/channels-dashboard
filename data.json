@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 06:26",
+ "updated": "2026-12-23 14:11",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,47 +18,55 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 89,
-   "views": 38260,
+   "subs": 91,
+   "views": 38670,
    "target": 1000,
-   "asof": "2026-12-23 06:26",
+   "asof": "2026-12-23 14:11",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 49,
+   "videos": 50,
    "recent": [
+    {
+     "id": "iePU9h6t3H4",
+     "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
+     "published": "2026-12-23",
+     "views": 160,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1478,
-     "likes": 19,
+     "views": 1536,
+     "likes": 21,
      "comments": 0
     },
     {
      "id": "y7org-dhhJs",
      "title": "سمكة عايشة من 400 سنة، ومش بتبقى بالغة غير عند 150",
      "published": "2026-12-22",
-     "views": 266,
-     "likes": 4,
+     "views": 287,
+     "likes": 5,
      "comments": 0
     },
     {
      "id": "gRR_22tfbjw",
      "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
      "published": "2026-12-21",
-     "views": 877,
-     "likes": 21,
+     "views": 897,
+     "likes": 23,
      "comments": 0
     },
     {
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2569,
-     "likes": 54,
+     "views": 2720,
+     "likes": 55,
      "comments": 1
     },
     {
@@ -436,7 +444,7 @@
    "subs": 16,
    "views": 6131,
    "target": 1000,
-   "asof": "2026-12-23 06:26",
+   "asof": "2026-12-23 14:11",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
