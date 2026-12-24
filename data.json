@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 07:19",
+ "updated": "2026-12-24 15:33",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,21 +19,29 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 95,
-   "views": 39160,
+   "views": 39684,
    "target": 1000,
-   "asof": "2026-12-24 07:19",
+   "asof": "2026-12-24 15:33",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 52,
+   "videos": 53,
    "recent": [
+    {
+     "id": "OiorPG4pzyg",
+     "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
+     "published": "2026-12-24",
+     "views": 766,
+     "likes": 9,
+     "comments": 0
+    },
     {
      "id": "062tBQF92NY",
      "title": "مدينة كاملة تحت الأرض… سكانها 20 ألف!",
      "published": "2026-12-23",
-     "views": 1079,
+     "views": 1086,
      "likes": 14,
      "comments": 0
     },
@@ -41,7 +49,7 @@
      "id": "JTklIpQ3_aQ",
      "title": "جسر لندن اللي بقى في الصحرا.. وليه حفروا تحته قناة؟",
      "published": "2026-12-23",
-     "views": 972,
+     "views": 995,
      "likes": 15,
      "comments": 0
     },
@@ -49,7 +57,7 @@
      "id": "iePU9h6t3H4",
      "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
      "published": "2026-12-23",
-     "views": 966,
+     "views": 974,
      "likes": 7,
      "comments": 0
     },
@@ -57,7 +65,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1555,
+     "views": 1564,
      "likes": 21,
      "comments": 0
     },
@@ -65,7 +73,7 @@
      "id": "y7org-dhhJs",
      "title": "سمكة عايشة من 400 سنة، ومش بتبقى بالغة غير عند 150",
      "published": "2026-12-22",
-     "views": 478,
+     "views": 494,
      "likes": 9,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2745,
+     "views": 2756,
      "likes": 55,
      "comments": 1
     },
@@ -89,7 +97,7 @@
      "id": "Dui5C5waD08",
      "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
      "published": "2026-12-20",
-     "views": 4,
+     "views": 6,
      "likes": 1,
      "comments": 0
     },
@@ -97,7 +105,7 @@
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 8,
+     "views": 12,
      "likes": 1,
      "comments": 0
     },
@@ -105,7 +113,7 @@
      "id": "PObtJ3AHsQw",
      "title": "ليه 400 شجرة في الغابة دي مايلة كلها ناحية الشمال؟",
      "published": "2026-12-19",
-     "views": 4,
+     "views": 7,
      "likes": 1,
      "comments": 0
     },
@@ -113,7 +121,7 @@
      "id": "3H14y5IU0Os",
      "title": "إيه اللي مشي في التلج؟",
      "published": "2026-12-19",
-     "views": 4,
+     "views": 6,
      "likes": 1,
      "comments": 0
     },
@@ -121,7 +129,7 @@
      "id": "zXR3zcHqj7Y",
      "title": "إزاي بلورة جبس توصل 11 متر؟",
      "published": "2026-12-18",
-     "views": 996,
+     "views": 998,
      "likes": 16,
      "comments": 0
     },
@@ -129,7 +137,7 @@
      "id": "4ifMoWSJ_Ps",
      "title": "شلال دم بينزف من جليد أنتاركتيكا، إيه حكايته؟",
      "published": "2026-12-18",
-     "views": 561,
+     "views": 564,
      "likes": 21,
      "comments": 2
     },
@@ -137,7 +145,7 @@
      "id": "kJ4rEH5VZ9o",
      "title": "ليه المولاس مشي في الشارع؟",
      "published": "2026-12-17",
-     "views": 114,
+     "views": 116,
      "likes": 2,
      "comments": 0
     },
@@ -145,7 +153,7 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 875,
+     "views": 876,
      "likes": 9,
      "comments": 2
     },
@@ -153,7 +161,7 @@
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 1068,
+     "views": 1070,
      "likes": 31,
      "comments": 0
     },
@@ -161,7 +169,7 @@
      "id": "3sm2cBWDJMo",
      "title": "سفينة أشباح طايرة في السما من القرن 17، العلم بيقول إيه؟",
      "published": "2026-12-16",
-     "views": 1068,
+     "views": 1071,
      "likes": 15,
      "comments": 0
     },
@@ -169,7 +177,7 @@
      "id": "hWmWms7d620",
      "title": "يومها أطول من سنتها، والشمس بتطلع فيها من الغرب",
      "published": "2026-12-15",
-     "views": 307,
+     "views": 310,
      "likes": 3,
      "comments": 0
     },
@@ -177,7 +185,7 @@
      "id": "bxeMSQ2GF_o",
      "title": "ليه صخور في صحرا بتسيب خط في الأرض ومحدش شافها بتمشي؟",
      "published": "2026-12-15",
-     "views": 1377,
+     "views": 1381,
      "likes": 29,
      "comments": 2
     },
@@ -185,7 +193,7 @@
      "id": "sFdb9hOpsVs",
      "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
      "published": "2026-12-14",
-     "views": 585,
+     "views": 588,
      "likes": 18,
      "comments": 0
     },
@@ -193,7 +201,7 @@
      "id": "axd0pw_FoCA",
      "title": "مين بيبعت من المحطة اللي بتزمّر 24 ساعة؟",
      "published": "2026-12-12",
-     "views": 66,
+     "views": 68,
      "likes": 2,
      "comments": 0
     },
@@ -201,7 +209,7 @@
      "id": "7KUXA4-WCo4",
      "title": "شمس في نص النهار ومن غير ضل، إيه اللي حصل؟",
      "published": "2026-12-12",
-     "views": 986,
+     "views": 987,
      "likes": 23,
      "comments": 0
     },
@@ -209,7 +217,7 @@
      "id": "uwuv4TXYdoY",
      "title": "ليه مدير حوّل 22 ألف يورو بعد مكالمة؟",
      "published": "2026-12-12",
-     "views": 364,
+     "views": 366,
      "likes": 7,
      "comments": 0
     },
@@ -217,7 +225,7 @@
      "id": "Wew4f6XNSbU",
      "title": "ليه كاميرا في سوبر ماركت وقفت راجل، ومحدش قال إن الكاميرا غلطانة؟",
      "published": "2026-12-12",
-     "views": 1173,
+     "views": 1175,
      "likes": 20,
      "comments": 0
     },
@@ -225,7 +233,7 @@
      "id": "b1tF4Zbsuq4",
      "title": "صورة انفجار قدام مبنى ضخم... والانفجار ما حصلش",
      "published": "2026-12-10",
-     "views": 21,
+     "views": 22,
      "likes": 2,
      "comments": 2
     },
@@ -233,7 +241,7 @@
      "id": "y2f3V3LZk_Y",
      "title": "بحر بينور في الضلمة زي اللبن، إيه اللي بيولّعه؟",
      "published": "2026-12-10",
-     "views": 1213,
+     "views": 1216,
      "likes": 22,
      "comments": 0
     },
@@ -241,7 +249,7 @@
      "id": "jIkVwHvYopU",
      "title": "بذرة عمرها حوالي 2000 سنة طلعت نخلة.. ومبتطلعش بلح ليه؟",
      "published": "2026-12-10",
-     "views": 13,
+     "views": 15,
      "likes": 1,
      "comments": 0
     },
@@ -249,7 +257,7 @@
      "id": "Lw-NaNqC4k8",
      "title": "إيه اللي هيحصل للأجهزة الساعة 3 و14 دقيقة يوم 19 يناير 2038؟",
      "published": "2026-12-10",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0
     },
@@ -257,7 +265,7 @@
      "id": "LZDwZ6qLvdM",
      "title": "فار صغير بيفتكر طريق المتاهة... وجواه مغناطيس بس",
      "published": "2026-12-10",
-     "views": 1030,
+     "views": 1033,
      "likes": 10,
      "comments": 0
     },
@@ -265,7 +273,7 @@
      "id": "VYDHitMOhrk",
      "title": "مادة بتنزل من السما من ٧٠٠ سنة، والعلم لسه مش قادر يسميها؟",
      "published": "2026-12-09",
-     "views": 1016,
+     "views": 1020,
      "likes": 22,
      "comments": 0
     },
@@ -273,7 +281,7 @@
      "id": "fAAsAUZfj7M",
      "title": "إيه اللي بيخلي رواد الفضاء يشوفوا ومضات نور بعيون مقفولة؟",
      "published": "2026-12-09",
-     "views": 1009,
+     "views": 1010,
      "likes": 6,
      "comments": 0
     },
@@ -281,7 +289,7 @@
      "id": "SN7f3TmocKw",
      "title": "جبل من الصخور وزنه حوالي مليون طن اتكون في الغابة من حوالي ٣٠٠ سنة بس، إزاي؟",
      "published": "2026-12-08",
-     "views": 121,
+     "views": 122,
      "likes": 2,
      "comments": 0
     },
@@ -289,7 +297,7 @@
      "id": "Kf56nqWU78w",
      "title": "صوت غامض بيملى المحيط الهادي من ١٩٩١، وبيبدأ يختفي قبل ما حد يحله؟",
      "published": "2026-12-08",
-     "views": 1473,
+     "views": 1474,
      "likes": 28,
      "comments": 0
     },
@@ -297,7 +305,7 @@
      "id": "44WZ-1Tdhkg",
      "title": "إيه اللي مكتوب على القرص الغريب اللي لسه محدّش قدر يقراه؟",
      "published": "2026-12-07",
-     "views": 1270,
+     "views": 1272,
      "likes": 5,
      "comments": 0
     },
@@ -305,7 +313,7 @@
      "id": "QZCg7FIzqvE",
      "title": "فين قبر الإسكندر الأكبر؟",
      "published": "2026-12-06",
-     "views": 1224,
+     "views": 1227,
      "likes": 14,
      "comments": 2
     },
@@ -313,7 +321,7 @@
      "id": "hGjLEpZCPEo",
      "title": "50 ألف جندي دخلوا الصحرا... وفين راحوا؟",
      "published": "2026-12-06",
-     "views": 1240,
+     "views": 1243,
      "likes": 12,
      "comments": 0
     },
@@ -321,7 +329,7 @@
      "id": "OE26u4mUB3s",
      "title": "ليه البحر ده اسمه الميّت؟",
      "published": "2026-12-05",
-     "views": 1259,
+     "views": 1261,
      "likes": 9,
      "comments": 0
     },
@@ -329,7 +337,7 @@
      "id": "TZ-shKG8AJA",
      "title": "إيه اللي انفجر فوق سيبيريا سنة 1908؟",
      "published": "2026-12-04",
-     "views": 1431,
+     "views": 1432,
      "likes": 11,
      "comments": 0
     },
@@ -345,7 +353,7 @@
      "id": "cvL056UA0y8",
      "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
      "published": "2026-12-03",
-     "views": 1248,
+     "views": 1249,
      "likes": 14,
      "comments": 0
     },
@@ -420,14 +428,6 @@
      "views": 1277,
      "likes": 26,
      "comments": 2
-    },
-    {
-     "id": "pPm13LLY_PI",
-     "title": "لو الأرض وقفت عن الدوران فجأة، هل هنحس بحاجة؟ 🌍 #shorts",
-     "published": "2026-11-27",
-     "views": 386,
-     "likes": 7,
-     "comments": 0
     }
    ],
    "likes_total": 177,
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6445,
+   "views": 6463,
    "target": 1000,
-   "asof": "2026-12-24 07:19",
+   "asof": "2026-12-24 15:33",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "aReT2rPNAhs",
      "title": "A City Under Your Feet: Derinkuyu",
      "published": "2026-12-23",
-     "views": 314,
+     "views": 330,
      "likes": 5,
      "comments": 0
     },
@@ -528,7 +528,7 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1443,
+     "views": 1445,
      "likes": 11,
      "comments": 0
     },
