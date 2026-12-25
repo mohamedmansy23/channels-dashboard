@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 17:54",
+ "updated": "2026-12-25 23:53",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 104,
-   "views": 39919,
+   "subs": 109,
+   "views": 41114,
    "target": 1000,
-   "asof": "2026-12-25 17:54",
+   "asof": "2026-12-25 23:53",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -30,34 +30,34 @@
    "videos": 55,
    "recent": [
     {
-     "id": "8BYHKPlTsmI",
-     "title": "إزاي بيعيشوا تحت الصخر؟",
+     "id": "J4mqUQ74Y9A",
+     "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1046,
-     "likes": 26,
+     "views": 1120,
+     "likes": 18,
      "comments": 0
     },
     {
-     "id": "SCU7IQQN-hU",
-     "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
-     "published": "2026-12-24",
-     "views": 55,
-     "likes": 1,
+     "id": "8BYHKPlTsmI",
+     "title": "إزاي بيعيشوا تحت الصخر؟",
+     "published": "2026-12-25",
+     "views": 1078,
+     "likes": 26,
      "comments": 0
     },
     {
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1477,
-     "likes": 16,
+     "views": 1557,
+     "likes": 19,
      "comments": 0
     },
     {
      "id": "062tBQF92NY",
      "title": "مدينة كاملة تحت الأرض… سكانها 20 ألف!",
      "published": "2026-12-23",
-     "views": 1096,
+     "views": 1098,
      "likes": 14,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "JTklIpQ3_aQ",
      "title": "جسر لندن اللي بقى في الصحرا.. وليه حفروا تحته قناة؟",
      "published": "2026-12-23",
-     "views": 1007,
+     "views": 1008,
      "likes": 15,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "id": "iePU9h6t3H4",
      "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
      "published": "2026-12-23",
-     "views": 1044,
+     "views": 1045,
      "likes": 8,
      "comments": 0
     },
@@ -81,7 +81,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1614,
+     "views": 1626,
      "likes": 21,
      "comments": 0
     },
@@ -97,7 +97,7 @@
      "id": "gRR_22tfbjw",
      "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
      "published": "2026-12-21",
-     "views": 1003,
+     "views": 1004,
      "likes": 23,
      "comments": 0
     },
@@ -105,7 +105,7 @@
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2783,
+     "views": 2784,
      "likes": 55,
      "comments": 1
     },
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6533,
+   "views": 6548,
    "target": 1000,
-   "asof": "2026-12-25 17:54",
+   "asof": "2026-12-25 23:53",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "7s03YS4ZTN4",
      "title": "Why does a Norwegian town have three giant mirrors on the mountain?",
      "published": "2026-12-24",
-     "views": 43,
+     "views": 51,
      "likes": 2,
      "comments": 0
     },
@@ -464,7 +464,7 @@
      "id": "aReT2rPNAhs",
      "title": "A City Under Your Feet: Derinkuyu",
      "published": "2026-12-23",
-     "views": 357,
+     "views": 364,
      "likes": 5,
      "comments": 0
     },
