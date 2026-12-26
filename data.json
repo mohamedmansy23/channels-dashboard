@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 23:53",
+ "updated": "2026-12-26 04:05",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,29 +19,37 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 109,
-   "views": 41114,
+   "views": 41059,
    "target": 1000,
-   "asof": "2026-12-25 23:53",
+   "asof": "2026-12-26 04:05",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 55,
+   "videos": 56,
    "recent": [
+    {
+     "id": "vj0aK4REALQ",
+     "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
+     "published": "2026-12-25",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1120,
-     "likes": 18,
+     "views": 1252,
+     "likes": 21,
      "comments": 0
     },
     {
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1078,
+     "views": 1100,
      "likes": 26,
      "comments": 0
     },
@@ -49,7 +57,7 @@
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1557,
+     "views": 1574,
      "likes": 19,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1626,
+     "views": 1633,
      "likes": 21,
      "comments": 0
     },
@@ -161,7 +169,7 @@
      "id": "kJ4rEH5VZ9o",
      "title": "ليه المولاس مشي في الشارع؟",
      "published": "2026-12-17",
-     "views": 116,
+     "views": 117,
      "likes": 2,
      "comments": 0
     },
@@ -420,14 +428,6 @@
      "views": 46,
      "likes": 2,
      "comments": 1
-    },
-    {
-     "id": "Zd3kCG0yTEQ",
-     "title": "هل لازم نسيب المدن الساحلية لو الجليد ذاب؟",
-     "published": "2026-11-30",
-     "views": 234,
-     "likes": 3,
-     "comments": 0
     }
    ],
    "likes_total": 177,
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6548,
+   "views": 6551,
    "target": 1000,
-   "asof": "2026-12-25 23:53",
+   "asof": "2026-12-26 04:05",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "7s03YS4ZTN4",
      "title": "Why does a Norwegian town have three giant mirrors on the mountain?",
      "published": "2026-12-24",
-     "views": 51,
+     "views": 54,
      "likes": 2,
      "comments": 0
     },
