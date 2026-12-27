@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 12:53",
+ "updated": "2026-12-27 20:15",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 114,
-   "views": 45528,
+   "subs": 115,
+   "views": 45648,
    "target": 1000,
-   "asof": "2026-12-27 12:53",
+   "asof": "2026-12-27 20:15",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,7 +33,7 @@
      "id": "f-c1HMCSv6E",
      "title": "كهف الحياة فيه من غير شمس!",
      "published": "2026-12-26",
-     "views": 1225,
+     "views": 1229,
      "likes": 15,
      "comments": 0
     },
@@ -41,15 +41,15 @@
      "id": "l8I7S7J1CR8",
      "title": "حفر في الصحرا.. وتحتها نفق مية من آلاف السنين",
      "published": "2026-12-26",
-     "views": 2035,
-     "likes": 38,
-     "comments": 2
+     "views": 2123,
+     "likes": 44,
+     "comments": 3
     },
     {
      "id": "wUHxKHtZCpA",
      "title": "الخط اللي على جنب كل سفينة.. وليه مكانه اتأخر ١٨ سنة",
      "published": "2026-12-26",
-     "views": 1044,
+     "views": 1056,
      "likes": 9,
      "comments": 0
     },
@@ -57,7 +57,7 @@
      "id": "vj0aK4REALQ",
      "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
      "published": "2026-12-25",
-     "views": 60,
+     "views": 61,
      "likes": 0,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1350,
+     "views": 1351,
      "likes": 21,
      "comments": 0
     },
@@ -81,7 +81,7 @@
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1607,
+     "views": 1614,
      "likes": 19,
      "comments": 0
     },
@@ -113,7 +113,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1645,
+     "views": 1651,
      "likes": 21,
      "comments": 0
     },
@@ -209,7 +209,7 @@
      "id": "7YYqIq0vT3Y",
      "title": "ليه أكتر من 400 واحد رقصوا في شارع واحد؟",
      "published": "2026-12-16",
-     "views": 1070,
+     "views": 1071,
      "likes": 31,
      "comments": 0
     },
@@ -444,7 +444,7 @@
    "subs": 17,
    "views": 6556,
    "target": 1000,
-   "asof": "2026-12-27 12:53",
+   "asof": "2026-12-27 20:15",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
