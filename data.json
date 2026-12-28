@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 05:12",
+ "updated": "2026-12-28 12:14",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,38 +19,46 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 115,
-   "views": 45975,
+   "views": 45556,
    "target": 1000,
-   "asof": "2026-12-28 05:12",
+   "asof": "2026-12-28 12:14",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 59,
+   "videos": 60,
    "recent": [
+    {
+     "id": "1mdsjENuGjw",
+     "title": "مقياس الحرارة كان مقلوب في الأول.. والمية كانت بتغلي عند صفر",
+     "published": "2026-12-28",
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "f-c1HMCSv6E",
      "title": "كهف الحياة فيه من غير شمس!",
      "published": "2026-12-26",
-     "views": 1264,
-     "likes": 15,
+     "views": 1268,
+     "likes": 16,
      "comments": 0
     },
     {
      "id": "l8I7S7J1CR8",
      "title": "حفر في الصحرا.. وتحتها نفق مية من آلاف السنين",
      "published": "2026-12-26",
-     "views": 2374,
-     "likes": 45,
-     "comments": 3
+     "views": 2421,
+     "likes": 46,
+     "comments": 6
     },
     {
      "id": "wUHxKHtZCpA",
      "title": "الخط اللي على جنب كل سفينة.. وليه مكانه اتأخر ١٨ سنة",
      "published": "2026-12-26",
-     "views": 1073,
-     "likes": 9,
+     "views": 1090,
+     "likes": 10,
      "comments": 0
     },
     {
@@ -58,30 +66,30 @@
      "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
      "published": "2026-12-25",
      "views": 61,
-     "likes": 0,
-     "comments": 0
+     "likes": 1,
+     "comments": 1
     },
     {
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1357,
-     "likes": 21,
+     "views": 1369,
+     "likes": 22,
      "comments": 0
     },
     {
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1109,
-     "likes": 27,
+     "views": 1111,
+     "likes": 28,
      "comments": 0
     },
     {
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1624,
+     "views": 1626,
      "likes": 19,
      "comments": 0
     },
@@ -89,32 +97,32 @@
      "id": "062tBQF92NY",
      "title": "مدينة كاملة تحت الأرض… سكانها 20 ألف!",
      "published": "2026-12-23",
-     "views": 1111,
-     "likes": 14,
+     "views": 1113,
+     "likes": 15,
      "comments": 0
     },
     {
      "id": "JTklIpQ3_aQ",
      "title": "جسر لندن اللي بقى في الصحرا.. وليه حفروا تحته قناة؟",
      "published": "2026-12-23",
-     "views": 1010,
-     "likes": 15,
+     "views": 1012,
+     "likes": 16,
      "comments": 0
     },
     {
      "id": "iePU9h6t3H4",
      "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
      "published": "2026-12-23",
-     "views": 1049,
-     "likes": 8,
+     "views": 1051,
+     "likes": 9,
      "comments": 0
     },
     {
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1653,
-     "likes": 21,
+     "views": 1655,
+     "likes": 22,
      "comments": 0
     },
     {
@@ -122,30 +130,30 @@
      "title": "سمكة عايشة من 400 سنة، ومش بتبقى بالغة غير عند 150",
      "published": "2026-12-22",
      "views": 500,
-     "likes": 9,
+     "likes": 10,
      "comments": 0
     },
     {
      "id": "gRR_22tfbjw",
      "title": "السارية اللي فوق أعلى مبنى في العالم.. اتبنت لمنطاد ولا للطول؟",
      "published": "2026-12-21",
-     "views": 1004,
-     "likes": 23,
+     "views": 1005,
+     "likes": 24,
      "comments": 0
     },
     {
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2788,
+     "views": 2790,
      "likes": 55,
-     "comments": 1
+     "comments": 2
     },
     {
      "id": "Dui5C5waD08",
      "title": "إيه اللي عمل الدايرة دي في نص الصحرا؟",
      "published": "2026-12-20",
-     "views": 7,
+     "views": 9,
      "likes": 1,
      "comments": 0
     },
@@ -153,7 +161,7 @@
      "id": "3I90Om212F0",
      "title": "الطير اللي بيموت في البحيرة دي بيتحول حجر؟",
      "published": "2026-12-20",
-     "views": 12,
+     "views": 13,
      "likes": 1,
      "comments": 0
     },
@@ -169,7 +177,7 @@
      "id": "3H14y5IU0Os",
      "title": "إيه اللي مشي في التلج؟",
      "published": "2026-12-19",
-     "views": 6,
+     "views": 7,
      "likes": 1,
      "comments": 0
     },
@@ -187,7 +195,7 @@
      "published": "2026-12-18",
      "views": 564,
      "likes": 21,
-     "comments": 2
+     "comments": 4
     },
     {
      "id": "kJ4rEH5VZ9o",
@@ -420,14 +428,6 @@
      "views": 1307,
      "likes": 20,
      "comments": 0
-    },
-    {
-     "id": "RD2CX05vckA",
-     "title": "وادي الجن: مين اللي بيشد العربية؟",
-     "published": "2026-12-02",
-     "views": 518,
-     "likes": 8,
-     "comments": 0
     }
    ],
    "likes_total": 177,
@@ -444,7 +444,7 @@
    "subs": 17,
    "views": 6556,
    "target": 1000,
-   "asof": "2026-12-28 05:12",
+   "asof": "2026-12-28 12:14",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -457,7 +457,7 @@
      "title": "Why does a Norwegian town have three giant mirrors on the mountain?",
      "published": "2026-12-24",
      "views": 60,
-     "likes": 2,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -465,8 +465,8 @@
      "title": "A City Under Your Feet: Derinkuyu",
      "published": "2026-12-23",
      "views": 363,
-     "likes": 5,
-     "comments": 0
+     "likes": 6,
+     "comments": 1
     },
     {
      "id": "M4dzSc6JIgI",
