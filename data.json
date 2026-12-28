@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:14",
+ "updated": "2026-12-28 23:12",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 115,
-   "views": 45556,
+   "views": 45900,
    "target": 1000,
-   "asof": "2026-12-28 12:14",
+   "asof": "2026-12-28 23:12",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,15 +33,15 @@
      "id": "1mdsjENuGjw",
      "title": "مقياس الحرارة كان مقلوب في الأول.. والمية كانت بتغلي عند صفر",
      "published": "2026-12-28",
-     "views": 0,
-     "likes": 0,
-     "comments": 0
+     "views": 126,
+     "likes": 3,
+     "comments": 1
     },
     {
      "id": "f-c1HMCSv6E",
      "title": "كهف الحياة فيه من غير شمس!",
      "published": "2026-12-26",
-     "views": 1268,
+     "views": 1269,
      "likes": 16,
      "comments": 0
     },
@@ -49,15 +49,15 @@
      "id": "l8I7S7J1CR8",
      "title": "حفر في الصحرا.. وتحتها نفق مية من آلاف السنين",
      "published": "2026-12-26",
-     "views": 2421,
-     "likes": 46,
+     "views": 2587,
+     "likes": 49,
      "comments": 6
     },
     {
      "id": "wUHxKHtZCpA",
      "title": "الخط اللي على جنب كل سفينة.. وليه مكانه اتأخر ١٨ سنة",
      "published": "2026-12-26",
-     "views": 1090,
+     "views": 1095,
      "likes": 10,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "vj0aK4REALQ",
      "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
      "published": "2026-12-25",
-     "views": 61,
+     "views": 63,
      "likes": 1,
      "comments": 1
     },
@@ -73,7 +73,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1369,
+     "views": 1398,
      "likes": 22,
      "comments": 0
     },
@@ -81,7 +81,7 @@
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1111,
+     "views": 1118,
      "likes": 28,
      "comments": 0
     },
@@ -105,7 +105,7 @@
      "id": "JTklIpQ3_aQ",
      "title": "جسر لندن اللي بقى في الصحرا.. وليه حفروا تحته قناة؟",
      "published": "2026-12-23",
-     "views": 1012,
+     "views": 1014,
      "likes": 16,
      "comments": 0
     },
@@ -121,7 +121,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1655,
+     "views": 1659,
      "likes": 22,
      "comments": 0
     },
@@ -129,7 +129,7 @@
      "id": "y7org-dhhJs",
      "title": "سمكة عايشة من 400 سنة، ومش بتبقى بالغة غير عند 150",
      "published": "2026-12-22",
-     "views": 500,
+     "views": 501,
      "likes": 10,
      "comments": 0
     },
@@ -169,7 +169,7 @@
      "id": "PObtJ3AHsQw",
      "title": "ليه 400 شجرة في الغابة دي مايلة كلها ناحية الشمال؟",
      "published": "2026-12-19",
-     "views": 9,
+     "views": 10,
      "likes": 1,
      "comments": 0
     },
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6556,
+   "views": 6566,
    "target": 1000,
-   "asof": "2026-12-28 12:14",
+   "asof": "2026-12-28 23:12",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "7s03YS4ZTN4",
      "title": "Why does a Norwegian town have three giant mirrors on the mountain?",
      "published": "2026-12-24",
-     "views": 60,
+     "views": 62,
      "likes": 3,
      "comments": 0
     },
@@ -464,7 +464,7 @@
      "id": "aReT2rPNAhs",
      "title": "A City Under Your Feet: Derinkuyu",
      "published": "2026-12-23",
-     "views": 363,
+     "views": 369,
      "likes": 6,
      "comments": 1
     },
@@ -472,7 +472,7 @@
      "id": "M4dzSc6JIgI",
      "title": "Why has a fire been burning under a Pennsylvania town since 1962?",
      "published": "2026-12-16",
-     "views": 8,
+     "views": 9,
      "likes": 1,
      "comments": 0
     },
@@ -480,7 +480,7 @@
      "id": "q0402SEnhCI",
      "title": "Why do lights appear over one valley and almost nowhere else?",
      "published": "2026-12-15",
-     "views": 98,
+     "views": 99,
      "likes": 2,
      "comments": 0
     },
