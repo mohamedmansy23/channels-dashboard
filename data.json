@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 15:07",
+ "updated": "2026-12-29 22:52",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,38 +18,54 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 115,
-   "views": 45057,
+   "subs": 122,
+   "views": 44608,
    "target": 1000,
-   "asof": "2026-12-29 15:07",
+   "asof": "2026-12-29 22:52",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 61,
+   "videos": 63,
    "recent": [
+    {
+     "id": "HnU8WFvRwzk",
+     "title": "أنف أبو الهول: مين اللي كسره فعلاً؟",
+     "published": "2026-12-29",
+     "views": 742,
+     "likes": 14,
+     "comments": 0
+    },
+    {
+     "id": "vYeOI1PWb6c",
+     "title": "السد المقوس ليه منحني؟ مش عشان شكله",
+     "published": "2026-12-29",
+     "views": 437,
+     "likes": 8,
+     "comments": 0
+    },
     {
      "id": "q1eCVWtbGYQ",
      "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
      "published": "2026-12-29",
-     "views": 152,
-     "likes": 1,
+     "views": 930,
+     "likes": 15,
      "comments": 0
     },
     {
      "id": "1mdsjENuGjw",
      "title": "مقياس الحرارة كان مقلوب في الأول.. والمية كانت بتغلي عند صفر",
      "published": "2026-12-28",
-     "views": 203,
-     "likes": 3,
+     "views": 242,
+     "likes": 4,
      "comments": 1
     },
     {
      "id": "f-c1HMCSv6E",
      "title": "كهف الحياة فيه من غير شمس!",
      "published": "2026-12-26",
-     "views": 1269,
+     "views": 1274,
      "likes": 16,
      "comments": 0
     },
@@ -57,7 +73,7 @@
      "id": "l8I7S7J1CR8",
      "title": "حفر في الصحرا.. وتحتها نفق مية من آلاف السنين",
      "published": "2026-12-26",
-     "views": 2774,
+     "views": 2790,
      "likes": 49,
      "comments": 6
     },
@@ -65,7 +81,7 @@
      "id": "wUHxKHtZCpA",
      "title": "الخط اللي على جنب كل سفينة.. وليه مكانه اتأخر ١٨ سنة",
      "published": "2026-12-26",
-     "views": 1100,
+     "views": 1101,
      "likes": 10,
      "comments": 0
     },
@@ -81,7 +97,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1419,
+     "views": 1424,
      "likes": 22,
      "comments": 0
     },
@@ -97,7 +113,7 @@
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1630,
+     "views": 1632,
      "likes": 19,
      "comments": 0
     },
@@ -113,7 +129,7 @@
      "id": "JTklIpQ3_aQ",
      "title": "جسر لندن اللي بقى في الصحرا.. وليه حفروا تحته قناة؟",
      "published": "2026-12-23",
-     "views": 1014,
+     "views": 1015,
      "likes": 16,
      "comments": 0
     },
@@ -121,7 +137,7 @@
      "id": "iePU9h6t3H4",
      "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
      "published": "2026-12-23",
-     "views": 1051,
+     "views": 1053,
      "likes": 9,
      "comments": 0
     },
@@ -129,7 +145,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1661,
+     "views": 1662,
      "likes": 22,
      "comments": 0
     },
@@ -361,7 +377,7 @@
      "id": "Kf56nqWU78w",
      "title": "صوت غامض بيملى المحيط الهادي من ١٩٩١، وبيبدأ يختفي قبل ما حد يحله؟",
      "published": "2026-12-08",
-     "views": 1475,
+     "views": 1476,
      "likes": 28,
      "comments": 0
     },
@@ -412,22 +428,6 @@
      "views": 1735,
      "likes": 16,
      "comments": 3
-    },
-    {
-     "id": "cvL056UA0y8",
-     "title": "الدورادو: المدينة الدهب اللي مكنتش مكان",
-     "published": "2026-12-03",
-     "views": 1249,
-     "likes": 14,
-     "comments": 0
-    },
-    {
-     "id": "QGtEJ-WkCHk",
-     "title": "ليه الهوا فوق 8000 متر مش بيكفي؟",
-     "published": "2026-12-03",
-     "views": 1230,
-     "likes": 17,
-     "comments": 0
     }
    ],
    "likes_total": 177,
@@ -442,16 +442,24 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6567,
+   "views": 6595,
    "target": 1000,
-   "asof": "2026-12-29 15:07",
+   "asof": "2026-12-29 22:52",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 19,
+   "videos": 20,
    "recent": [
+    {
+     "id": "Yco-GXqSS0s",
+     "title": "Why did this pink lake lose its colour?",
+     "published": "2026-12-29",
+     "views": 28,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "7s03YS4ZTN4",
      "title": "Why does a Norwegian town have three giant mirrors on the mountain?",
