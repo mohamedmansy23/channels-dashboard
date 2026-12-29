@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 06:28",
+ "updated": "2026-12-29 15:07",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,21 +19,29 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 115,
-   "views": 46118,
+   "views": 45057,
    "target": 1000,
-   "asof": "2026-12-29 06:28",
+   "asof": "2026-12-29 15:07",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 60,
+   "videos": 61,
    "recent": [
+    {
+     "id": "q1eCVWtbGYQ",
+     "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
+     "published": "2026-12-29",
+     "views": 152,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "1mdsjENuGjw",
      "title": "مقياس الحرارة كان مقلوب في الأول.. والمية كانت بتغلي عند صفر",
      "published": "2026-12-28",
-     "views": 170,
+     "views": 203,
      "likes": 3,
      "comments": 1
     },
@@ -49,7 +57,7 @@
      "id": "l8I7S7J1CR8",
      "title": "حفر في الصحرا.. وتحتها نفق مية من آلاف السنين",
      "published": "2026-12-26",
-     "views": 2737,
+     "views": 2774,
      "likes": 49,
      "comments": 6
     },
@@ -57,7 +65,7 @@
      "id": "wUHxKHtZCpA",
      "title": "الخط اللي على جنب كل سفينة.. وليه مكانه اتأخر ١٨ سنة",
      "published": "2026-12-26",
-     "views": 1098,
+     "views": 1100,
      "likes": 10,
      "comments": 0
     },
@@ -65,7 +73,7 @@
      "id": "vj0aK4REALQ",
      "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
      "published": "2026-12-25",
-     "views": 66,
+     "views": 68,
      "likes": 1,
      "comments": 1
     },
@@ -73,7 +81,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1413,
+     "views": 1419,
      "likes": 22,
      "comments": 0
     },
@@ -81,7 +89,7 @@
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1119,
+     "views": 1128,
      "likes": 28,
      "comments": 0
     },
@@ -89,7 +97,7 @@
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1627,
+     "views": 1630,
      "likes": 19,
      "comments": 0
     },
@@ -121,7 +129,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1659,
+     "views": 1661,
      "likes": 22,
      "comments": 0
     },
@@ -420,14 +428,6 @@
      "views": 1230,
      "likes": 17,
      "comments": 0
-    },
-    {
-     "id": "yIU__mfARsU",
-     "title": "الحِجر: 111 مقبرة منحوتة في الصخر",
-     "published": "2026-12-02",
-     "views": 1307,
-     "likes": 20,
-     "comments": 0
     }
    ],
    "likes_total": 177,
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6566,
+   "views": 6567,
    "target": 1000,
-   "asof": "2026-12-29 06:28",
+   "asof": "2026-12-29 15:07",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -536,7 +536,7 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1445,
+     "views": 1446,
      "likes": 11,
      "comments": 0
     },
