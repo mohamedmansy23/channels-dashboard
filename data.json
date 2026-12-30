@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 20:11",
+ "updated": "2026-12-31 02:10",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 125,
-   "views": 44920,
+   "subs": 124,
+   "views": 45425,
    "target": 1000,
-   "asof": "2026-12-30 20:11",
+   "asof": "2026-12-31 02:10",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,15 +33,15 @@
      "id": "ugB54zYRJno",
      "title": "ليه مقاس الورقة A4 هو ده بالظبط؟",
      "published": "2026-12-30",
-     "views": 210,
-     "likes": 5,
+     "views": 232,
+     "likes": 7,
      "comments": 0
     },
     {
      "id": "HnU8WFvRwzk",
      "title": "أنف أبو الهول: مين اللي كسره فعلاً؟",
      "published": "2026-12-29",
-     "views": 1511,
+     "views": 1756,
      "likes": 25,
      "comments": 0
     },
@@ -49,7 +49,7 @@
      "id": "vYeOI1PWb6c",
      "title": "السد المقوس ليه منحني؟ مش عشان شكله",
      "published": "2026-12-29",
-     "views": 957,
+     "views": 983,
      "likes": 17,
      "comments": 0
     },
@@ -57,15 +57,15 @@
      "id": "q1eCVWtbGYQ",
      "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
      "published": "2026-12-29",
-     "views": 1365,
-     "likes": 17,
+     "views": 1562,
+     "likes": 18,
      "comments": 0
     },
     {
      "id": "1mdsjENuGjw",
      "title": "مقياس الحرارة كان مقلوب في الأول.. والمية كانت بتغلي عند صفر",
      "published": "2026-12-28",
-     "views": 305,
+     "views": 306,
      "likes": 4,
      "comments": 1
     },
@@ -105,7 +105,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1434,
+     "views": 1437,
      "likes": 22,
      "comments": 0
     },
@@ -113,7 +113,7 @@
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1130,
+     "views": 1132,
      "likes": 28,
      "comments": 0
     },
@@ -121,7 +121,7 @@
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1633,
+     "views": 1636,
      "likes": 19,
      "comments": 0
     },
@@ -145,7 +145,7 @@
      "id": "iePU9h6t3H4",
      "title": "أطول شجرة في العالم موجودة، والحديقة مش بتقول مكانها",
      "published": "2026-12-23",
-     "views": 1054,
+     "views": 1056,
      "likes": 9,
      "comments": 0
     },
@@ -153,7 +153,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1666,
+     "views": 1669,
      "likes": 22,
      "comments": 0
     },
@@ -177,7 +177,7 @@
      "id": "5Lmpvtc0stY",
      "title": "حجر وزنه ١٥٠٠ طن اتحرك ست كيلومتر بالرجالة",
      "published": "2026-12-21",
-     "views": 2790,
+     "views": 2791,
      "likes": 55,
      "comments": 2
     },
@@ -442,21 +442,29 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6604,
+   "views": 6653,
    "target": 1000,
-   "asof": "2026-12-30 20:11",
+   "asof": "2026-12-31 02:10",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
    },
    "short": "YT EN",
-   "videos": 20,
+   "videos": 21,
    "recent": [
+    {
+     "id": "DhZ7BVaYER8",
+     "title": "How do you farm a desert with a river nobody can see?",
+     "published": "2026-12-30",
+     "views": 33,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "Yco-GXqSS0s",
      "title": "Why did this pink lake lose its colour?",
      "published": "2026-12-29",
-     "views": 37,
+     "views": 38,
      "likes": 2,
      "comments": 0
     },
@@ -504,7 +512,7 @@
      "id": "coq-4PzLFgE",
      "title": "What Did \"CROATOAN\" Mean? 100+ Colonists Vanished From Roanoke Island",
      "published": "2026-12-08",
-     "views": 374,
+     "views": 377,
      "likes": 5,
      "comments": 0
     },
@@ -512,7 +520,7 @@
      "id": "COf2TrFSlLI",
      "title": "Two Green Children Appeared in a Medieval English Village. Where Did They Come From?",
      "published": "2026-12-07",
-     "views": 884,
+     "views": 888,
      "likes": 4,
      "comments": 0
     },
@@ -520,7 +528,7 @@
      "id": "DZc3cxQYRQU",
      "title": "The man with no name on the beach",
      "published": "2026-12-06",
-     "views": 1126,
+     "views": 1127,
      "likes": 7,
      "comments": 0
     },
@@ -544,7 +552,7 @@
      "id": "f7KR_O20258",
      "title": "Why Are We Still Talking About the Loch Ness Monster?",
      "published": "2026-12-04",
-     "views": 1446,
+     "views": 1448,
      "likes": 11,
      "comments": 0
     },
@@ -568,7 +576,7 @@
      "id": "R-ciembSCF4",
      "title": "Why does snow squeak when you walk on it? #shorts",
      "published": "2026-11-25",
-     "views": 110,
+     "views": 113,
      "likes": 1,
      "comments": 0
     },
@@ -600,7 +608,7 @@
      "id": "v50jV2wzSnU",
      "title": "Why can you see the Moon in broad daylight? 🌙",
      "published": "2026-11-24",
-     "views": 955,
+     "views": 957,
      "likes": 30,
      "comments": 0
     },
