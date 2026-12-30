@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 04:43",
+ "updated": "2026-12-30 11:57",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -18,10 +18,10 @@
    "name_en": "سؤال مفتوح",
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
-   "subs": 124,
-   "views": 45658,
+   "subs": 125,
+   "views": 46179,
    "target": 1000,
-   "asof": "2026-12-30 04:43",
+   "asof": "2026-12-30 11:57",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,23 +33,23 @@
      "id": "HnU8WFvRwzk",
      "title": "أنف أبو الهول: مين اللي كسره فعلاً؟",
      "published": "2026-12-29",
-     "views": 1030,
-     "likes": 20,
+     "views": 1334,
+     "likes": 25,
      "comments": 0
     },
     {
      "id": "vYeOI1PWb6c",
      "title": "السد المقوس ليه منحني؟ مش عشان شكله",
      "published": "2026-12-29",
-     "views": 836,
-     "likes": 16,
+     "views": 954,
+     "likes": 17,
      "comments": 0
     },
     {
      "id": "q1eCVWtbGYQ",
      "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
      "published": "2026-12-29",
-     "views": 1224,
+     "views": 1308,
      "likes": 17,
      "comments": 0
     },
@@ -57,7 +57,7 @@
      "id": "1mdsjENuGjw",
      "title": "مقياس الحرارة كان مقلوب في الأول.. والمية كانت بتغلي عند صفر",
      "published": "2026-12-28",
-     "views": 284,
+     "views": 292,
      "likes": 4,
      "comments": 1
     },
@@ -65,7 +65,7 @@
      "id": "f-c1HMCSv6E",
      "title": "كهف الحياة فيه من غير شمس!",
      "published": "2026-12-26",
-     "views": 1278,
+     "views": 1279,
      "likes": 16,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "id": "l8I7S7J1CR8",
      "title": "حفر في الصحرا.. وتحتها نفق مية من آلاف السنين",
      "published": "2026-12-26",
-     "views": 2794,
+     "views": 2796,
      "likes": 49,
      "comments": 6
     },
@@ -89,7 +89,7 @@
      "id": "vj0aK4REALQ",
      "title": "رغيف واحد بالبطاقة كل يوم.. ووراه سلسلة من الأرض لإيدك",
      "published": "2026-12-25",
-     "views": 68,
+     "views": 69,
      "likes": 1,
      "comments": 1
     },
@@ -233,7 +233,7 @@
      "id": "GYYAJmhHjzc",
      "title": "طريق في فرنسا بيختفي تحت البحر مرتين كل يوم",
      "published": "2026-12-16",
-     "views": 876,
+     "views": 878,
      "likes": 9,
      "comments": 2
     },
@@ -273,7 +273,7 @@
      "id": "sFdb9hOpsVs",
      "title": "ليه النار دي شغالة في الصحرا من 1971 لحد دلوقتي؟",
      "published": "2026-12-14",
-     "views": 588,
+     "views": 589,
      "likes": 18,
      "comments": 0
     },
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 17,
-   "views": 6601,
+   "views": 6604,
    "target": 1000,
-   "asof": "2026-12-30 04:43",
+   "asof": "2026-12-30 11:57",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "Yco-GXqSS0s",
      "title": "Why did this pink lake lose its colour?",
      "published": "2026-12-29",
-     "views": 34,
+     "views": 37,
      "likes": 2,
      "comments": 0
     },
