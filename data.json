@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 22:49",
+ "updated": "2027-01-01 04:43",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 125,
-   "views": 45040,
+   "views": 45316,
    "target": 1000,
-   "asof": "2026-12-31 22:49",
+   "asof": "2027-01-01 04:43",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,7 +33,7 @@
      "id": "cacgImcjfN8",
      "title": "مونادنوك: أطول مبني طوب في العالم، وآخر واحد",
      "published": "2026-12-31",
-     "views": 785,
+     "views": 902,
      "likes": 13,
      "comments": 0
     },
@@ -41,7 +41,7 @@
      "id": "ugB54zYRJno",
      "title": "ليه مقاس الورقة A4 هو ده بالظبط؟",
      "published": "2026-12-30",
-     "views": 271,
+     "views": 327,
      "likes": 8,
      "comments": 0
     },
@@ -49,7 +49,7 @@
      "id": "HnU8WFvRwzk",
      "title": "أنف أبو الهول: مين اللي كسره فعلاً؟",
      "published": "2026-12-29",
-     "views": 1820,
+     "views": 1845,
      "likes": 25,
      "comments": 0
     },
@@ -57,7 +57,7 @@
      "id": "vYeOI1PWb6c",
      "title": "السد المقوس ليه منحني؟ مش عشان شكله",
      "published": "2026-12-29",
-     "views": 1027,
+     "views": 1031,
      "likes": 17,
      "comments": 0
     },
@@ -65,8 +65,8 @@
      "id": "q1eCVWtbGYQ",
      "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
      "published": "2026-12-29",
-     "views": 1645,
-     "likes": 18,
+     "views": 1699,
+     "likes": 19,
      "comments": 0
     },
     {
@@ -113,7 +113,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1443,
+     "views": 1459,
      "likes": 22,
      "comments": 0
     },
@@ -121,7 +121,7 @@
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1133,
+     "views": 1134,
      "likes": 28,
      "comments": 0
     },
@@ -129,7 +129,7 @@
      "id": "OiorPG4pzyg",
      "title": "برج بيزا اتصحّح بشوية تراب من تحتيه",
      "published": "2026-12-24",
-     "views": 1645,
+     "views": 1646,
      "likes": 19,
      "comments": 0
     },
@@ -161,7 +161,7 @@
      "id": "QkkuXhqNrRY",
      "title": "جسر فوقه نهر وتحته نهر.. إزاي؟",
      "published": "2026-12-22",
-     "views": 1672,
+     "views": 1674,
      "likes": 22,
      "comments": 0
     },
@@ -441,10 +441,10 @@
    "name_en": "Wait, Why?",
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
-   "subs": 18,
-   "views": 7187,
+   "subs": 19,
+   "views": 7650,
    "target": 1000,
-   "asof": "2026-12-31 22:49",
+   "asof": "2027-01-01 04:43",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,15 +456,15 @@
      "id": "-yvQEhtrmGc",
      "title": "Why do rocks sail across a dry lake on their own?",
      "published": "2026-12-31",
-     "views": 262,
-     "likes": 2,
+     "views": 679,
+     "likes": 6,
      "comments": 0
     },
     {
      "id": "DhZ7BVaYER8",
      "title": "How do you farm a desert with a river nobody can see?",
      "published": "2026-12-30",
-     "views": 296,
+     "views": 342,
      "likes": 2,
      "comments": 0
     },
