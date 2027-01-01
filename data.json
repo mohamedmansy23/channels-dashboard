@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 21:29",
+ "updated": "2027-01-02 03:44",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,9 +19,9 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 126,
-   "views": 45547,
+   "views": 45687,
    "target": 1000,
-   "asof": "2027-01-01 21:29",
+   "asof": "2027-01-02 03:44",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
@@ -33,15 +33,15 @@
      "id": "DabcRhtNuiA",
      "title": "تمثال الحرية: جلده نحاس أرق من عملتين",
      "published": "2027-01-01",
-     "views": 1259,
-     "likes": 7,
+     "views": 1368,
+     "likes": 8,
      "comments": 0
     },
     {
      "id": "cacgImcjfN8",
      "title": "مونادنوك: أطول مبني طوب في العالم، وآخر واحد",
      "published": "2026-12-31",
-     "views": 1021,
+     "views": 1025,
      "likes": 13,
      "comments": 0
     },
@@ -57,7 +57,7 @@
      "id": "HnU8WFvRwzk",
      "title": "أنف أبو الهول: مين اللي كسره فعلاً؟",
      "published": "2026-12-29",
-     "views": 1860,
+     "views": 1864,
      "likes": 25,
      "comments": 0
     },
@@ -65,7 +65,7 @@
      "id": "vYeOI1PWb6c",
      "title": "السد المقوس ليه منحني؟ مش عشان شكله",
      "published": "2026-12-29",
-     "views": 1044,
+     "views": 1045,
      "likes": 17,
      "comments": 0
     },
@@ -73,7 +73,7 @@
      "id": "q1eCVWtbGYQ",
      "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
      "published": "2026-12-29",
-     "views": 1758,
+     "views": 1772,
      "likes": 19,
      "comments": 0
     },
@@ -121,7 +121,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1469,
+     "views": 1475,
      "likes": 22,
      "comments": 0
     },
@@ -129,7 +129,7 @@
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1136,
+     "views": 1137,
      "likes": 28,
      "comments": 0
     },
@@ -145,7 +145,7 @@
      "id": "062tBQF92NY",
      "title": "مدينة كاملة تحت الأرض… سكانها 20 ألف!",
      "published": "2026-12-23",
-     "views": 1116,
+     "views": 1117,
      "likes": 15,
      "comments": 0
     },
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 19,
-   "views": 7732,
+   "views": 7753,
    "target": 1000,
-   "asof": "2027-01-01 21:29",
+   "asof": "2027-01-02 03:44",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "mbQE6745QC0",
      "title": "Why does time speed up as you get older?",
      "published": "2027-01-01",
-     "views": 0,
+     "views": 14,
      "likes": 0,
      "comments": 0
     },
@@ -464,7 +464,7 @@
      "id": "-yvQEhtrmGc",
      "title": "Why do rocks sail across a dry lake on their own?",
      "published": "2026-12-31",
-     "views": 712,
+     "views": 716,
      "likes": 6,
      "comments": 0
     },
@@ -472,7 +472,7 @@
      "id": "DhZ7BVaYER8",
      "title": "How do you farm a desert with a river nobody can see?",
      "published": "2026-12-30",
-     "views": 391,
+     "views": 392,
      "likes": 2,
      "comments": 0
     },
@@ -480,7 +480,7 @@
      "id": "Yco-GXqSS0s",
      "title": "Why did this pink lake lose its colour?",
      "published": "2026-12-29",
-     "views": 47,
+     "views": 49,
      "likes": 2,
      "comments": 0
     },
