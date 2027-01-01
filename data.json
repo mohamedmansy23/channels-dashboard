@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 04:43",
+ "updated": "2027-01-01 12:26",
  "week": {
   "label_ar": "هدف الأسبوع",
   "label_en": "This week's target",
@@ -19,21 +19,29 @@
    "handle": "@SuaalMaftooh",
    "url": "https://www.youtube.com/@SuaalMaftooh",
    "subs": 125,
-   "views": 45316,
+   "views": 44235,
    "target": 1000,
-   "asof": "2027-01-01 04:43",
+   "asof": "2027-01-01 12:26",
    "blurb": {
     "ar": "أسئلة ملهاش جواب واحد.",
     "en": "Questions with more than one answer."
    },
    "short": "YT AR",
-   "videos": 65,
+   "videos": 66,
    "recent": [
+    {
+     "id": "DabcRhtNuiA",
+     "title": "تمثال الحرية: جلده نحاس أرق من عملتين",
+     "published": "2027-01-01",
+     "views": 4,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "cacgImcjfN8",
      "title": "مونادنوك: أطول مبني طوب في العالم، وآخر واحد",
      "published": "2026-12-31",
-     "views": 902,
+     "views": 1008,
      "likes": 13,
      "comments": 0
     },
@@ -41,7 +49,7 @@
      "id": "ugB54zYRJno",
      "title": "ليه مقاس الورقة A4 هو ده بالظبط؟",
      "published": "2026-12-30",
-     "views": 327,
+     "views": 338,
      "likes": 8,
      "comments": 0
     },
@@ -49,7 +57,7 @@
      "id": "HnU8WFvRwzk",
      "title": "أنف أبو الهول: مين اللي كسره فعلاً؟",
      "published": "2026-12-29",
-     "views": 1845,
+     "views": 1854,
      "likes": 25,
      "comments": 0
     },
@@ -57,7 +65,7 @@
      "id": "vYeOI1PWb6c",
      "title": "السد المقوس ليه منحني؟ مش عشان شكله",
      "published": "2026-12-29",
-     "views": 1031,
+     "views": 1032,
      "likes": 17,
      "comments": 0
     },
@@ -65,7 +73,7 @@
      "id": "q1eCVWtbGYQ",
      "title": "النتوء اللي تحت مية البحر في مقدم كل سفينة",
      "published": "2026-12-29",
-     "views": 1699,
+     "views": 1740,
      "likes": 19,
      "comments": 0
     },
@@ -113,7 +121,7 @@
      "id": "J4mqUQ74Y9A",
      "title": "عمود في القاهرة قاس النيل 1100 سنة، والرقم كان بيحدد الضرايب",
      "published": "2026-12-25",
-     "views": 1459,
+     "views": 1466,
      "likes": 22,
      "comments": 0
     },
@@ -121,7 +129,7 @@
      "id": "8BYHKPlTsmI",
      "title": "إزاي بيعيشوا تحت الصخر؟",
      "published": "2026-12-25",
-     "views": 1134,
+     "views": 1135,
      "likes": 28,
      "comments": 0
     },
@@ -420,14 +428,6 @@
      "views": 1243,
      "likes": 12,
      "comments": 0
-    },
-    {
-     "id": "OE26u4mUB3s",
-     "title": "ليه البحر ده اسمه الميّت؟",
-     "published": "2026-12-05",
-     "views": 1261,
-     "likes": 9,
-     "comments": 0
     }
    ],
    "likes_total": 177,
@@ -442,9 +442,9 @@
    "handle": "@WhyDidThatHappenHQ",
    "url": "https://www.youtube.com/@WhyDidThatHappenHQ",
    "subs": 19,
-   "views": 7650,
+   "views": 7665,
    "target": 1000,
-   "asof": "2027-01-01 04:43",
+   "asof": "2027-01-01 12:26",
    "blurb": {
     "ar": "قصص بالإنجليزي.",
     "en": "English stories."
@@ -456,7 +456,7 @@
      "id": "-yvQEhtrmGc",
      "title": "Why do rocks sail across a dry lake on their own?",
      "published": "2026-12-31",
-     "views": 679,
+     "views": 690,
      "likes": 6,
      "comments": 0
     },
@@ -464,7 +464,7 @@
      "id": "DhZ7BVaYER8",
      "title": "How do you farm a desert with a river nobody can see?",
      "published": "2026-12-30",
-     "views": 342,
+     "views": 346,
      "likes": 2,
      "comments": 0
     },
